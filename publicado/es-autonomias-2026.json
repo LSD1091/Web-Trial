@@ -1,0 +1,46 @@
+{
+ "ambito": "es",
+ "ambito_nombre": "España",
+ "campeonato": "Trofeo del Trial de las Autonomías",
+ "campeonato_id": "es-autonomias",
+ "categorias": [],
+ "clasificaciones": [],
+ "edicion": "es-autonomias-2026",
+ "federacion": "RFME",
+ "fuentes": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:48Z",
+   "comprobado": "2026-12-21T21:48Z",
+   "url": "https://rfme.com/calendario-campeonatos/"
+  }
+ },
+ "modalidad": "moderna",
+ "provisional": false,
+ "pruebas": [
+  {
+   "cartel_url": "https://api-fedemoto.podiumsoft.info/file/80708",
+   "estado": "finalizada",
+   "fin": "2026-11-08",
+   "fuente_url": "https://rfme.com/calendario-campeonatos/",
+   "horario_texto": "",
+   "horarios_url": "https://api-fedemoto.podiumsoft.info/file/80709",
+   "inicio": "2026-11-08",
+   "inscripcion_desde": "",
+   "inscripcion_hasta": "",
+   "latitud": "41.84789",
+   "localidad": "Tona",
+   "longitud": "2.22808",
+   "nombre": "Trofeo del Trial de las Autonomías - TONA - Barcelona",
+   "organizador": "Moto Club Tona",
+   "precision": "municipio",
+   "provincia": "Barcelona",
+   "prueba_id": "68567",
+   "reglamento_url": "",
+   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/80929",
+   "vigente": "1"
+  }
+ ],
+ "resultados": [],
+ "temporada": 2026,
+ "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/"
+}

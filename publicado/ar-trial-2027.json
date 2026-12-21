@@ -1,0 +1,23 @@
+{
+ "ambito": "ar",
+ "ambito_nombre": "Aragón",
+ "campeonato": "Campeonato de Aragón de Trial",
+ "campeonato_id": "ar-trial",
+ "categorias": [],
+ "clasificaciones": [],
+ "edicion": "ar-trial-2027",
+ "federacion": "FARAM",
+ "fuentes": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:40Z",
+   "comprobado": "2026-12-21T21:50Z",
+   "url": "https://faram.es/calendario"
+  }
+ },
+ "modalidad": "moderna",
+ "provisional": false,
+ "pruebas": [],
+ "resultados": [],
+ "temporada": 2027,
+ "web": "https://faram.es/campeonatos"
+}

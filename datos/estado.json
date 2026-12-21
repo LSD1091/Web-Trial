@@ -1,0 +1,160 @@
+{
+ "ar-trial-2026": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:39Z",
+   "comprobado": "2026-12-21T21:50Z",
+   "huella": "c3e3ee96aa94464f",
+   "url": "https://faram.es/calendario"
+  },
+  "clasificacion": {
+   "cambiado": "2026-12-21T21:40Z",
+   "comprobado": "2026-12-21T21:50Z",
+   "huella": "a944f8f7bcca1e27",
+   "provisional": true,
+   "publicada": true,
+   "url": "https://api-fedemoto.podiumsoft.info/file/80378"
+  },
+  "documentos": {
+   "66833": "https://api-fedemoto.podiumsoft.info/file/73971",
+   "66834": "https://api-fedemoto.podiumsoft.info/file/74245",
+   "66836": "https://api-fedemoto.podiumsoft.info/file/75122",
+   "66840": "https://api-fedemoto.podiumsoft.info/file/77181",
+   "66841": "https://api-fedemoto.podiumsoft.info/file/76410",
+   "66846": "https://api-fedemoto.podiumsoft.info/file/80351",
+   "66847": "https://api-fedemoto.podiumsoft.info/file/79919"
+  },
+  "fichas": [
+   "66833",
+   "66834",
+   "66836",
+   "66840",
+   "66841",
+   "66846",
+   "66847"
+  ]
+ },
+ "ar-trial-2027": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:40Z",
+   "comprobado": "2026-12-21T21:50Z",
+   "huella": "4f53cda18c2baa0c",
+   "url": "https://faram.es/calendario"
+  },
+  "fichas": []
+ },
+ "es-autonomias-2026": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:48Z",
+   "comprobado": "2026-12-21T21:48Z",
+   "huella": "e0c7bda2ec39ebc0",
+   "url": "https://rfme.com/calendario-campeonatos/"
+  },
+  "fichas": [
+   "68567"
+  ]
+ },
+ "es-autonomias-2027": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:40Z",
+   "comprobado": "2026-12-21T21:48Z",
+   "huella": "4f53cda18c2baa0c",
+   "url": "https://rfme.com/calendario-campeonatos/"
+  },
+  "fichas": []
+ },
+ "es-trial-2026": {
+  "calendario": {
+   "cambiado": "2026-12-21T22:11Z",
+   "comprobado": "2026-12-21T22:11Z",
+   "huella": "7614da0002950595",
+   "url": "https://rfme.com/calendario-campeonatos/"
+  },
+  "clasificacion": {
+   "cambiado": "2026-12-21T21:44Z",
+   "comprobado": "2026-12-21T22:11Z",
+   "huella": "e97cdc011d65854a",
+   "provisional": false,
+   "publicada": true,
+   "url": "https://rfme.com/campeonatos/clasificaciones/"
+  },
+  "fichas": [
+   "66601",
+   "66607",
+   "66609",
+   "66610",
+   "66611",
+   "66612",
+   "66613",
+   "66614"
+  ]
+ },
+ "es-trial-2027": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:45Z",
+   "comprobado": "2026-12-21T22:12Z",
+   "huella": "f4e04ebe53ec753b",
+   "url": "https://rfme.com/calendario-campeonatos/"
+  },
+  "clasificacion": {
+   "cambiado": "2026-12-21T21:45Z",
+   "comprobado": "2026-12-21T22:12Z",
+   "huella": "74234e98afe7498f",
+   "publicada": false,
+   "url": "https://rfme.com/campeonatos/clasificaciones/"
+  },
+  "fichas": [
+   "70681",
+   "70682",
+   "70683",
+   "70684",
+   "70685",
+   "70690",
+   "70692"
+  ]
+ },
+ "es-trial-clasicas-2026": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:46Z",
+   "comprobado": "2026-12-21T22:10Z",
+   "huella": "b0895cf0da2c56c9",
+   "url": "https://rfme.com/calendario-campeonatos/"
+  },
+  "clasificacion": {
+   "cambiado": "2026-12-21T22:10Z",
+   "comprobado": "2026-12-21T22:10Z",
+   "huella": "d454128709659be2",
+   "provisional": false,
+   "publicada": true,
+   "url": "https://rfme.com/campeonatos/clasificaciones/"
+  },
+  "fichas": [
+   "66676",
+   "66677",
+   "66678",
+   "66679",
+   "66681",
+   "66682"
+  ]
+ },
+ "es-trial-clasicas-2027": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:47Z",
+   "comprobado": "2026-12-21T22:11Z",
+   "huella": "e7f7773271da90a2",
+   "url": "https://rfme.com/calendario-campeonatos/"
+  },
+  "clasificacion": {
+   "cambiado": "2026-12-21T21:47Z",
+   "comprobado": "2026-12-21T22:11Z",
+   "huella": "74234e98afe7498f",
+   "publicada": false,
+   "url": "https://rfme.com/campeonatos/clasificaciones/"
+  },
+  "fichas": [
+   "70746",
+   "70748",
+   "70749",
+   "70750"
+  ]
+ }
+}

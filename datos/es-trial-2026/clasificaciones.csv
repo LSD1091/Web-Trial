@@ -1,0 +1,270 @@
+categoria_id,posicion,piloto_id,piloto,club,puntos,puntos_publicados
+juvenil-a,1,unai-oviedo-rodriguez,UNAI OVIEDO RODRIGUEZ,,142,142.0
+juvenil-b,1,hugo-lemes-medina,HUGO LEMES MEDINA,,134,134.0
+cadete-125cc,1,pau-giralt-ariza,PAU GIRALT ARIZA,,146,146.0
+cadete-copa,1,marc-camprubi-vilalta,MARC CAMPRUBI VILALTA,,137,137.0
+junior,1,aleix-avalos-bautista,ALEIX AVALOS BAUTISTA,,120,120.0
+tr5-a,1,jose-maria-segura-verdaguer,JOSE MARIA SEGURA VERDAGUER,,157,157.0
+tr5-b,1,maikel-gomez-sanchez,MAIKEL GOMEZ SANCHEZ,,149,149.0
+tr1,1,jaime-busto-fernandez-de-larrinoa,JAIME BUSTO FERNANDEZ DE LARRINOA,,137,137.0
+tr2,1,oriol-noguera-roa,ORIOL NOGUERA ROA,,132,132.0
+femenino-tr1,1,farners-fontdevila-dachs,FARNERS FONTDEVILA DACHS,,154,154.0
+veterano-b,1,xevi-suros-figueras,XEVI SUROS FIGUERAS,,154,154.0
+tr3,1,jordi-sanjuan-vera,JORDI SANJUAN VERA,,151,151.0
+tr4,1,hector-gairin-casasnovas,HECTOR GAIRIN CASASNOVAS,,144,144.0
+femenino-tr2,1,luz-antonino-agudo,LUZ ANTONINO AGUDO,,137,137.0
+veterano-a,1,ruben-garcia-coya,RUBEN GARCIA COYA,,157,157.0
+veterano-a,2,antoni-ramonet-martinez,ANTONI RAMONET MARTINEZ,,126,126.0
+femenino-tr2,2,ada-marti-margalef,ADA MARTI MARGALEF,,88,88.0
+tr4,2,adria-albejano-cuesta,ADRIA ALBEJANO CUESTA,,111,111.0
+tr3,2,jose-maria-moral-moral,JOSE MARIA MORAL MORAL,,145,145.0
+veterano-b,2,juan-c-maurer-gonzalo,JUAN C. MAURER GONZALO,,92,92.0
+femenino-tr1,2,maria-lopez-del-rio,MARIA LOPEZ DEL RIO,,134,134.0
+tr2,2,shinya-hirohata,SHINYA HIROHATA,,120,120.0
+tr1,2,gabriel-marcelli-carballido,GABRIEL MARCELLI CARBALLIDO,,122,122.0
+tr5-b,2,saul-barredo-rodriguez,SAUL BARREDO RODRIGUEZ,,138,138.0
+tr5-a,2,lucas-paniagua-sanchez,LUCAS PANIAGUA SANCHEZ,,121,121.0
+junior,2,otger-marti-ferret,OTGER MARTI FERRET,,116,116.0
+cadete-copa,2,felix-sangra-sastre,FELIX SANGRA SASTRE,,125,125.0
+cadete-125cc,2,jordi-sala-hernandez,JORDI SALA HERNANDEZ,,137,137.0
+juvenil-b,2,guillermo-llopis-tarrega,GUILLERMO LLOPIS TARREGA,,132,132.0
+juvenil-a,2,samuel-balboa-alvarez,SAMUEL BALBOA ALVAREZ,,131,131.0
+juvenil-a,3,joan-gonzalez-berenguer,JOAN GONZALEZ BERENGUER,,100,100.0
+juvenil-b,3,marc-colom-lopez,MARC COLOM LÓPEZ,,112,112.0
+cadete-125cc,3,jordi-pares-pankova,JORDI PARES PANKOVA,,115,115.0
+cadete-copa,3,toni-sangra-sastre,TONI SANGRA SASTRE,,112,112.0
+junior,3,alex-pifarre-gutierrez,ALEX PIFARRE GUTIERREZ,,105,105.0
+tr5-a,3,manuel-ruiz-martinez,MANUEL RUIZ MARTINEZ,,112,112.0
+tr5-b,3,carlos-lopez-posadas,CARLOS LOPEZ POSADAS,,91,91.0
+tr1,3,alex-canales-martos,ALEX CANALES MARTOS,,95,95.0
+tr2,3,marc-piquer-rosines,MARC PIQUER ROSINES,,111,111.0
+femenino-tr1,3,vinyet-estallo-ibanez,VINYET ESTALLO IBAÑEZ,,68,68.0
+veterano-b,3,ivan-suarez-gonzalez,IVAN SUAREZ GONZALEZ,,88,88.0
+tr3,3,roger-montserrat-junque,ROGER MONTSERRAT JUNQUE,,96,96.0
+tr4,3,jordi-ramonet-mateu,JORDI RAMONET MATEU,,82,82.0
+femenino-tr2,3,angela-allende-moro,ANGELA ALLENDE MORO,,60,60.0
+veterano-a,3,javier-serra-torres,JAVIER SERRA TORRES,,102,102.0
+veterano-a,4,raul-monfort-monfort,RAUL MONFORT MONFORT,,53,53.0
+femenino-tr2,4,alexia-llado-moles,ALEXIA LLADO MOLES,,32,32.0
+tr4,4,roberto-bautista-gutierrez,ROBERTO BAUTISTA GUTIERREZ,,70,70.0
+tr3,4,cristian-naranjo-ruano,CRISTIAN NARANJO RUANO,,91,91.0
+veterano-b,4,patxi-sustatxa-ortega,PATXI SUSTATXA ORTEGA,,65,65.0
+femenino-tr1,4,eva-munoz-ucendo,EVA MUÑOZ UCENDO,,28,28.0
+tr2,4,marc-freixa-payan,MARC FREIXA PAYAN,,107,107.0
+tr1,4,gerard-trueba-tio,GERARD TRUEBA TIO,,75,75.0
+tr5-b,4,francisco-torres-morales,FRANCISCO TORRES MORALES,,77,77.0
+tr5-a,4,cesar-jose-mira-ramos,CESAR JOSE MIRA RAMOS,,85,85.0
+cadete-copa,4,oriol-guirao-colomer,ORIOL GUIRAO COLOMER,,106,106.0
+cadete-125cc,4,lluc-gomez-cortada,LLUC GOMEZ CORTADA,,105,105.0
+junior,4,xicu-mari-serra,XICU MARI SERRA,,101,101.0
+juvenil-b,4,hector-moreno-sanz,HECTOR MORENO SANZ,,107,107.0
+juvenil-a,4,jou-becerra-martinez,JOU BECERRA MARTINEZ,,86,86.0
+juvenil-a,5,jared-ibanez-solano,JARED IBAÑEZ SOLANO,,81,81.0
+juvenil-b,5,jose-maria-arce-sanchez,JOSE MARIA ARCE SANCHEZ,,66,66.0
+junior,5,edgard-falco-roura,EDGARD FALCO ROURA,,89,89.0
+cadete-125cc,5,pau-rafecas-de-santos,PAU RAFECAS DE SANTOS,,73,73.0
+cadete-copa,5,abril-montserrat-junque,ABRIL MONTSERRAT JUNQUE,,101,101.0
+tr5-a,5,miguel-llinares-domenech,MIGUEL LLINARES DOMENECH,,74,74.0
+tr5-b,5,roberto-garcia-ruiz,ROBERTO GARCIA RUIZ,,75,75.0
+tr1,5,david-fabian,DAVID FABIAN,,71,71.0
+tr2,5,milosz-zyznowski,MILOSZ ZYZNOWSKI,,78,78.0
+femenino-tr1,5,luz-antonino-agudo,LUZ ANTONINO AGUDO,,13,13.0
+veterano-b,5,jorge-alberto-selma-folch,JORGE ALBERTO SELMA FOLCH,,63,63.0
+tr3,5,fernando-lopez-macias,FERNANDO LOPEZ MACIAS,,68,68.0
+tr4,5,david-oliver-blasco,DAVID OLIVER BLASCO,,66,66.0
+femenino-tr2,5,elia-pascuet-bonet,ELIA PASCUET BONET,,28,28.0
+veterano-a,5,alberto-moreno-conejo,ALBERTO MORENO CONEJO,,37,37.0
+veterano-a,6,ginio-gonzalez-gutierrez,GINIO GONZALEZ GUTIERREZ,,30,30.0
+tr4,6,cesar-gonzalez-garcia,CESAR GONZALEZ GARCIA,,54,54.0
+tr3,6,carlos-monreal-arnedo,CARLOS MONREAL ARNEDO,,63,63.0
+veterano-b,6,victor-valle-torres,VICTOR VALLE TORRES,,46,46.0
+tr2,6,miquel-alarcon-vegas,MIQUEL ALARCON VEGAS,,68,68.0
+tr1,6,miquel-gelabert-roura,MIQUEL GELABERT ROURA,,60,60.0
+tr5-b,6,pablo-torre-fernandez,PABLO TORRE FERNANDEZ,,65,65.0
+tr5-a,6,jonathan-naranjo-ruano,JONATHAN NARANJO RUANO,,57,57.0
+cadete-125cc,6,victor-del-blanco-perez,VICTOR DEL BLANCO PEREZ,,69,69.0
+cadete-copa,6,ivan-garcia-montiel,IVAN GARCIA MONTIEL,,37,37.0
+junior,6,yamato-kimura,YAMATO KIMURA,,80,80.0
+juvenil-b,6,nicolas-andrea-pazos-ron,NICOLAS ANDREA PAZOS RON,,57,57.0
+juvenil-a,6,jose-manuel-jurado-rodriguez,JOSE MANUEL JURADO RODRIGUEZ,,80,80.0
+juvenil-a,7,toni-cardona-boned,TONI CARDONA BONED,,60,60.0
+juvenil-b,7,quim-estallo-ibanez,QUIM ESTALLO IBAÑEZ,,55,55.0
+junior,7,arnau-arias-rodriguez,ARNAU ARIAS RODRIGUEZ,,71,71.0
+cadete-125cc,7,matias-mosquera-barja,MATIAS MOSQUERA BARJA,,62,62.0
+tr5-a,7,toni-soler-suner,TONI SOLER SUÑER,,56,56.0
+tr5-b,7,francisco-jose-sanchez-lloret,FRANCISCO JOSE SANCHEZ LLORET,,55,55.0
+tr1,7,ryon-land,RYON LAND,,28,28.0
+tr2,7,xurxo-neo-suarez,XURXO NEO SUAREZ,,62,62.0
+veterano-b,7,ignacio-ferri-pico,IGNACIO FERRI PICO,,44,44.0
+tr3,7,jose-gabriel-romero-perez,JOSE GABRIEL ROMERO PEREZ,,61,61.0
+tr4,7,daniel-comas-cabane,DANIEL COMAS CABANE,,53,53.0
+veterano-a,7,joaquim-terricabras-genis,JOAQUIM TERRICABRAS GENIS,,28,28.0
+veterano-a,8,daniel-israel-olivares,DANIEL ISRAEL OLIVARES,,28,28.0
+tr4,8,cristian-naranjo-ruano,CRISTIAN NARANJO RUANO,,48,48.0
+tr3,8,berta-abellan-marsinach,BERTA ABELLAN MARSIÑACH,,59,59.0
+veterano-b,8,juan-bta-rivas-almenar,JUAN BTA RIVAS ALMENAR,,41,41.0
+tr2,8,jin-kuroyama,JIN KUROYAMA,,57,57.0
+tr1,8,jorge-casales-carrasco,JORGE CASALES CARRASCO,,24,24.0
+tr5-b,8,jorge-sanchez-rivas,JORGE SANCHEZ RIVAS,,41,41.0
+tr5-a,8,rafael-vigara-lopez,RAFAEL VIGARA LÓPEZ,,46,46.0
+junior,8,jon-amos-bilbao-izaguirre,JON AMOS BILBAO IZAGUIRRE,,63,63.0
+juvenil-b,8,llatzer-canellas-helbig,LLATZER CAÑELLAS HELBIG,,52,52.0
+cadete-125cc,8,grau-franch-tarres,GRAU FRANCH TARRES,,48,48.0
+juvenil-a,8,harvey-cash-sanders,HARVEY CASH SANDERS,,42,42.0
+juvenil-a,9,matyas-prasil,MATYAS PRASIL,,35,35.0
+cadete-125cc,9,queralt-fontdevila-dachs,QUERALT FONTDEVILA DACHS,,46,46.0
+juvenil-b,9,kilian-marques-taimil,KILIAN MARQUES TAIMIL,,44,44.0
+junior,9,edgar-garcia-baro,EDGAR GARCIA BARO,,58,58.0
+tr5-a,9,marti-mormeneo-garriga,MARTI MORMENEO GARRIGA,,45,45.0
+tr5-b,9,enrique-ezequiel-perez-urban,ENRIQUE EZEQUIEL PEREZ URBAN,,38,38.0
+tr1,9,pablo-suarez-jambrina,PABLO SUAREZ JAMBRINA,,17,17.0
+tr2,9,oriol-garcia-campano,ORIOL GARCIA CAMPANO,,55,55.0
+veterano-b,9,carles-casas-comas,CARLES CASAS COMAS,,33,33.0
+tr3,9,sergio-puyo-vicente,SERGIO PUYO VICENTE,,31,31.0
+tr4,9,joan-ricart-crusellas,JOAN RICART CRUSELLAS,,38,38.0
+veterano-a,9,nazario-garcia-lozano,NAZARIO GARCIA LOZANO,,26,26.0
+veterano-a,10,gabriel-de-vlugt,GABRIEL DE VLUGT,,25,25.0
+tr4,10,eduardo-alvarez-blanco,EDUARDO ALVAREZ BLANCO,,35,35.0
+tr3,10,joan-miquel-garcia-peregrina,JOAN MIQUEL GARCIA PEREGRINA,,31,31.0
+veterano-b,10,hector-torres-mari,HECTOR TORRES MARI,,33,33.0
+tr2,10,jorge-iglesias-vallin,JORGE IGLESIAS VALLIN,,46,46.0
+tr5-b,10,ivan-cruz-andrades,IVAN CRUZ ANDRADES,,37,37.0
+tr1,10,francesco-titli,FRANCESCO TITLI,,9,9.0
+tr5-a,10,jose-alejandro-amores-salado,JOSE ALEJANDRO AMORES SALADO,,40,40.0
+junior,10,gael-hernandez-marimon,GAEL HERNANDEZ MARIMON,,52,52.0
+juvenil-b,10,aleix-alcon-tortosa,ALEIX ALCON TORTOSA,,43,43.0
+cadete-125cc,10,benjamin-james,BENJAMIN JAMES,,20,20.0
+juvenil-a,10,marco-labayos-fernandez,MARCO LABAYOS FERNANDEZ,,28,28.0
+juvenil-a,11,benjamin-james,BENJAMIN JAMES,,13,13.0
+juvenil-b,11,ton-carbo-serra,TON CARBO SERRA,,21,21.0
+cadete-125cc,11,matyas-prasil,MATYAS PRASIL,,18,18.0
+junior,11,javier-terrin-gallego,JAVIER TERRIN GALLEGO,,38,38.0
+tr5-a,11,ramon-sucarrat-riberaygua,RAMON SUCARRAT RIBERAYGUA,,32,32.0
+tr5-b,11,oriol-raventos-albiac,ORIOL RAVENTOS ALBIAC,,25,25.0
+tr2,11,aniol-llamas-manzanal,ANIOL LLAMAS MANZANAL,,33,33.0
+veterano-b,11,gabriel-giro-via,GABRIEL GIRO VIA,,30,30.0
+tr3,11,ero-alvarez-ochoa,ERO ALVAREZ OCHOA,,27,27.0
+tr4,11,lluis-planells-ribas,LLUIS PLANELLS RIBAS,,32,32.0
+veterano-a,11,inigo-lazaro-urrutia,IÑIGO LAZARO URRUTIA,,23,23.0
+tr4,12,saul-iglesias-cordero,SAUL IGLESIAS CORDERO,,30,30.0
+veterano-a,12,yago-parellada-caralt,YAGO PARELLADA CARALT,,21,21.0
+tr3,12,gabriel-giro-mestre,GABRIEL GIRO MESTRE,,15,15.0
+veterano-b,12,salvador-planella-busquets,SALVADOR PLANELLA BUSQUETS,,28,28.0
+tr2,12,rodrigo-marchal-gomez,RODRIGO MARCHAL GOMEZ,,30,30.0
+tr5-b,12,marc-canellas-jimenez,MARC CAÑELLAS JIMENEZ,,20,20.0
+tr5-a,12,miquel-salva-oliver,MIQUEL SALVA OLIVER,,29,29.0
+junior,12,silvestre-ginferrer-barris-esparbe,SILVESTRE GINFERRER BARRIS-ESPARBE,,38,38.0
+cadete-125cc,12,harvey-cash-sanders,HARVEY CASH SANDERS,,7,7.0
+juvenil-b,12,marin-perez-sanchez,MARIN PEREZ SANCHEZ,,19,19.0
+juvenil-b,13,alejandro-moreno-conejo,ALEJANDRO MORENO CONEJO,,19,19.0
+cadete-125cc,13,hugo-lemes-medina,HUGO LEMES MEDINA,,6,6.0
+junior,13,lucas-rodriguez-reyero,LUCAS RODRIGUEZ REYERO,,32,32.0
+tr5-a,13,javier-marco-lage,JAVIER MARCO LAGE,,28,28.0
+tr5-b,13,yoesdan-hernandez-siles,YOESDAN HERNANDEZ SILES,,19,19.0
+tr2,13,joan-lopez-zaragoza,JOAN LOPEZ ZARAGOZA,,28,28.0
+veterano-b,13,leon-alvarez-gomez,LEON ALVAREZ GOMEZ,,28,28.0
+tr3,13,miguel-romero-villaverde,MIGUEL ROMERO VILLAVERDE,,11,11.0
+veterano-a,13,joan-sole-rovira,JOAN SOLE ROVIRA,,20,20.0
+tr4,13,pablo-lorente-sorolla-martinez-acitores,PABLO LORENTE-SOROLLA MARTINEZ-ACITORES,,28,28.0
+tr4,14,javier-fernandez-prieto,JAVIER FERNANDEZ PRIETO,,28,28.0
+veterano-a,14,miguel-angel-parra-perez,MIGUEL ANGEL PARRA PEREZ,,20,20.0
+tr3,14,jan-christopher-balousek,JAN CHRISTOPHER BALOUSEK,,11,11.0
+veterano-b,14,raimundo-parada-lopez,RAIMUNDO PARADA LOPEZ,,26,26.0
+tr2,14,marti-escofet-hitschmann,MARTI ESCOFET HITSCHMANN,,28,28.0
+tr5-b,14,aitor-sandin-sendon,AITOR SANDIN SENDON,,16,16.0
+tr5-a,14,richard-philip-wells,RICHARD PHILIP WELLS,,21,21.0
+junior,14,damia-sola-leon,DAMIA SOLA LEON,,22,22.0
+juvenil-b,14,marc-canedo-montes,MARC CANEDO MONTES,,14,14.0
+juvenil-b,15,saul-garcia-ruiz,SAUL GARCIA RUIZ,,11,11.0
+junior,15,jorge-garcia-torre,JORGE GARCIA TORRE,,14,14.0
+tr5-a,15,victor-miguel-perez-diez,VICTOR MIGUEL PEREZ DIEZ,,18,18.0
+tr5-b,15,joan-olle-hurtado,JOAN OLLE HURTADO,,13,13.0
+tr2,15,jarand-gunvaldsen,JARAND GUNVALDSEN,,25,25.0
+veterano-b,15,miguel-angel-marquez-guillen,MIGUEL ANGEL MARQUEZ GUILLEN,,26,26.0
+tr3,15,manuel-ruiz-martinez,MANUEL RUIZ MARTINEZ,,9,9.0
+veterano-a,15,jesus-martin-gomez,JESUS MARTIN GOMEZ,,17,17.0
+tr4,15,marcal-font-vila,MARÇAL FONT VILA,,26,26.0
+tr4,16,haitz-lertxundi-garate,HAITZ LERTXUNDI GARATE,,24,24.0
+veterano-a,16,pere-camp-armengod,PERE CAMP ARMENGOD,,17,17.0
+veterano-b,16,jesus-martin-cotelo-naya,JESUS MARTIN COTELO NAYA,,25,25.0
+tr2,16,angel-llopis-tarrega,ANGEL LLOPIS TARREGA,,23,23.0
+tr5-b,16,pablo-garcia-garcia,PABLO GARCIA GARCIA,,13,13.0
+tr5-a,16,roger-terricabras-capdevila,ROGER TERRICABRAS CAPDEVILA,,16,16.0
+junior,16,xavier-coca-caballero,XAVIER COCA CABALLERO,,10,10.0
+junior,17,marcos-romero-villaverde,MARCOS ROMERO VILLAVERDE,,9,9.0
+tr5-a,17,jordi-rigol-domingo,JORDI RIGOL DOMINGO,,15,15.0
+tr5-b,17,jesus-moro-ordonez,JESUS MORO ORDOÑEZ,,12,12.0
+tr2,17,marc-riba-lazaro,MARC RIBA LAZARO,,17,17.0
+veterano-b,17,cesar-velazquez-timon,CESAR VELAZQUEZ TIMON,,20,20.0
+veterano-a,17,carles-casas-comas,CARLES CASAS COMAS,,9,9.0
+tr4,17,adrian-gonzalez-puente,ADRIAN GONZALEZ PUENTE,,20,20.0
+tr4,18,luis-adrian-fernandez-gallardo,LUIS ADRIAN FERNANDEZ GALLARDO,,18,18.0
+veterano-b,18,rafael-sirvent-berenguer,RAFAEL SIRVENT BERENGUER,,17,17.0
+tr2,18,adria-mercade-canals,ADRIA MERCADE CANALS,,13,13.0
+tr5-b,18,cesar-blazquez-garcia,CESAR BLAZQUEZ GARCIA,,10,10.0
+tr5-a,18,elisabet-solera-borrellas,ELISABET SOLERA BORRELLAS,,11,11.0
+junior,18,marc-camprubi-vilalta,MARC CAMPRUBI VILALTA,,9,9.0
+junior,19,victor-del-blanco-perez,VICTOR DEL BLANCO PEREZ,,7,7.0
+tr5-a,19,nicolas-carrasco-ribon,NICOLAS CARRASCO RIBON,,11,11.0
+tr5-b,19,guillermo-domingo-gotor,GUILLERMO DOMINGO GOTOR,,10,10.0
+tr2,19,sergio-ribau-lopez,SERGIO RIBAU LOPEZ,,8,8.0
+veterano-b,19,arsenio-jesus-gomez-requena,ARSENIO JESUS GOMEZ REQUENA,,15,15.0
+tr4,19,carles-mas-ballada,CARLES MAS BALLADA,,15,15.0
+tr4,20,jose-gabriel-romero-perez,JOSE GABRIEL ROMERO PEREZ,,13,13.0
+veterano-b,20,raul-obregon-portilla,RAUL OBREGON PORTILLA,,15,15.0
+tr2,20,miquel-angel-nadal-morla,MIQUEL ANGEL NADAL MORLA,,8,8.0
+tr5-b,20,jorge-anguita-romero,JORGE ANGUITA ROMERO,,9,9.0
+tr5-a,20,nico-sanchez-izquierdo,NICO SANCHEZ IZQUIERDO,,10,10.0
+junior,20,pau-giralt-ariza,PAU GIRALT ARIZA,,5,5.0
+junior,21,felix-sangra-sastre,FELIX SANGRA SASTRE,,5,5.0
+tr5-a,21,jose-maria-quer-sanchez,JOSE MARIA QUER SANCHEZ,,9,9.0
+tr5-b,21,ruben-molina-iraola,RUBEN MOLINA IRAOLA,,9,9.0
+tr2,21,thomas-bisaccia,THOMAS BISACCIA,,2,2.0
+veterano-b,21,jaime-gonzalez-conde,JAIME GONZALEZ CONDE,,13,13.0
+tr4,21,denisa-pechackova,DENISA PECHACKOVA,,13,13.0
+tr4,22,luis-martinez-martinez,LUIS MARTINEZ MARTINEZ,,12,12.0
+veterano-b,22,alvaro-luis-luna-perez-trillo,ALVARO LUIS LUNA PEREZ TRILLO,,12,12.0
+tr2,22,alex-medina-gallifa,ALEX MEDIÑA GALLIFA,,1,1.0
+tr5-b,22,santiago-pouso-barreiro,SANTIAGO POUSO BARREIRO,,7,7.0
+tr5-a,22,alberto-oliveira-bonilla,ALBERTO OLIVEIRA BONILLA,,9,9.0
+junior,22,lucas-fernandez-garcia,LUCAS FERNANDEZ GARCIA,,1,1.0
+tr5-a,23,hugo-solla-curro,HUGO SOLLA CURRO,,9,9.0
+tr5-b,23,jose-juan-romero-sanchez,JOSE JUAN ROMERO SANCHEZ,,6,6.0
+veterano-b,23,manuel-panizo-garcia,MANUEL PANIZO GARCIA,,11,11.0
+tr4,23,francisco-javier-osuna-baena,FRANCISCO JAVIER OSUNA BAENA,,11,11.0
+tr4,24,daniela-hernando-martinez,DANIELA HERNANDO MARTINEZ,,11,11.0
+veterano-b,24,antonio-perez-orozco,ANTONIO PEREZ OROZCO,,10,10.0
+tr5-b,24,juan-c-zabala-lopez,JUAN C. ZABALA LOPEZ,,4,4.0
+tr5-a,24,aitor-murua-ochoa,AITOR MURUA OCHOA,,8,8.0
+tr5-a,25,carlos-terricabras-furriols,CARLOS TERRICABRAS FURRIOLS,,8,8.0
+tr5-b,25,jesus-gonzalez-lorda,JESUS GONZALEZ LORDA,,4,4.0
+veterano-b,25,jose-ramon-alvarez-turrado,JOSE RAMON ALVAREZ TURRADO,,10,10.0
+tr4,25,eduardo-lorente-sorolla-martinez-acitores,EDUARDO LORENTE-SOROLLA MARTINEZ-ACITORES,,10,10.0
+tr4,26,ruben-ortega-arteta,RUBEN ORTEGA ARTETA,,7,7.0
+veterano-b,26,casimiro-j-garcia-gonzalez,CASIMIRO J. GARCIA GONZALEZ,,9,9.0
+tr5-b,26,alfredo-jimenez-izquierdo,ALFREDO JIMENEZ IZQUIERDO,,3,3.0
+tr5-a,26,david-quer-sanchez,DAVID QUER SANCHEZ,,7,7.0
+tr5-a,27,lluis-cardona-torres,LLUIS CARDONA TORRES,,6,6.0
+tr5-b,27,bruno-franco-maestegui,BRUNO FRANCO MAESTEGUI,,3,3.0
+veterano-b,27,juan-nieto-morcillo,JUAN NIETO MORCILLO,,9,9.0
+tr4,27,victor-miguel-perez-diez,VICTOR MIGUEL PEREZ DIEZ,,7,7.0
+tr4,28,mikel-gonzalez-narcue,MIKEL GONZALEZ NARCUE,,2,2.0
+veterano-b,28,jordi-cucala-bergada,JORDI CUCALA BERGADA,,8,8.0
+tr5-b,28,gonzalo-linde-munoz,GONZALO LINDE MUÑOZ,,1,1.0
+tr5-a,28,ernesto-marco-lage,ERNESTO MARCO LAGE,,4,4.0
+tr5-a,29,diego-sandoval-garcia,DIEGO SANDOVAL GARCIA,,3,3.0
+veterano-b,29,angel-lozano-guisado,ANGEL LOZANO GUISADO,,8,8.0
+tr4,29,luzian-laabs,LUZIAN LAABS,,2,2.0
+veterano-b,30,carlos-hausmann-giro,CARLOS HAUSMANN GIRO,,7,7.0
+tr5-a,30,ignasi-terricabras-furriols,IGNASI TERRICABRAS FURRIOLS,,3,3.0
+tr5-a,31,carlos-lopez-posadas,CARLOS LOPEZ POSADAS,,1,1.0
+veterano-b,31,david-jordan-nunez,DAVID JORDAN NUÑEZ,,6,6.0
+veterano-b,32,diego-ramos-martin,DIEGO RAMOS MARTIN,,5,5.0
+tr5-a,32,pau-costa-padro,PAU COSTA PADRO,,1,1.0
+veterano-b,33,jose-antonio-olmos-miguel,JOSE ANTONIO OLMOS MIGUEL,,5,5.0
+veterano-b,34,enrique-richter-balboa,ENRIQUE RICHTER BALBOA,,4,4.0
+veterano-b,35,juan-miguel-arlandis-llorca,JUAN MIGUEL ARLANDIS LLORCA,,4,4.0
+veterano-b,36,jose-hervas-casan,JOSE HERVAS CASAÑ,,3,3.0
+veterano-b,37,juan-manuel-cano-navarro,JUAN MANUEL CANO NAVARRO,,2,2.0
+veterano-b,38,manuel-carrasco-martinez,MANUEL CARRASCO MARTINEZ,,1,1.0
+veterano-b,39,jose-ignacio-tamargo-morales,JOSE IGNACIO TAMARGO MORALES,,1,1.0

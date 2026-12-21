@@ -1,0 +1,5990 @@
+{
+ "ambito": "ar",
+ "ambito_nombre": "Aragón",
+ "campeonato": "Campeonato de Aragón de Trial",
+ "campeonato_id": "ar-trial",
+ "categorias": [
+  {
+   "categoria_id": "tr-1",
+   "nivel": "",
+   "nombre": "TR-1",
+   "orden": "1",
+   "titulo": ""
+  },
+  {
+   "categoria_id": "tr-2",
+   "nivel": "",
+   "nombre": "TR-2",
+   "orden": "2",
+   "titulo": ""
+  },
+  {
+   "categoria_id": "tr-3",
+   "nivel": "",
+   "nombre": "TR-3",
+   "orden": "3",
+   "titulo": ""
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "nivel": "",
+   "nombre": "TR-3+50",
+   "orden": "4",
+   "titulo": ""
+  },
+  {
+   "categoria_id": "tr-4",
+   "nivel": "",
+   "nombre": "TR-4",
+   "orden": "5",
+   "titulo": ""
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "nivel": "",
+   "nombre": "TR-4+50",
+   "orden": "6",
+   "titulo": ""
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "nivel": "",
+   "nombre": "TR-CADETE",
+   "orden": "7",
+   "titulo": ""
+  },
+  {
+   "categoria_id": "tr-promesas",
+   "nivel": "",
+   "nombre": "TR-PROMESAS",
+   "orden": "8",
+   "titulo": ""
+  }
+ ],
+ "clasificaciones": [
+  {
+   "categoria_id": "tr-1",
+   "club": "M.C. Mequinenza",
+   "piloto": "JORDI SANJUAN VERA",
+   "piloto_id": "jordi-sanjuan-vera",
+   "posicion": "1",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "117",
+   "puntos_publicados": "117"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "M.C. Trial Matarraña",
+   "piloto": "RAUL GUIMERA GASULLA",
+   "piloto_id": "raul-guimera-gasulla",
+   "posicion": "2",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "15"
+    }
+   ],
+   "puntos": "114",
+   "puntos_publicados": "114"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "M.C. Trial Matarraña",
+   "piloto": "SERGIO PUYO VICENTE",
+   "piloto_id": "sergio-puyo-vicente",
+   "posicion": "3",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "58",
+   "puntos_publicados": "58"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "piloto": "ALEX PIFARRE GUTIERREZ",
+   "piloto_id": "alex-pifarre-gutierrez",
+   "posicion": "4",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "56",
+   "puntos_publicados": "56"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "piloto": "GAEL HERNANDEZ MIRAMON",
+   "piloto_id": "gael-hernandez-miramon",
+   "posicion": "5",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "24",
+   "puntos_publicados": "24"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "piloto": "DAVID OLIVER BLASCO",
+   "piloto_id": "david-oliver-blasco",
+   "posicion": "6",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "24",
+   "puntos_publicados": "24"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "piloto": "SERGIO RIBAU LOPEZ",
+   "piloto_id": "sergio-ribau-lopez",
+   "posicion": "7",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "20",
+   "puntos_publicados": "20"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "piloto": "CARLOS MONREAL ARNEDO",
+   "piloto_id": "carlos-monreal-arnedo",
+   "posicion": "8",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "17",
+   "puntos_publicados": "17"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "piloto": "ADRIA ALBEJANO CUESTA",
+   "piloto_id": "adria-albejano-cuesta",
+   "posicion": "9",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "11",
+   "puntos_publicados": "11"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "MC Bajo Aragón",
+   "piloto": "JAIME MIR ARGILES",
+   "piloto_id": "jaime-mir-argiles",
+   "posicion": "1",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "97",
+   "puntos_publicados": "97"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "NAZARIO GARCIA LOZANO",
+   "piloto_id": "nazario-garcia-lozano",
+   "posicion": "2",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "15"
+    }
+   ],
+   "puntos": "77",
+   "puntos_publicados": "77"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "MC Andorra",
+   "piloto": "DAVID PEREZ ROYO",
+   "piloto_id": "david-perez-royo",
+   "posicion": "3",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "9"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "8"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "8"
+    }
+   ],
+   "puntos": "76",
+   "puntos_publicados": "76"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "PAU GIRALT ARIZA",
+   "piloto_id": "pau-giralt-ariza",
+   "posicion": "4",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "72",
+   "puntos_publicados": "72"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "AD Cronosport",
+   "piloto": "DAVID BELTRAN FRANCO",
+   "piloto_id": "david-beltran-franco",
+   "posicion": "5",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "8"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "9"
+    }
+   ],
+   "puntos": "66",
+   "puntos_publicados": "66"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "MC Trial Muel",
+   "piloto": "ALVARO COMIN JOVER",
+   "piloto_id": "alvaro-comin-jover",
+   "posicion": "6",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "8"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "56",
+   "puntos_publicados": "56"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "MC Trial Muel",
+   "piloto": "IÑIGO BEOBIDE ARAMENDIA",
+   "piloto_id": "inigo-beobide-aramendia",
+   "posicion": "7",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "5"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "9"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "9"
+    }
+   ],
+   "puntos": "49",
+   "puntos_publicados": "49"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "IOSU ECHEVERRIA ZUBIZARRETA",
+   "piloto_id": "iosu-echeverria-zubizarreta",
+   "posicion": "8",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "7"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "40",
+   "puntos_publicados": "40"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "MC Bajo Aragón",
+   "piloto": "SERGIO JULIAN ROMEO",
+   "piloto_id": "sergio-julian-romeo",
+   "posicion": "9",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "34",
+   "puntos_publicados": "34"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "RAUL MONFORT MONFORT",
+   "piloto_id": "raul-monfort-monfort",
+   "posicion": "10",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "6"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "6"
+    }
+   ],
+   "puntos": "23",
+   "puntos_publicados": "23"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "JOSE LUIS FERNANDEZ MARTINEZ",
+   "piloto_id": "jose-luis-fernandez-martinez",
+   "posicion": "11",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "7"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "9"
+    }
+   ],
+   "puntos": "16",
+   "puntos_publicados": "16"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "ANDER RUIZ MARKINEZ",
+   "piloto_id": "ander-ruiz-markinez",
+   "posicion": "12",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "15"
+    }
+   ],
+   "puntos": "15",
+   "puntos_publicados": "15"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "JAUME MORA ANDREU",
+   "piloto_id": "jaume-mora-andreu",
+   "posicion": "13",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "13",
+   "puntos_publicados": "13"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "CASH SANDERS HARVEY",
+   "piloto_id": "cash-sanders-harvey",
+   "posicion": "14",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "13",
+   "puntos_publicados": "13"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "ARKAITZ URDANOZ ASENSIO",
+   "piloto_id": "arkaitz-urdanoz-asensio",
+   "posicion": "15",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "11",
+   "puntos_publicados": "11"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "BERNARD RIVIERE CINNAMOND",
+   "piloto_id": "bernard-riviere-cinnamond",
+   "posicion": "16",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "11",
+   "puntos_publicados": "11"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "YAGO PARELLADA CARALT",
+   "piloto_id": "yago-parellada-caralt",
+   "posicion": "17",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "10"
+    }
+   ],
+   "puntos": "10",
+   "puntos_publicados": "10"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "piloto": "JOAN GONZALEZ BERENGUER",
+   "piloto_id": "joan-gonzalez-berenguer",
+   "posicion": "18",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "7"
+    }
+   ],
+   "puntos": "7",
+   "puntos_publicados": "7"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "ERNESTO JIMENEZ CACHO",
+   "piloto_id": "ernesto-jimenez-cacho",
+   "posicion": "1",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "102",
+   "puntos_publicados": "102"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto_id": "daniel-fernandez-martinez",
+   "posicion": "2",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "15"
+    }
+   ],
+   "puntos": "89",
+   "puntos_publicados": "89"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C Trial Matarraña",
+   "piloto": "RAUL SAUMELL MICOLAU",
+   "piloto_id": "raul-saumell-micolau",
+   "posicion": "3",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "86",
+   "puntos_publicados": "86"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "A.D. Cronosport",
+   "piloto": "CRISTIAN POBLADOR GUARDIA",
+   "piloto_id": "cristian-poblador-guardia",
+   "posicion": "4",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "78",
+   "puntos_publicados": "78"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "MARC ENRIC SALVATELLA GALIANA",
+   "piloto_id": "marc-enric-salvatella-galiana",
+   "posicion": "5",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "15"
+    }
+   ],
+   "puntos": "54",
+   "puntos_publicados": "54"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "ADRIAN CASALS RENALES",
+   "piloto_id": "adrian-casals-renales",
+   "posicion": "6",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "8"
+    }
+   ],
+   "puntos": "30",
+   "puntos_publicados": "30"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "ARNAU GARCIA LLORACH",
+   "piloto_id": "arnau-garcia-llorach",
+   "posicion": "7",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "23",
+   "puntos_publicados": "23"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "ADA MARTI MARGALEF",
+   "piloto_id": "ada-marti-margalef",
+   "posicion": "8",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "20",
+   "puntos_publicados": "20"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "JOSE MANUEL JURADO RODRIGUEZ",
+   "piloto_id": "jose-manuel-jurado-rodriguez",
+   "posicion": "9",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "20",
+   "puntos_publicados": "20"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Mequinenza",
+   "piloto": "ALEZ MICOLAU BEL",
+   "piloto_id": "alez-micolau-bel",
+   "posicion": "10",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "10"
+    }
+   ],
+   "puntos": "20",
+   "puntos_publicados": "20"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "A.D. Aragón Sport",
+   "piloto": "MIGUEL ANGEL MAROTO ROYO",
+   "piloto_id": "miguel-angel-maroto-royo",
+   "posicion": "11",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "9"
+    }
+   ],
+   "puntos": "19",
+   "puntos_publicados": "19"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "IOSU ECHEVERRIA ZUBIZARRETA",
+   "piloto_id": "iosu-echeverria-zubizarreta",
+   "posicion": "12",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "17",
+   "puntos_publicados": "17"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "ENRIQUE EZEQUIEL PEREZ URBAN",
+   "piloto_id": "enrique-ezequiel-perez-urban",
+   "posicion": "13",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "17",
+   "puntos_publicados": "17"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "FERNANDO RUIZ RIPA",
+   "piloto_id": "fernando-ruiz-ripa",
+   "posicion": "14",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "13",
+   "puntos_publicados": "13"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "DANIEL MOLES ANTOLI",
+   "piloto_id": "daniel-moles-antoli",
+   "posicion": "15",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "11",
+   "puntos_publicados": "11"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "JORDI SANS CARDONA",
+   "piloto_id": "jordi-sans-cardona",
+   "posicion": "16",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "9"
+    }
+   ],
+   "puntos": "9",
+   "puntos_publicados": "9"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "piloto": "JOSE LUIS FERNANDEZ MARTINEZ",
+   "piloto_id": "jose-luis-fernandez-martinez",
+   "posicion": "17",
+   "pruebas": [
+    {
+     "incidencia": "NT",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": ""
+    }
+   ],
+   "puntos": "0",
+   "puntos_publicados": "0"
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "club": "",
+   "piloto": "RAFAEL SANCHEZ LOPEZ",
+   "piloto_id": "rafael-sanchez-lopez",
+   "posicion": "1",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "126",
+   "puntos_publicados": "126"
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "club": "M.C. Mequinenza",
+   "piloto": "JAVIER PIÑOL TEJEDOR",
+   "piloto_id": "javier-pinol-tejedor",
+   "posicion": "2",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "15"
+    }
+   ],
+   "puntos": "105",
+   "puntos_publicados": "105"
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "club": "M.C. Trial Muel",
+   "piloto": "DANIEL SANTANA ARELLANO",
+   "piloto_id": "daniel-santana-arellano",
+   "posicion": "3",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "96",
+   "puntos_publicados": "96"
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "club": "M.C. Bajo Aragón",
+   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto_id": "manuel-garcia-fuster",
+   "posicion": "4",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "94",
+   "puntos_publicados": "94"
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "club": "M.C. Trial Matarraña",
+   "piloto": "MARIO MICOLAU GERONA",
+   "piloto_id": "mario-micolau-gerona",
+   "posicion": "5",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "71",
+   "puntos_publicados": "71"
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "club": "M.C. Mequinenza",
+   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto_id": "vicente-labaila-cazador",
+   "posicion": "6",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "10"
+    }
+   ],
+   "puntos": "20",
+   "puntos_publicados": "20"
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "club": "",
+   "piloto": "ANDONI URDANOZ ORTIGOSA",
+   "piloto_id": "andoni-urdanoz-ortigosa",
+   "posicion": "7",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "8"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "10"
+    }
+   ],
+   "puntos": "18",
+   "puntos_publicados": "18"
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "club": "M.C. Trial Muel",
+   "piloto": "MIKE ANTEQUERA PASTOR",
+   "piloto_id": "mike-antequera-pastor",
+   "posicion": "8",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "NT",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": ""
+    },
+    {
+     "incidencia": "NT",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": ""
+    }
+   ],
+   "puntos": "17",
+   "puntos_publicados": "17"
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "club": "",
+   "piloto": "ARKAITZ URDANOZ ASENSIO",
+   "piloto_id": "arkaitz-urdanoz-asensio",
+   "posicion": "9",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "11",
+   "puntos_publicados": "11"
+  },
+  {
+   "categoria_id": "tr-3-mas-50",
+   "club": "",
+   "piloto": "DAVID RENALES GOMEZ",
+   "piloto_id": "david-renales-gomez",
+   "posicion": "11",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "9"
+    }
+   ],
+   "puntos": "9",
+   "puntos_publicados": "9"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "piloto": "ANTONIO SILLUE CUCHI",
+   "piloto_id": "antonio-sillue-cuchi",
+   "posicion": "1",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "121",
+   "puntos_publicados": "121"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "piloto": "ERNESTO DABAN MIRO",
+   "piloto_id": "ernesto-daban-miro",
+   "posicion": "2",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "79",
+   "puntos_publicados": "79"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragón",
+   "piloto": "CARLOS PIAZUELO ANDREU",
+   "piloto_id": "carlos-piazuelo-andreu",
+   "posicion": "3",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "10"
+    }
+   ],
+   "puntos": "76",
+   "puntos_publicados": "76"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Calatayud",
+   "piloto": "JOSE ANGEL CORTES IBAÑEZ",
+   "piloto_id": "jose-angel-cortes-ibanez",
+   "posicion": "4",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "9"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "9"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "8"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "9"
+    }
+   ],
+   "puntos": "74",
+   "puntos_publicados": "74"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragón",
+   "piloto": "LUIS ZAFORAS SANCHEZ",
+   "piloto_id": "luis-zaforas-sanchez",
+   "posicion": "5",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "15"
+    }
+   ],
+   "puntos": "57",
+   "puntos_publicados": "57"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "piloto": "MIGUEL ESPINOS PIÑOL",
+   "piloto_id": "miguel-espinos-pinol",
+   "posicion": "6",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "9"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "55",
+   "puntos_publicados": "55"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragón",
+   "piloto": "DANIEL OLIVER PASTOR",
+   "piloto_id": "daniel-oliver-pastor",
+   "posicion": "7",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "53",
+   "puntos_publicados": "53"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "",
+   "piloto": "FERNANDO TOMAS HINOJOSA",
+   "piloto_id": "fernando-tomas-hinojosa",
+   "posicion": "8",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "10"
+    }
+   ],
+   "puntos": "38",
+   "puntos_publicados": "38"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragón",
+   "piloto": "RUBEN SANCHEZ LATORRE",
+   "piloto_id": "ruben-sanchez-latorre",
+   "posicion": "9",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "8"
+    },
+    {
+     "incidencia": "NT",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": ""
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "9"
+    }
+   ],
+   "puntos": "28",
+   "puntos_publicados": "28"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "",
+   "piloto": "FRANCISCO JOSE SANCHEZ LLORET",
+   "piloto_id": "francisco-jose-sanchez-lloret",
+   "posicion": "10",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "20",
+   "puntos_publicados": "20"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "",
+   "piloto": "JOSE SANCHEZ LLORET",
+   "piloto_id": "jose-sanchez-lloret",
+   "posicion": "11",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "20",
+   "puntos_publicados": "20"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "A.D. Cronosport",
+   "piloto": "RAFAEL ABIAN PLATERO",
+   "piloto_id": "rafael-abian-platero",
+   "posicion": "12",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "11",
+   "puntos_publicados": "11"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "",
+   "piloto": "MANUELA RIVIERE CRESPO",
+   "piloto_id": "manuela-riviere-crespo",
+   "posicion": "13",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "8"
+    }
+   ],
+   "puntos": "8",
+   "puntos_publicados": "8"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "",
+   "piloto": "ORIOL SANS TORRES",
+   "piloto_id": "oriol-sans-torres",
+   "posicion": "14",
+   "pruebas": [
+    {
+     "incidencia": "NT",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": ""
+    }
+   ],
+   "puntos": "0",
+   "puntos_publicados": "0"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "M.C. Bajo Aragón",
+   "piloto": "JAVIER OLIVER MONTOLIO",
+   "piloto_id": "javier-oliver-montolio",
+   "posicion": "1",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "15"
+    }
+   ],
+   "puntos": "124",
+   "puntos_publicados": "124"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "M.C. Mequinenza",
+   "piloto": "CARMELO FLORENZA BALLABRIGA",
+   "piloto_id": "carmelo-florenza-ballabriga",
+   "posicion": "2",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "104",
+   "puntos_publicados": "104"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "",
+   "piloto": "FRANCISCO JOSE SANCHEZ LOPEZ",
+   "piloto_id": "francisco-jose-sanchez-lopez",
+   "posicion": "3",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "72",
+   "puntos_publicados": "72"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "M.C. Trial Muel",
+   "piloto": "JOSE JUAN CHARDI ROYO",
+   "piloto_id": "jose-juan-chardi-royo",
+   "posicion": "4",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "9"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "10"
+    }
+   ],
+   "puntos": "64",
+   "puntos_publicados": "64"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "",
+   "piloto": "JAVIER PITARCH TRONCHO",
+   "piloto_id": "javier-pitarch-troncho",
+   "posicion": "5",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "9"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "46",
+   "puntos_publicados": "46"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "M.C. Trial Muel",
+   "piloto": "JOSE MARIA COSCULLUELA SALINAS",
+   "piloto_id": "jose-maria-cosculluela-salinas",
+   "posicion": "6",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "43",
+   "puntos_publicados": "43"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "M.C. Mequinenza",
+   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto_id": "vicente-labaila-cazador",
+   "posicion": "7",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "32",
+   "puntos_publicados": "32"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "M.C. Trial Muel",
+   "piloto": "IGNACIO MARTIN MURILLO",
+   "piloto_id": "ignacio-martin-murillo",
+   "posicion": "8",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "26",
+   "puntos_publicados": "26"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "",
+   "piloto": "JOSEP LLUIS MARCO SASTRE",
+   "piloto_id": "josep-lluis-marco-sastre",
+   "posicion": "9",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "13",
+   "puntos_publicados": "13"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "M.C. Mequinenza",
+   "piloto": "MANUEL SANJUAN CASTELLO",
+   "piloto_id": "manuel-sanjuan-castello",
+   "posicion": "10",
+   "pruebas": [
+    {
+     "incidencia": "NT",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": ""
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "13",
+   "puntos_publicados": "13"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "",
+   "piloto": "ANDRES GALLEN CENI",
+   "piloto_id": "andres-gallen-ceni",
+   "posicion": "11",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "11"
+    }
+   ],
+   "puntos": "11",
+   "puntos_publicados": "11"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "M.C. Trial Muel",
+   "piloto": "RAMON BESTUE SALINAS",
+   "piloto_id": "ramon-bestue-salinas",
+   "posicion": "12",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "10"
+    }
+   ],
+   "puntos": "10",
+   "puntos_publicados": "10"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "",
+   "piloto": "ANTONIO MARTI BALAGUER",
+   "piloto_id": "antonio-marti-balaguer",
+   "posicion": "13",
+   "pruebas": [
+    {
+     "incidencia": "NT",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": ""
+    }
+   ],
+   "puntos": "0",
+   "puntos_publicados": "0"
+  },
+  {
+   "categoria_id": "tr-4-mas-50",
+   "club": "",
+   "piloto": "JOAN TORRAS PIÑOL",
+   "piloto_id": "joan-torras-pinol",
+   "posicion": "14",
+   "pruebas": [
+    {
+     "incidencia": "NT",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": ""
+    }
+   ],
+   "puntos": "0",
+   "puntos_publicados": "0"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "M.C. Andorra",
+   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto_id": "jorge-perez-quilez",
+   "posicion": "1",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "13"
+    }
+   ],
+   "puntos": "113",
+   "puntos_publicados": "113"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "M.C. Trial Matarraña",
+   "piloto": "GABRIEL JAVEGA OMEDAS",
+   "piloto_id": "gabriel-javega-omedas",
+   "posicion": "2",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66833",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66834",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "NT",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": ""
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66840",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "15"
+    }
+   ],
+   "puntos": "92",
+   "puntos_publicados": "92"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "",
+   "piloto": "ALEIX ALCON TORTOSA",
+   "piloto_id": "aleix-alcon-tortosa",
+   "posicion": "3",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66841",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "17"
+    }
+   ],
+   "puntos": "77",
+   "puntos_publicados": "77"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "M.C. Trial Matarraña",
+   "piloto": "LUZ ANTONINO AGUDO",
+   "piloto_id": "luz-antonino-agudo",
+   "posicion": "4",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66846",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "20",
+   "puntos_publicados": "20"
+  },
+  {
+   "categoria_id": "tr-promesas",
+   "club": "",
+   "piloto": "PAULA RENALES ORRIES",
+   "piloto_id": "paula-renales-orries",
+   "posicion": "1",
+   "pruebas": [
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66836",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
+     "prueba_id": "66847",
+     "puntos": "20"
+    }
+   ],
+   "puntos": "40",
+   "puntos_publicados": "40"
+  }
+ ],
+ "edicion": "ar-trial-2026",
+ "federacion": "FARAM",
+ "fuentes": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:39Z",
+   "comprobado": "2026-12-21T21:50Z",
+   "url": "https://faram.es/calendario"
+  },
+  "clasificacion": {
+   "cambiado": "2026-12-21T21:40Z",
+   "comprobado": "2026-12-21T21:50Z",
+   "url": "https://api-fedemoto.podiumsoft.info/file/80378"
+  },
+  "documentos": {
+   "cambiado": "",
+   "comprobado": "",
+   "url": ""
+  }
+ },
+ "modalidad": "moderna",
+ "provisional": true,
+ "pruebas": [
+  {
+   "cartel_url": "https://api-fedemoto.podiumsoft.info/file/72279",
+   "estado": "finalizada",
+   "fin": "2026-02-15",
+   "fuente_url": "https://faram.es/calendario",
+   "horario_texto": "",
+   "horarios_url": "",
+   "inicio": "2026-02-15",
+   "inscripcion_desde": "2026-01-01",
+   "inscripcion_hasta": "2026-02-12",
+   "latitud": "42.13356",
+   "localidad": "Tierz",
+   "longitud": "-0.35489",
+   "nombre": "47º Trial de San Vicente -Tierz- Huesca",
+   "organizador": "Peña Motociclista Oscense",
+   "precision": "municipio",
+   "provincia": "Huesca",
+   "prueba_id": "66833",
+   "reglamento_url": "",
+   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/73971",
+   "vigente": "1"
+  },
+  {
+   "cartel_url": "",
+   "estado": "finalizada",
+   "fin": "2026-02-22",
+   "fuente_url": "https://faram.es/calendario",
+   "horario_texto": "",
+   "horarios_url": "",
+   "inicio": "2026-02-22",
+   "inscripcion_desde": "2026-01-02",
+   "inscripcion_hasta": "2026-02-19",
+   "latitud": "40.97655",
+   "localidad": "Andorra",
+   "longitud": "-0.44721",
+   "nombre": "Trial Andorra 2026",
+   "organizador": "Moto Club Andorra",
+   "precision": "municipio",
+   "provincia": "Teruel",
+   "prueba_id": "66834",
+   "reglamento_url": "",
+   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/74245",
+   "vigente": "1"
+  },
+  {
+   "cartel_url": "https://api-fedemoto.podiumsoft.info/file/74561",
+   "estado": "finalizada",
+   "fin": "2026-03-08",
+   "fuente_url": "https://faram.es/calendario",
+   "horario_texto": "",
+   "horarios_url": "",
+   "inicio": "2026-03-08",
+   "inscripcion_desde": "2026-01-02",
+   "inscripcion_hasta": "2026-03-05",
+   "latitud": "41.23402",
+   "localidad": "Caspe",
+   "longitud": "-0.03945",
+   "nombre": "IX Trial de Caspe",
+   "organizador": "A.D. Cronosport",
+   "precision": "municipio",
+   "provincia": "Zaragoza",
+   "prueba_id": "66836",
+   "reglamento_url": "",
+   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/75122",
+   "vigente": "1"
+  },
+  {
+   "cartel_url": "https://api-fedemoto.podiumsoft.info/file/76194",
+   "estado": "finalizada",
+   "fin": "2026-04-12",
+   "fuente_url": "https://faram.es/calendario",
+   "horario_texto": "",
+   "horarios_url": "",
+   "inicio": "2026-04-12",
+   "inscripcion_desde": "2026-01-02",
+   "inscripcion_hasta": "2026-04-09",
+   "latitud": "41.05",
+   "localidad": "Alcañiz",
+   "longitud": "-0.13333",
+   "nombre": "Trial Alcañiz 2026",
+   "organizador": "Moto Club Bajo Aragon",
+   "precision": "municipio",
+   "provincia": "Teruel",
+   "prueba_id": "66841",
+   "reglamento_url": "",
+   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/76410",
+   "vigente": "1"
+  },
+  {
+   "cartel_url": "https://api-fedemoto.podiumsoft.info/file/76509",
+   "estado": "finalizada",
+   "fin": "2026-05-09",
+   "fuente_url": "https://faram.es/calendario",
+   "horario_texto": "",
+   "horarios_url": "",
+   "inicio": "2026-05-09",
+   "inscripcion_desde": "2026-01-02",
+   "inscripcion_hasta": "2026-05-07",
+   "latitud": "40.92208",
+   "localidad": "Foz-Calanda",
+   "longitud": "-0.26483",
+   "nombre": "VII Trial de Foz Calanda",
+   "organizador": "Club Deportivo Morrón",
+   "precision": "municipio",
+   "provincia": "Teruel",
+   "prueba_id": "66840",
+   "reglamento_url": "",
+   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/77181",
+   "vigente": "1"
+  },
+  {
+   "cartel_url": "https://api-fedemoto.podiumsoft.info/file/79637",
+   "estado": "finalizada",
+   "fin": "2026-10-03",
+   "fuente_url": "https://faram.es/calendario",
+   "horario_texto": "",
+   "horarios_url": "",
+   "inicio": "2026-10-03",
+   "inscripcion_desde": "2026-01-02",
+   "inscripcion_hasta": "2026-10-01",
+   "latitud": "41.05",
+   "localidad": "Alcañiz (MotorLand)",
+   "longitud": "-0.13333",
+   "nombre": "Trial Motorland 2026",
+   "organizador": "Moto Club Bajo Aragon",
+   "precision": "municipio",
+   "provincia": "Teruel",
+   "prueba_id": "66847",
+   "reglamento_url": "",
+   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/79919",
+   "vigente": "1"
+  },
+  {
+   "cartel_url": "",
+   "estado": "finalizada",
+   "fin": "2026-10-18",
+   "fuente_url": "https://faram.es/calendario",
+   "horario_texto": "",
+   "horarios_url": "",
+   "inicio": "2026-10-18",
+   "inscripcion_desde": "2026-01-02",
+   "inscripcion_hasta": "2026-10-15",
+   "latitud": "40.87209",
+   "localidad": "Valderrobres",
+   "longitud": "0.15431",
+   "nombre": "Trial XVI Trial del Matarraña",
+   "organizador": "Trial Matarraña",
+   "precision": "municipio",
+   "provincia": "Teruel",
+   "prueba_id": "66846",
+   "reglamento_url": "",
+   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/80351",
+   "vigente": "1"
+  }
+ ],
+ "resultados": [
+  {
+   "categoria_id": "tr-1",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "3",
+   "piloto": "JORDI SANJUAN VERA",
+   "piloto_id": "jordi-sanjuan-vera",
+   "posicion": "1",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "18",
+   "piloto": "ALEX PIFARRE GUTIERREZ",
+   "piloto_id": "alex-pifarre-gutierrez",
+   "posicion": "2",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "21",
+   "piloto": "RAUL GUIMERA GASULLA",
+   "piloto_id": "raul-guimera-gasulla",
+   "posicion": "3",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "31",
+   "piloto": "GAEL HERNANDEZ MARIMON",
+   "piloto_id": "gael-hernandez-marimon",
+   "posicion": "4",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "44",
+   "piloto": "ADRIA ALBEJANO CUESTA",
+   "piloto_id": "adria-albejano-cuesta",
+   "posicion": "5",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Terra Almenar",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "9",
+   "piloto": "PAU GIRALT ARIZA",
+   "piloto_id": "pau-giralt-ariza",
+   "posicion": "1",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "41",
+   "piloto": "ALVARO COMIN JOVER",
+   "piloto_id": "alvaro-comin-jover",
+   "posicion": "2",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "51",
+   "piloto": "ANDER RUIZ MARKINEZ",
+   "piloto_id": "ander-ruiz-markinez",
+   "posicion": "3",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "52",
+   "piloto": "DAVID PEREZ ROYO",
+   "piloto_id": "david-perez-royo",
+   "posicion": "4",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "A.D. Cronosport",
+   "incidencia": "Retirado",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "DAVID BELTRAN FRANCO",
+   "piloto_id": "david-beltran-franco",
+   "posicion": "5",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "3",
+   "piloto": "DANIEL SANTANA ARELLANO",
+   "piloto_id": "daniel-santana-arellano",
+   "posicion": "1",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "3",
+   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto_id": "daniel-fernandez-martinez",
+   "posicion": "2",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "5",
+   "piloto": "MIKE ANTEQUERA PASTOR",
+   "piloto_id": "mike-antequera-pastor",
+   "posicion": "3",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "6",
+   "piloto": "IOSU ECHEVERRIA ZUZARRETA",
+   "piloto_id": "iosu-echeverria-zuzarreta",
+   "posicion": "4",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "RAFAEL SANCHEZ LOPEZ",
+   "piloto_id": "rafael-sanchez-lopez",
+   "posicion": "5",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "JAVIER PIÑOL TEJEDOR",
+   "piloto_id": "javier-pinol-tejedor",
+   "posicion": "6",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "9",
+   "piloto": "ERNESTO JIMENEZ CACHO",
+   "piloto_id": "ernesto-jimenez-cacho",
+   "posicion": "7",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "9",
+   "piloto": "ARKAITZ URDANOZ ASENSIO",
+   "piloto_id": "arkaitz-urdanoz-asensio",
+   "posicion": "8",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "10",
+   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto_id": "manuel-garcia-fuster",
+   "posicion": "9",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "18",
+   "piloto": "DAVID RENALES GOMEZ",
+   "piloto_id": "david-renales-gomez",
+   "posicion": "10",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "21",
+   "piloto": "FERNANDO RUIZ RIPA",
+   "piloto_id": "fernando-ruiz-ripa",
+   "posicion": "11",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "29",
+   "piloto": "ANDONI URDANOZ ORTIGOSA",
+   "piloto_id": "andoni-urdanoz-ortigosa",
+   "posicion": "12",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "38",
+   "piloto": "ADRIAN CASALS RENALES",
+   "piloto_id": "adrian-casals-renales",
+   "posicion": "13",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "A.D. Aragon Sport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "42",
+   "piloto": "MIGUEL ANGEL MAROTO ROYO",
+   "piloto_id": "miguel-angel-maroto-royo",
+   "posicion": "14",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "Retirado",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "JOSE LUIS FERNANDEZ MARTINEZ",
+   "piloto_id": "jose-luis-fernandez-martinez",
+   "posicion": "15",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "9",
+   "piloto": "CARMELO FLORENZA BALLABRIGA",
+   "piloto_id": "carmelo-florenza-ballabriga",
+   "posicion": "1",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "17",
+   "piloto": "JAVIER OLIVER MONTOLIO",
+   "piloto_id": "javier-oliver-montolio",
+   "posicion": "2",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "21",
+   "piloto": "CARLOS PIAZUELO ANDREU",
+   "piloto_id": "carlos-piazuelo-andreu",
+   "posicion": "3",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "22",
+   "piloto": "JOSE MARIA COSCULLUELA SALINAS",
+   "piloto_id": "jose-maria-cosculluela-salinas",
+   "posicion": "4",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "24",
+   "piloto": "ANTONIO SILLUE CUCHI",
+   "piloto_id": "antonio-sillue-cuchi",
+   "posicion": "5",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "26",
+   "piloto": "IGNACIO MARTIN MURILLO",
+   "piloto_id": "ignacio-martin-murillo",
+   "posicion": "6",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "39",
+   "piloto": "ERNESTO DABAN MIRO",
+   "piloto_id": "ernesto-daban-miro",
+   "posicion": "7",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "41",
+   "piloto": "MIGUEL ESPINOS PIÑOL",
+   "piloto_id": "miguel-espinos-pinol",
+   "posicion": "8",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "42",
+   "piloto": "RUBEN SANCHEZ LATORRE",
+   "piloto_id": "ruben-sanchez-latorre",
+   "posicion": "9",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "44",
+   "piloto": "DANIEL OLIVER PASTOR",
+   "piloto_id": "daniel-oliver-pastor",
+   "posicion": "10",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Calatayud",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "47",
+   "piloto": "JOSE ANGEL CORTES IBAÑEZ",
+   "piloto_id": "jose-angel-cortes-ibanez",
+   "posicion": "11",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "64",
+   "piloto": "JOSE JUAN CHARDI ROYO",
+   "piloto_id": "jose-juan-chardi-royo",
+   "posicion": "12",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "31",
+   "piloto": "GABRIEL JAVEGA OMEDAS",
+   "piloto_id": "gabriel-javega-omedas",
+   "posicion": "1",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "61",
+   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto_id": "jorge-perez-quilez",
+   "posicion": "2",
+   "prueba_id": "66833"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "5",
+   "piloto": "JORDI SANJUAN VERA",
+   "piloto_id": "jordi-sanjuan-vera",
+   "posicion": "1",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "21",
+   "piloto": "RAUL GUIMERA GASULLA",
+   "piloto_id": "raul-guimera-gasulla",
+   "posicion": "2",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "26",
+   "piloto": "SERGIO PUYO VICENTE",
+   "piloto_id": "sergio-puyo-vicente",
+   "posicion": "3",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "43",
+   "piloto": "ALEX PIFARRE GUTIERREZ",
+   "piloto_id": "alex-pifarre-gutierrez",
+   "posicion": "4",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "80",
+   "piloto": "DAVID OLIVER BLASCO",
+   "piloto_id": "david-oliver-blasco",
+   "posicion": "5",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "3",
+   "piloto": "JAIME MIR ARGILES",
+   "piloto_id": "jaime-mir-argiles",
+   "posicion": "1",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Terra Almenar",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "5",
+   "piloto": "PAU GIRALT ARIZA",
+   "piloto_id": "pau-giralt-ariza",
+   "posicion": "2",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "NAZARIO GARCIA LOZANO",
+   "piloto_id": "nazario-garcia-lozano",
+   "posicion": "3",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "11",
+   "piloto": "JAUME MORA ANDREU",
+   "piloto_id": "jaume-mora-andreu",
+   "posicion": "4",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "37",
+   "piloto": "ALVARO COMIN JOVER",
+   "piloto_id": "alvaro-comin-jover",
+   "posicion": "5",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "40",
+   "piloto": "IOSU ECHEVARRIA ZUBIZARRTA",
+   "piloto_id": "iosu-echevarria-zubizarrta",
+   "posicion": "6",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "41",
+   "piloto": "DAVID PEREZ ROYO",
+   "piloto_id": "david-perez-royo",
+   "posicion": "7",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "A.D. Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "43",
+   "piloto": "DAVID BELTRAN FRANCO",
+   "piloto_id": "david-beltran-franco",
+   "posicion": "8",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "49",
+   "piloto": "JOSE LUIS FERNANDEZ MARTINEZ",
+   "piloto_id": "jose-luis-fernandez-martinez",
+   "posicion": "9",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "59",
+   "piloto": "RAUL MONFORT MONFORT",
+   "piloto_id": "raul-monfort-monfort",
+   "posicion": "10",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "70",
+   "piloto": "IÑIGO BEOBIDE ARAMENDIA",
+   "piloto_id": "inigo-beobide-aramendia",
+   "posicion": "11",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "6",
+   "piloto": "RAFAEL SANCHEZ LOPEZ",
+   "piloto_id": "rafael-sanchez-lopez",
+   "posicion": "1",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "7",
+   "piloto": "DANIEL SANTANA ARELLANO",
+   "piloto_id": "daniel-santana-arellano",
+   "posicion": "2",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "11",
+   "piloto": "JOSE MANUEL JURADO RODRIGUEZ",
+   "piloto_id": "jose-manuel-jurado-rodriguez",
+   "posicion": "3",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "15",
+   "piloto": "ERNESTO JIMENEZ CACHO",
+   "piloto_id": "ernesto-jimenez-cacho",
+   "posicion": "4",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "18",
+   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto_id": "daniel-fernandez-martinez",
+   "posicion": "5",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "18",
+   "piloto": "RAUL SAUMELL MICOLAU",
+   "piloto_id": "raul-saumell-micolau",
+   "posicion": "6",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "26",
+   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto_id": "manuel-garcia-fuster",
+   "posicion": "7",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "A.D. Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "27",
+   "piloto": "CRISTIAN POBLADOR GUARDIA",
+   "piloto_id": "cristian-poblador-guardia",
+   "posicion": "8",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "29",
+   "piloto": "ALEX MICOLAU BEL",
+   "piloto_id": "alex-micolau-bel",
+   "posicion": "9",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "37",
+   "piloto": "JAVIER PIÑOL TEJEDOR",
+   "piloto_id": "javier-pinol-tejedor",
+   "posicion": "10",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "A.D. Aragon Sport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "42",
+   "piloto": "MIGUEL ANGEL MAROTO ROYO",
+   "piloto_id": "miguel-angel-maroto-royo",
+   "posicion": "11",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Trial Muel",
+   "incidencia": "Retirado",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "MIKE ANTEQUERA PASTOR",
+   "piloto_id": "mike-antequera-pastor",
+   "posicion": "12",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "14",
+   "piloto": "JAVIER OLIVER MONTOLIO",
+   "piloto_id": "javier-oliver-montolio",
+   "posicion": "1",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "15",
+   "piloto": "CARMELO FLORENZA BALLABRIGA",
+   "piloto_id": "carmelo-florenza-ballabriga",
+   "posicion": "2",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "18",
+   "piloto": "ANTONIO SILLUE CUCHI",
+   "piloto_id": "antonio-sillue-cuchi",
+   "posicion": "3",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "22",
+   "piloto": "ERNESTO DABAN MIRO",
+   "piloto_id": "ernesto-daban-miro",
+   "posicion": "4",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "24",
+   "piloto": "JOSE MARIA COSCULLUELA SALINAS",
+   "piloto_id": "jose-maria-cosculluela-salinas",
+   "posicion": "5",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "30",
+   "piloto": "IGNACIO MARTIN MURILLO",
+   "piloto_id": "ignacio-martin-murillo",
+   "posicion": "6",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "32",
+   "piloto": "CARLOS PIAZUELO ANDREU",
+   "piloto_id": "carlos-piazuelo-andreu",
+   "posicion": "7",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "33",
+   "piloto": "DANIEL OLIVER PASTOR",
+   "piloto_id": "daniel-oliver-pastor",
+   "posicion": "8",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "33",
+   "piloto": "MIGUEL ESPINOS PIÑOL",
+   "piloto_id": "miguel-espinos-pinol",
+   "posicion": "9",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "41",
+   "piloto": "LUIS ZAFORAS SANCHEZ",
+   "piloto_id": "luis-zaforas-sanchez",
+   "posicion": "10",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Calatayud",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "44",
+   "piloto": "JOSE ANGEL CORTES IBAÑEZ",
+   "piloto_id": "jose-angel-cortes-ibanez",
+   "posicion": "11",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "46",
+   "piloto": "RUBEN SANCHEZ LATORRE",
+   "piloto_id": "ruben-sanchez-latorre",
+   "posicion": "12",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "69",
+   "piloto": "JOSE JUAN CHARDI ROYO",
+   "piloto_id": "jose-juan-chardi-royo",
+   "posicion": "13",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "",
+   "incidencia": "Retirado",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "JOAN TORRAS PIÑOL",
+   "piloto_id": "joan-torras-pinol",
+   "posicion": "14",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "Retirado",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "MANUEL SANJUAN CASTELLO",
+   "piloto_id": "manuel-sanjuan-castello",
+   "posicion": "15",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "52",
+   "piloto": "GABRIEL JAVEGA OMEDAS",
+   "piloto_id": "gabriel-javega-omedas",
+   "posicion": "1",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "79",
+   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto_id": "jorge-perez-quilez",
+   "posicion": "2",
+   "prueba_id": "66834"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "17",
+   "piloto": "JORDI SANJUAN VERA",
+   "piloto_id": "jordi-sanjuan-vera",
+   "posicion": "1",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "M.C. Cirbon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "25",
+   "piloto": "CARLOS MONREAL ARNEDO",
+   "piloto_id": "carlos-monreal-arnedo",
+   "posicion": "2",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "38",
+   "piloto": "RAUL GUIMERA GASULLA",
+   "piloto_id": "raul-guimera-gasulla",
+   "posicion": "3",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "47",
+   "piloto": "ALEX PIFARRE GUTIERREZ",
+   "piloto_id": "alex-pifarre-gutierrez",
+   "posicion": "4",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Piera Trial Team Club Sportiu",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "52",
+   "piloto": "GAEL HERNANDEZ MIRAMON",
+   "piloto_id": "gael-hernandez-miramon",
+   "posicion": "5",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "JAIME MIR ARGILES",
+   "piloto_id": "jaime-mir-argiles",
+   "posicion": "1",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "10",
+   "piloto": "NAZARIO GARCIA LOZANO",
+   "piloto_id": "nazario-garcia-lozano",
+   "posicion": "2",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Terra Almenar",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "20",
+   "piloto": "PAU GIRALT ARIZA",
+   "piloto_id": "pau-giralt-ariza",
+   "posicion": "3",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "A.D. Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "44",
+   "piloto": "DAVID BELTRAN FRANCO",
+   "piloto_id": "david-beltran-franco",
+   "posicion": "4",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "50",
+   "piloto": "RAUL MONFORT MONFORT",
+   "piloto_id": "raul-monfort-monfort",
+   "posicion": "5",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "51",
+   "piloto": "DAVID PEREZ ROYO",
+   "piloto_id": "david-perez-royo",
+   "posicion": "6",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "53",
+   "piloto": "IÑIGO BEOBIDE ARAMENDIA",
+   "piloto_id": "inigo-beobide-aramendia",
+   "posicion": "7",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "54",
+   "piloto": "ALVARO COMIN JOVER",
+   "piloto_id": "alvaro-comin-jover",
+   "posicion": "8",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Calahorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "59",
+   "piloto": "IOSU ECHEVARRIA ZUBIZARRTA",
+   "piloto_id": "iosu-echevarria-zubizarrta",
+   "posicion": "9",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "6",
+   "piloto": "RAFAEL SANCHEZ LOPEZ",
+   "piloto_id": "rafael-sanchez-lopez",
+   "posicion": "1",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "6",
+   "piloto": "ERNESTO JIMENEZ CACHO",
+   "piloto_id": "ernesto-jimenez-cacho",
+   "posicion": "2",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "JAVIER PIÑOL TEJEDOR",
+   "piloto_id": "javier-pinol-tejedor",
+   "posicion": "3",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "9",
+   "piloto": "DANIEL SANTANA ARELLANO",
+   "piloto_id": "daniel-santana-arellano",
+   "posicion": "4",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "17",
+   "piloto": "MARIO MICOLAU GERONA",
+   "piloto_id": "mario-micolau-gerona",
+   "posicion": "5",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Tortosa",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "20",
+   "piloto": "MARC ENRIC SALVATELLA GALIANA",
+   "piloto_id": "marc-enric-salvatella-galiana",
+   "posicion": "6",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "21",
+   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto_id": "manuel-garcia-fuster",
+   "posicion": "7",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "24",
+   "piloto": "RAUL SAUMELL MICOLAU",
+   "piloto_id": "raul-saumell-micolau",
+   "posicion": "8",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "25",
+   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto_id": "daniel-fernandez-martinez",
+   "posicion": "9",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "36",
+   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto_id": "vicente-labaila-cazador",
+   "posicion": "10",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Aitona",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "56",
+   "piloto": "ADRIAN CASALS RENALES",
+   "piloto_id": "adrian-casals-renales",
+   "posicion": "11",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "10",
+   "piloto": "CARMELO FLORENZA BALLABRIGA",
+   "piloto_id": "carmelo-florenza-ballabriga",
+   "posicion": "1",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Traiguera",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "11",
+   "piloto": "FRANCISCO JOSE SANCHEZ LOPEZ",
+   "piloto_id": "francisco-jose-sanchez-lopez",
+   "posicion": "2",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "12",
+   "piloto": "JAVIER OLIVER MONTOLIO",
+   "piloto_id": "javier-oliver-montolio",
+   "posicion": "3",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "19",
+   "piloto": "CARLOS PIAZUELO ANDREU",
+   "piloto_id": "carlos-piazuelo-andreu",
+   "posicion": "4",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "19",
+   "piloto": "ANTONIO SILLUE CUCHI",
+   "piloto_id": "antonio-sillue-cuchi",
+   "posicion": "5",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "23",
+   "piloto": "ERNESTO DABAN MIRO",
+   "piloto_id": "ernesto-daban-miro",
+   "posicion": "6",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "24",
+   "piloto": "FERNANDO TOMAS HINOJOSA",
+   "piloto_id": "fernando-tomas-hinojosa",
+   "posicion": "7",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "32",
+   "piloto": "JOSE MARIA COSCULLUELA SALINAS",
+   "piloto_id": "jose-maria-cosculluela-salinas",
+   "posicion": "8",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "A.D. Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "33",
+   "piloto": "RAFAEL ABIAN PLATERO",
+   "piloto_id": "rafael-abian-platero",
+   "posicion": "9",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "33",
+   "piloto": "DANIEL OLIVER PASTOR",
+   "piloto_id": "daniel-oliver-pastor",
+   "posicion": "10",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "37",
+   "piloto": "MIGUEL ESPINOS PIÑOL",
+   "piloto_id": "miguel-espinos-pinol",
+   "posicion": "11",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Calatayud",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "39",
+   "piloto": "JOSE ANGEL CORTES IBAÑEZ",
+   "piloto_id": "jose-angel-cortes-ibanez",
+   "posicion": "12",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Traiguera",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "44",
+   "piloto": "JAVIER PITARCH TRONCHO",
+   "piloto_id": "javier-pitarch-troncho",
+   "posicion": "13",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "53",
+   "piloto": "RAMON BESTUE SALINAS",
+   "piloto_id": "ramon-bestue-salinas",
+   "posicion": "14",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "60",
+   "piloto": "JOSE JUAN CHARDI ROYO",
+   "piloto_id": "jose-juan-chardi-royo",
+   "posicion": "15",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "Retirado",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "RUBEN SANCHEZ LATORRE",
+   "piloto_id": "ruben-sanchez-latorre",
+   "posicion": "16",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "No participó",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "LUIS ZAFORAS SANCHEZ",
+   "piloto_id": "luis-zaforas-sanchez",
+   "posicion": "17",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Cota",
+   "incidencia": "No participó",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "JOSE MIGUEL AMONDARAIN CUADRADO",
+   "piloto_id": "jose-miguel-amondarain-cuadrado",
+   "posicion": "18",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Baix Berguedá",
+   "incidencia": "No participó",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "MARTI SANS ROCA",
+   "piloto_id": "marti-sans-roca",
+   "posicion": "19",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Argilers Trial Club",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "31",
+   "piloto": "ALEIX ALCON TORTOSA",
+   "piloto_id": "aleix-alcon-tortosa",
+   "posicion": "1",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "63",
+   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto_id": "jorge-perez-quilez",
+   "posicion": "2",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Trial Matarraña",
+   "incidencia": "Retirado",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "GABRIEL JAVEGA OMEDAS",
+   "piloto_id": "gabriel-javega-omedas",
+   "posicion": "3",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-promesas",
+   "club": "M.C. Aitona",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "76",
+   "piloto": "PAULA RENALES ORRIES",
+   "piloto_id": "paula-renales-orries",
+   "posicion": "1",
+   "prueba_id": "66836"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "10",
+   "piloto": "RAUL GUIMERA GASULLA",
+   "piloto_id": "raul-guimera-gasulla",
+   "posicion": "1",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "Moto Club Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "31",
+   "piloto": "ALVARO COMIN JOVER",
+   "piloto_id": "alvaro-comin-jover",
+   "posicion": "1",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "Moto Club Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "38",
+   "piloto": "DAVID PEREZ ROYO",
+   "piloto_id": "david-perez-royo",
+   "posicion": "2",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "A.D. Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "39",
+   "piloto": "DAVID BELTRAN FRANCO",
+   "piloto_id": "david-beltran-franco",
+   "posicion": "3",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "Moto Club Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "57",
+   "piloto": "IÑIGO BEOBIDE ARAMENDIA",
+   "piloto_id": "inigo-beobide-aramendia",
+   "posicion": "4",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Moto Club Traiguera",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "2",
+   "piloto": "RAFAEL SANCHEZ LOPEZ",
+   "piloto_id": "rafael-sanchez-lopez",
+   "posicion": "1",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Moto Club Amposta",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "3",
+   "piloto": "ADA MARTI MARGALEF",
+   "piloto_id": "ada-marti-margalef",
+   "posicion": "2",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "A.D. Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "3",
+   "piloto": "CRISTIAN POBLADOR GUARDIA",
+   "piloto_id": "cristian-poblador-guardia",
+   "posicion": "3",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "6",
+   "piloto": "RAUL SAUMELL MICOLAU",
+   "piloto_id": "raul-saumell-micolau",
+   "posicion": "4",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Moto Club Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "7",
+   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto_id": "manuel-garcia-fuster",
+   "posicion": "5",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Moto Club Kabras",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "ERNESTO JIMENEZ CACHO",
+   "piloto_id": "ernesto-jimenez-cacho",
+   "posicion": "6",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Moto Club Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "11",
+   "piloto": "JAVIER PIÑOL TEJEDOR",
+   "piloto_id": "javier-pinol-tejedor",
+   "posicion": "7",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Moto Club Calahorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "12",
+   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto_id": "daniel-fernandez-martinez",
+   "posicion": "8",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "22",
+   "piloto": "MARIO MICOLAU GERONA",
+   "piloto_id": "mario-micolau-gerona",
+   "posicion": "9",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "26",
+   "piloto": "ALEX MICOLAU BEL",
+   "piloto_id": "alex-micolau-bel",
+   "posicion": "10",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Moto Club Aitona",
+   "incidencia": "No participó",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "ADRIAN CASALS RENALES",
+   "piloto_id": "adrian-casals-renales",
+   "posicion": "11",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Moto Club Traiguera",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "0",
+   "piloto": "FRANCISCO JOSE SANCHEZ LOPEZ",
+   "piloto_id": "francisco-jose-sanchez-lopez",
+   "posicion": "1",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Moto Club Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "0",
+   "piloto": "JAVIER OLIVER MONTOLIO",
+   "piloto_id": "javier-oliver-montolio",
+   "posicion": "2",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Moto Club Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "2",
+   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto_id": "vicente-labaila-cazador",
+   "posicion": "3",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Moto Club Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "DANIEL OLIVER PASTOR",
+   "piloto_id": "daniel-oliver-pastor",
+   "posicion": "4",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Moto Club Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "ANTONIO SILLUE CUCHI",
+   "piloto_id": "antonio-sillue-cuchi",
+   "posicion": "5",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Moto Club Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "LUIS ZAFORAS SANCHEZ",
+   "piloto_id": "luis-zaforas-sanchez",
+   "posicion": "6",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Moto Club Calatayud",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "17",
+   "piloto": "JOSE ANGEL CORTES IBAÑEZ",
+   "piloto_id": "jose-angel-cortes-ibanez",
+   "posicion": "7",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Moto Club Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "19",
+   "piloto": "CARLOS PIAZUELO ANDREU",
+   "piloto_id": "carlos-piazuelo-andreu",
+   "posicion": "8",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "A.D. Aragón Sport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "19",
+   "piloto": "FERNANDO TOMAS HINOJOSA",
+   "piloto_id": "fernando-tomas-hinojosa",
+   "posicion": "9",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Moto Club Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "32",
+   "piloto": "RUBEN SANCHEZ LATORRE",
+   "piloto_id": "ruben-sanchez-latorre",
+   "posicion": "10",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Moto Club Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "70",
+   "piloto": "MANUEL SANJUAN CASTELLO",
+   "piloto_id": "manuel-sanjuan-castello",
+   "posicion": "11",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "44",
+   "piloto": "GABRIEL JAVEGA OMEDAS",
+   "piloto_id": "gabriel-javega-omedas",
+   "posicion": "1",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Moto Club Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "69",
+   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto_id": "jorge-perez-quilez",
+   "posicion": "2",
+   "prueba_id": "66840"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "14",
+   "piloto": "JORDI SANJUAN VERA",
+   "piloto_id": "jordi-sanjuan-vera",
+   "posicion": "1",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "16",
+   "piloto": "SERGIO PUYO VICENTE",
+   "piloto_id": "sergio-puyo-vicente",
+   "posicion": "2",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "18",
+   "piloto": "RAUL GUIMERA GASULLA",
+   "piloto_id": "raul-guimera-gasulla",
+   "posicion": "3",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "C.M. Cabanes",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "43",
+   "piloto": "DAVID OLIVER BLASCO",
+   "piloto_id": "david-oliver-blasco",
+   "posicion": "4",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "12",
+   "piloto": "JAIME MIR ARGILES",
+   "piloto_id": "jaime-mir-argiles",
+   "posicion": "1",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "14",
+   "piloto": "SERGIO JULIAN ROMEO",
+   "piloto_id": "sergio-julian-romeo",
+   "posicion": "2",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Tortosa",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "23",
+   "piloto": "NAZARIO GARCIA LOZANO",
+   "piloto_id": "nazario-garcia-lozano",
+   "posicion": "3",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "33",
+   "piloto": "IÑIGO BEOBIDE ARAMENDIA",
+   "piloto_id": "inigo-beobide-aramendia",
+   "posicion": "4",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "C.D. Dorsal 23",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "34",
+   "piloto": "ARKAITZ URDANOZ ASENSIO",
+   "piloto_id": "arkaitz-urdanoz-asensio",
+   "posicion": "5",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Calahorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "35",
+   "piloto": "IOSU ECHEVERRIA ZUBIZARRETA",
+   "piloto_id": "iosu-echeverria-zubizarreta",
+   "posicion": "6",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Calahorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "38",
+   "piloto": "JOSE LUIS FERNANDEZ MARTINEZ",
+   "piloto_id": "jose-luis-fernandez-martinez",
+   "posicion": "7",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "42",
+   "piloto": "DAVID PEREZ ROYO",
+   "piloto_id": "david-perez-royo",
+   "posicion": "8",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "No participó",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "JORDI PARES PANKOVA",
+   "piloto_id": "jordi-pares-pankova",
+   "posicion": "9",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "1",
+   "piloto": "DANIEL SANTANA ARELLANO",
+   "piloto_id": "daniel-santana-arellano",
+   "posicion": "1",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "3",
+   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto_id": "manuel-garcia-fuster",
+   "posicion": "2",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "4",
+   "piloto": "JAVIER PIÑOL TEJEDOR",
+   "piloto_id": "javier-pinol-tejedor",
+   "posicion": "3",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Kabras",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "7",
+   "piloto": "ERNESTO JIMENEZ CACHO",
+   "piloto_id": "ernesto-jimenez-cacho",
+   "posicion": "4",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Villa de Tibi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "ENRIQUE EZEQUIEL PEREZ URBAN",
+   "piloto_id": "enrique-ezequiel-perez-urban",
+   "posicion": "5",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Calahorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "9",
+   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto_id": "daniel-fernandez-martinez",
+   "posicion": "6",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "A.D. Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "11",
+   "piloto": "CRISTIAN POBLADOR GUARDIA",
+   "piloto_id": "cristian-poblador-guardia",
+   "posicion": "7",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Tortosa",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "11",
+   "piloto": "MARC ENRIC SALVATELLA GALIANA",
+   "piloto_id": "marc-enric-salvatella-galiana",
+   "posicion": "8",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "11",
+   "piloto": "MARIO MICOLAU GERONA",
+   "piloto_id": "mario-micolau-gerona",
+   "posicion": "9",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Traiguera",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "12",
+   "piloto": "RAFAEL SANCHEZ LOPEZ",
+   "piloto_id": "rafael-sanchez-lopez",
+   "posicion": "10",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "22",
+   "piloto": "RAUL SAUMELL MICOLAU",
+   "piloto_id": "raul-saumell-micolau",
+   "posicion": "11",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "C.D. Dorsal 23",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "29",
+   "piloto": "ANDONI URDANOZ ORTIGOSA",
+   "piloto_id": "andoni-urdanoz-ortigosa",
+   "posicion": "12",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Trial Muel",
+   "incidencia": "Retirado",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "MIKE ANTEQUERA PASTOR",
+   "piloto_id": "mike-antequera-pastor",
+   "posicion": "13",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Mequinenza",
+   "incidencia": "No participó",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto_id": "vicente-labaila-cazador",
+   "posicion": "14",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "C. Trial La Vila joiosa",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "12",
+   "piloto": "FRANCISCO JOSE SANCHEZ LLORET",
+   "piloto_id": "francisco-jose-sanchez-lloret",
+   "posicion": "1",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "15",
+   "piloto": "JAVIER OLIVER MONTOLIO",
+   "piloto_id": "javier-oliver-montolio",
+   "posicion": "2",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "17",
+   "piloto": "ANTONIO SILLUE CUCHI",
+   "piloto_id": "antonio-sillue-cuchi",
+   "posicion": "3",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "19",
+   "piloto": "CARMELO FLORENZA BALLABRIGA",
+   "piloto_id": "carmelo-florenza-ballabriga",
+   "posicion": "4",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Traiguera",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "20",
+   "piloto": "FRANCISCO JOSE SANCHEZ LOPEZ",
+   "piloto_id": "francisco-jose-sanchez-lopez",
+   "posicion": "5",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Argilers Trial Club",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "26",
+   "piloto": "JOSEP LLUIS MARCO SASTRE",
+   "piloto_id": "josep-lluis-marco-sastre",
+   "posicion": "6",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "A.D. Aragon Sport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "27",
+   "piloto": "FERNANDO TOMAS HINOJOSA",
+   "piloto_id": "fernando-tomas-hinojosa",
+   "posicion": "7",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Calatayud",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "29",
+   "piloto": "JOSE ANGEL CORTES IBAÑEZ",
+   "piloto_id": "jose-angel-cortes-ibanez",
+   "posicion": "8",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "Gracia Racing C. Motociclismo",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "38",
+   "piloto": "ANDRES GALLEN CENI",
+   "piloto_id": "andres-gallen-ceni",
+   "posicion": "9",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "42",
+   "piloto": "JOSE JUAN CHARDI ROYO",
+   "piloto_id": "jose-juan-chardi-royo",
+   "posicion": "10",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Traiguera",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "45",
+   "piloto": "JAVIER PITACH TRONCHO",
+   "piloto_id": "javier-pitach-troncho",
+   "posicion": "11",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Baix Berguedá",
+   "incidencia": "No participó",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "MARTI SANS ROCA",
+   "piloto_id": "marti-sans-roca",
+   "posicion": "12",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Argilers Trial Club",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "22",
+   "piloto": "ALEIX ALCON TORTOSA",
+   "piloto_id": "aleix-alcon-tortosa",
+   "posicion": "1",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "43",
+   "piloto": "GABRIEL JAVEGA OMEDAS",
+   "piloto_id": "gabriel-javega-omedas",
+   "posicion": "2",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "48",
+   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto_id": "jorge-perez-quilez",
+   "posicion": "3",
+   "prueba_id": "66841"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "2",
+   "piloto": "SERGIO RIBAU LOPEZ",
+   "piloto_id": "sergio-ribau-lopez",
+   "posicion": "1",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "M.C.Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "12",
+   "piloto": "JORDI SANJUAN VERA",
+   "piloto_id": "jordi-sanjuan-vera",
+   "posicion": "2",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "31",
+   "piloto": "RAUL GUIMERA GASULLA",
+   "piloto_id": "raul-guimera-gasulla",
+   "posicion": "3",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "35",
+   "piloto": "ALEX PIFARRE GUTIERREZ",
+   "piloto_id": "alex-pifarre-gutierrez",
+   "posicion": "4",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "37",
+   "piloto": "SERGIO PUYO VICENTE",
+   "piloto_id": "sergio-puyo-vicente",
+   "posicion": "5",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "22",
+   "piloto": "PAU GIRALT ARIZA",
+   "piloto_id": "pau-giralt-ariza",
+   "posicion": "1",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "37",
+   "piloto": "JAIME MIR ARGILES",
+   "piloto_id": "jaime-mir-argiles",
+   "posicion": "2",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "38",
+   "piloto": "NAZARIO GARCIA LOZANO",
+   "piloto_id": "nazario-garcia-lozano",
+   "posicion": "3",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "42",
+   "piloto": "CASH SANDERS HARVEY",
+   "piloto_id": "cash-sanders-harvey",
+   "posicion": "4",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "46",
+   "piloto": "BERNARD RIVIERE CINNAMOND",
+   "piloto_id": "bernard-riviere-cinnamond",
+   "posicion": "5",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "66",
+   "piloto": "YAGO PARELLADA CARALT",
+   "piloto_id": "yago-parellada-caralt",
+   "posicion": "6",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "A.D.Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "84",
+   "piloto": "DAVID BELTRAN FRANCO",
+   "piloto_id": "david-beltran-franco",
+   "posicion": "7",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "84",
+   "piloto": "DAVID PEREZ ROYO",
+   "piloto_id": "david-perez-royo",
+   "posicion": "8",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "86",
+   "piloto": "JOAN GONZALEZ BERENGUER",
+   "piloto_id": "joan-gonzalez-berenguer",
+   "posicion": "9",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "88",
+   "piloto": "RAUL MONFORT MPNFORT",
+   "piloto_id": "raul-monfort-mpnfort",
+   "posicion": "10",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "19",
+   "piloto": "RAFAEL SANCHEZ LOPEZ",
+   "piloto_id": "rafael-sanchez-lopez",
+   "posicion": "1",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "29",
+   "piloto": "MARIO MICOLAU GERONA",
+   "piloto_id": "mario-micolau-gerona",
+   "posicion": "2",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "30",
+   "piloto": "JAVIER PIÑOL TEJEDOR",
+   "piloto_id": "javier-pinol-tejedor",
+   "posicion": "3",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "31",
+   "piloto": "RAUL SAUMELL MICOLAU",
+   "piloto_id": "raul-saumell-micolau",
+   "posicion": "4",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "A.D. Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "34",
+   "piloto": "CRISTIAN POBLADOR GUARDIA",
+   "piloto_id": "cristian-poblador-guardia",
+   "posicion": "5",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "36",
+   "piloto": "DANIEL SANTANA ARELLANO",
+   "piloto_id": "daniel-santana-arellano",
+   "posicion": "6",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "46",
+   "piloto": "MAR ENRIC SALVATELLA GALIANA",
+   "piloto_id": "mar-enric-salvatella-galiana",
+   "posicion": "7",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "46",
+   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto_id": "manuel-garcia-fuster",
+   "posicion": "8",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "48",
+   "piloto": "ARNAU GARCIA LLORACH",
+   "piloto_id": "arnau-garcia-llorach",
+   "posicion": "9",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "56",
+   "piloto": "DANIEL MOLES ANTOLI",
+   "piloto_id": "daniel-moles-antoli",
+   "posicion": "10",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "14",
+   "piloto": "FRANCISCO JOSE SANCHEZ LLORET",
+   "piloto_id": "francisco-jose-sanchez-lloret",
+   "posicion": "1",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "17",
+   "piloto": "FRANCISCO JOSE SANCHEZ LOPEZ",
+   "piloto_id": "francisco-jose-sanchez-lopez",
+   "posicion": "2",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "23",
+   "piloto": "VICENTE LABAILA CAZABOR",
+   "piloto_id": "vicente-labaila-cazabor",
+   "posicion": "3",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "27",
+   "piloto": "JAVIER OLIVER MONTOLIO",
+   "piloto_id": "javier-oliver-montolio",
+   "posicion": "4",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "30",
+   "piloto": "ERNESTO DABAN MIRO",
+   "piloto_id": "ernesto-daban-miro",
+   "posicion": "5",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "34",
+   "piloto": "LUIS ZAFORAS SANCHEZ",
+   "piloto_id": "luis-zaforas-sanchez",
+   "posicion": "6",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "34",
+   "piloto": "CARMELO FLORENZA BALLABRIGA",
+   "piloto_id": "carmelo-florenza-ballabriga",
+   "posicion": "7",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "42",
+   "piloto": "ANTONIO SILLUE CUCHI",
+   "piloto_id": "antonio-sillue-cuchi",
+   "posicion": "8",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "45",
+   "piloto": "MIGUEL ESPINOS PIÑOL",
+   "piloto_id": "miguel-espinos-pinol",
+   "posicion": "9",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "49",
+   "piloto": "CARLOS PIAZUELO ANDREU",
+   "piloto_id": "carlos-piazuelo-andreu",
+   "posicion": "10",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Calatayud",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "52",
+   "piloto": "JOSE ANGEL CORTES LATORRE",
+   "piloto_id": "jose-angel-cortes-latorre",
+   "posicion": "11",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "64",
+   "piloto": "MANUELA RIVIERE CRESPO",
+   "piloto_id": "manuela-riviere-crespo",
+   "posicion": "12",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "68",
+   "piloto": "JAVIER PITARCH TRONCHO",
+   "piloto_id": "javier-pitarch-troncho",
+   "posicion": "13",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "77",
+   "piloto": "JOSE JUAN CHARDI ROYO",
+   "piloto_id": "jose-juan-chardi-royo",
+   "posicion": "14",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "31",
+   "piloto": "LUZ ANTONINO AGUDO",
+   "piloto_id": "luz-antonino-agudo",
+   "posicion": "1",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "58",
+   "piloto": "ALEIX ALCON TORTOSA",
+   "piloto_id": "aleix-alcon-tortosa",
+   "posicion": "2",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "64",
+   "piloto": "GABRIEL JAVEGA OMEDAS",
+   "piloto_id": "gabriel-javega-omedas",
+   "posicion": "3",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "73",
+   "piloto": "JORGE PERES QUILEZ",
+   "piloto_id": "jorge-peres-quilez",
+   "posicion": "4",
+   "prueba_id": "66846"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "4",
+   "piloto": "JORDI SANJUAN VERA",
+   "piloto_id": "jordi-sanjuan-vera",
+   "posicion": "1",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "6",
+   "piloto": "RAUL GUIMERA GASULLA",
+   "piloto_id": "raul-guimera-gasulla",
+   "posicion": "2",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-1",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "18",
+   "piloto": "SERGIO PUYO VICENTE",
+   "piloto_id": "sergio-puyo-vicente",
+   "posicion": "3",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "7",
+   "piloto": "JAIME MIR ARGILES",
+   "piloto_id": "jaime-mir-argiles",
+   "posicion": "1",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "SERGIO JULIAN ROMEO",
+   "piloto_id": "sergio-julian-romeo",
+   "posicion": "2",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Tortosa",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "21",
+   "piloto": "NAZARIO GARCIA LOZANO",
+   "piloto_id": "nazario-garcia-lozano",
+   "posicion": "3",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Calahorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "43",
+   "piloto": "IOSU ECHEVARRIA ZUBIZARRETA",
+   "piloto_id": "iosu-echevarria-zubizarreta",
+   "posicion": "4",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "53",
+   "piloto": "DAVID PEREZ ROYO",
+   "piloto_id": "david-perez-royo",
+   "posicion": "5",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "A.D. Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "53",
+   "piloto": "DAVID BELTRAN FRANCO",
+   "piloto_id": "david-beltran-franco",
+   "posicion": "6",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-2",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "74",
+   "piloto": "IÑIGO BEOBIDE ARAMENDIA",
+   "piloto_id": "inigo-beobide-aramendia",
+   "posicion": "7",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Traiguera",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "1",
+   "piloto": "RAFAEL SANCHEZ LOPEZ",
+   "piloto_id": "rafael-sanchez-lopez",
+   "posicion": "1",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "3",
+   "piloto": "JAVIER PIÑOL TEJEDOR",
+   "piloto_id": "javier-pinol-tejedor",
+   "posicion": "2",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "3",
+   "piloto": "MARIO MICOLAU GERONA",
+   "piloto_id": "mario-micolau-gerona",
+   "posicion": "3",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "A.D. Cronosport",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "5",
+   "piloto": "CRISTIAN POBLADOR GUARDIA",
+   "piloto_id": "cristian-poblador-guardia",
+   "posicion": "4",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "6",
+   "piloto": "MANUEL GARCIA FUSTEL",
+   "piloto_id": "manuel-garcia-fustel",
+   "posicion": "5",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Kabras",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "7",
+   "piloto": "ERNESTO JIMENEZ CACHO",
+   "piloto_id": "ernesto-jimenez-cacho",
+   "posicion": "6",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Calahorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "8",
+   "piloto": "DANIEL FERNANDEZ MRTINEZ",
+   "piloto_id": "daniel-fernandez-mrtinez",
+   "posicion": "7",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "9",
+   "piloto": "DANIEL SANTANA ARELLANO",
+   "piloto_id": "daniel-santana-arellano",
+   "posicion": "8",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "Trial Matarraña",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "10",
+   "piloto": "RAUL SAUMELL MICOLAU",
+   "piloto_id": "raul-saumell-micolau",
+   "posicion": "9",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "13",
+   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto_id": "vicente-labaila-cazador",
+   "posicion": "10",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Tortosa",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "14",
+   "piloto": "MARC ENRIC SALVATELLA GALIANA",
+   "piloto_id": "marc-enric-salvatella-galiana",
+   "posicion": "11",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Tortosa",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "15",
+   "piloto": "ARNAU GARCIA LLORACH",
+   "piloto_id": "arnau-garcia-llorach",
+   "posicion": "12",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Tarrega",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "31",
+   "piloto": "JORDI SANS CARDONA",
+   "piloto_id": "jordi-sans-cardona",
+   "posicion": "13",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-3",
+   "club": "M.C. Tortosa",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "57",
+   "piloto": "ADRIAN CASALS RENALES",
+   "piloto_id": "adrian-casals-renales",
+   "posicion": "14",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "4",
+   "piloto": "JAVIER OLIVER MONTOLIO",
+   "piloto_id": "javier-oliver-montolio",
+   "posicion": "1",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "6",
+   "piloto": "CARMELO FLORENZA BALLABRIGA",
+   "piloto_id": "carmelo-florenza-ballabriga",
+   "posicion": "2",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Mequinenza",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "9",
+   "piloto": "ANTONIO SILLUE CUCHI",
+   "piloto_id": "antonio-sillue-cuchi",
+   "posicion": "3",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Bajo Aragon",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "10",
+   "piloto": "LUIS ZAFORAS SANCHEZ",
+   "piloto_id": "luis-zaforas-sanchez",
+   "posicion": "4",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "16",
+   "piloto": "ERNESTO DABAN MIRO",
+   "piloto_id": "ernesto-daban-miro",
+   "posicion": "5",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Calatayud",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "28",
+   "piloto": "JOSE ANGEL CORTES IBAÑEZ",
+   "piloto_id": "jose-angel-cortes-ibanez",
+   "posicion": "6",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Saidi",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "30",
+   "piloto": "MIGUEL ESPINOS PIÑOL",
+   "piloto_id": "miguel-espinos-pinol",
+   "posicion": "7",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Traiguera",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "42",
+   "piloto": "JAVIER PITACH TRONCHO",
+   "piloto_id": "javier-pitach-troncho",
+   "posicion": "8",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Trial Muel",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "56",
+   "piloto": "JOSE JUAN CHARDI ROYO",
+   "piloto_id": "jose-juan-chardi-royo",
+   "posicion": "9",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Tarrega",
+   "incidencia": "Retirado",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "ORIOL SANS TORRES",
+   "piloto_id": "oriol-sans-torres",
+   "posicion": "10",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-4",
+   "club": "M.C. Tarrega",
+   "incidencia": "Retirado",
+   "jornada": "1",
+   "penalizacion": "",
+   "piloto": "ANTONIO MARTI BALAGUER",
+   "piloto_id": "antonio-marti-balaguer",
+   "posicion": "11",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "Argilers Trial Clyub",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "13",
+   "piloto": "ALEX ALCON TORTOSA",
+   "piloto_id": "alex-alcon-tortosa",
+   "posicion": "1",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-cadete",
+   "club": "M.C. Andorra",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "55",
+   "piloto": "JORGE PERZ QUILEZ",
+   "piloto_id": "jorge-perz-quilez",
+   "posicion": "2",
+   "prueba_id": "66847"
+  },
+  {
+   "categoria_id": "tr-promesas",
+   "club": "M.C. Aitona",
+   "incidencia": "",
+   "jornada": "1",
+   "penalizacion": "73",
+   "piloto": "PAULA RENALES ORRIES",
+   "piloto_id": "paula-renales-orries",
+   "posicion": "1",
+   "prueba_id": "66847"
+  }
+ ],
+ "temporada": 2026,
+ "web": "https://faram.es/campeonatos"
+}

@@ -1,0 +1,26 @@
+{
+  "temporadas": [2026, 2027],
+  "ambitos": [
+    {"id": "ar", "nombre": "Aragón", "tipo": "autonomico", "federacion": "FARAM", "web": "https://faram.es/"},
+    {"id": "es", "nombre": "España", "tipo": "nacional", "federacion": "RFME", "web": "https://rfme.com/"}
+  ],
+  "fuentes": {
+    "rfme": {"importador": "rfme", "ajax": "https://rfme.com/wp-admin/admin-ajax.php", "calendario": "https://rfme.com/calendario-campeonatos/", "clasificaciones": "https://rfme.com/campeonatos/clasificaciones/"},
+    "faram": {"importador": "faram", "ajax": "https://faram.es/wp-admin/admin-ajax.php", "calendario": "https://faram.es/calendario", "clasificaciones": "https://faram.es/campeonatos"}
+  },
+  "campeonatos": [
+    {"id": "ar-trial", "ambito": "ar", "fuente": "faram", "modalidad": "moderna", "nombre": "Campeonato de Aragón de Trial",
+     "patron": "^{temporada} - Trial - .*Arag", "clasificacion": true, "web": "https://faram.es/campeonatos",
+     "categorias": ["TR-1", "TR-2", "TR-3", "TR-3+50", "TR-4", "TR-4+50", "TR-CADETE", "TR-PROMESAS"]},
+    {"id": "es-trial", "ambito": "es", "fuente": "rfme", "modalidad": "moderna", "nombre": "Campeonato de España de Trial",
+     "patron": "^Campeonato de España de Trial - ", "clasificacion": true, "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/",
+     "categorias": ["TR1", "TR2", "Femenino TR1", "Junior", "Cadete 125cc.", "Cadete (Copa)", "Femenino TR2", "Juvenil A", "Juvenil B", "TR3", "TR4", "TR5 A", "TR5 B", "Veterano A", "Veterano B"],
+     "titulos": {"Campeonato de España": ["TR1", "TR2", "Femenino TR1", "Junior", "Cadete 125cc."], "Copa de España": ["Cadete (Copa)", "Femenino TR2", "Juvenil A", "Juvenil B"], "Trofeo Nacional": ["TR3", "TR4", "TR5 A", "TR5 B", "Veterano A", "Veterano B"]}},
+    {"id": "es-trial-clasicas", "ambito": "es", "fuente": "rfme", "modalidad": "clasica", "nombre": "Copa de España de Trial Clásicas",
+     "patron": "^Copa de España de Trial Clásicas - ", "clasificacion": true, "web": "https://rfme.com/campeonatos/copa-de-espana-de-trial-clasicas/",
+     "categorias": ["PRE-75 Amarillos", "CLÁSICOS - Manuel Soler", "POSTCLÁSICAS Amarillos", "PRE-80 Verdes", "TRIALEROS", "POSTCLÁSICAS Verdes", "EXPERTOS", "POSTCLÁSICAS Azules"],
+     "niveles": {"Amarillo": ["PRE-75 Amarillos", "CLÁSICOS - Manuel Soler", "POSTCLÁSICAS Amarillos"], "Verde": ["PRE-80 Verdes", "TRIALEROS", "POSTCLÁSICAS Verdes"], "Azul": ["EXPERTOS", "POSTCLÁSICAS Azules"]}},
+    {"id": "es-autonomias", "ambito": "es", "fuente": "rfme", "modalidad": "moderna", "nombre": "Trofeo del Trial de las Autonomías",
+     "patron": "^Trofeo del Trial de las Autonomías - ", "clasificacion": false, "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/", "categorias": []}
+  ]
+}

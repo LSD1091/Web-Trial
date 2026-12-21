@@ -1,0 +1,9 @@
+categoria_id,nombre,titulo,nivel,orden
+pre-75-amarillos,PRE-75 Amarillos,,Amarillo,1
+clasicos-manuel-soler,CLÁSICOS - Manuel Soler,,Amarillo,2
+postclasicas-amarillos,POSTCLÁSICAS Amarillos,,Amarillo,3
+pre-80-verdes,PRE-80 Verdes,,Verde,4
+trialeros,TRIALEROS,,Verde,5
+postclasicas-verdes,POSTCLÁSICAS Verdes,,Verde,6
+expertos,EXPERTOS,,Azul,7
+postclasicas-azules,POSTCLÁSICAS Azules,,Azul,8

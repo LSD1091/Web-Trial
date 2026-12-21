@@ -1,0 +1,16 @@
+categoria_id,nombre,titulo,nivel,orden
+tr1,TR1,Campeonato de España,,1
+tr2,TR2,Campeonato de España,,2
+femenino-tr1,Femenino TR1,Campeonato de España,,3
+junior,Junior,Campeonato de España,,4
+cadete-125cc,Cadete 125cc.,Campeonato de España,,5
+cadete-copa,Cadete (Copa),Copa de España,,6
+femenino-tr2,Femenino TR2,Copa de España,,7
+juvenil-a,Juvenil A,Copa de España,,8
+juvenil-b,Juvenil B,Copa de España,,9
+tr3,TR3,Trofeo Nacional,,10
+tr4,TR4,Trofeo Nacional,,11
+tr5-a,TR5 A,Trofeo Nacional,,12
+tr5-b,TR5 B,Trofeo Nacional,,13
+veterano-a,Veterano A,Trofeo Nacional,,14
+veterano-b,Veterano B,Trofeo Nacional,,15

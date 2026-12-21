@@ -1,0 +1,47 @@
+{
+ "ambito": "es",
+ "ambito_nombre": "España",
+ "campeonato": "Trofeo del Trial de las Autonomías",
+ "campeonato_id": "es-autonomias",
+ "categorias": [],
+ "clasificaciones": [],
+ "edicion": "es-autonomias-2027",
+ "federacion": "RFME",
+ "fuentes": {
+  "calendario": {
+   "cambiado": "2026-12-21T21:40Z",
+   "comprobado": "2026-12-21T21:48Z",
+   "url": "https://rfme.com/calendario-campeonatos/"
+  }
+ },
+ "modalidad": "moderna",
+ "provisional": false,
+ "pruebas": [
+  {
+   "cartel_url": "",
+   "estado": "por_confirmar",
+   "fin": "2027-11-14",
+   "fuente_url": "https://rfme.com/wp-content/uploads/2026/12/3010_Trial_28nov.pdf",
+   "horario_texto": "",
+   "horarios_url": "",
+   "inicio": "2027-11-14",
+   "inscripcion_desde": "",
+   "inscripcion_hasta": "",
+   "latitud": "",
+   "localidad": "",
+   "longitud": "",
+   "manual": "1",
+   "nombre": "Trofeo del Trial de las Autonomías",
+   "organizador": "",
+   "precision": "",
+   "provincia": "",
+   "prueba_id": "manual-autonomias-2027",
+   "reglamento_url": "",
+   "resultados_url": "",
+   "vigente": "1"
+  }
+ ],
+ "resultados": [],
+ "temporada": 2027,
+ "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/"
+}

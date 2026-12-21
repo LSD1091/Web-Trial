@@ -1,0 +1,88 @@
+categoria_id,posicion,piloto_id,piloto,club,puntos,puntos_publicados
+tr-1,1,jordi-sanjuan-vera,JORDI SANJUAN VERA,M.C. Mequinenza,117,117
+tr-1,2,raul-guimera-gasulla,RAUL GUIMERA GASULLA,M.C. Trial Matarraña,114,114
+tr-1,3,sergio-puyo-vicente,SERGIO PUYO VICENTE,M.C. Trial Matarraña,58,58
+tr-1,4,alex-pifarre-gutierrez,ALEX PIFARRE GUTIERREZ,,56,56
+tr-1,5,gael-hernandez-miramon,GAEL HERNANDEZ MIRAMON,,24,24
+tr-1,6,david-oliver-blasco,DAVID OLIVER BLASCO,,24,24
+tr-1,7,sergio-ribau-lopez,SERGIO RIBAU LOPEZ,,20,20
+tr-1,8,carlos-monreal-arnedo,CARLOS MONREAL ARNEDO,,17,17
+tr-1,9,adria-albejano-cuesta,ADRIA ALBEJANO CUESTA,,11,11
+tr-2,1,jaime-mir-argiles,JAIME MIR ARGILES,MC Bajo Aragón,97,97
+tr-2,2,nazario-garcia-lozano,NAZARIO GARCIA LOZANO,,77,77
+tr-2,3,david-perez-royo,DAVID PEREZ ROYO,MC Andorra,76,76
+tr-2,4,pau-giralt-ariza,PAU GIRALT ARIZA,,72,72
+tr-2,5,david-beltran-franco,DAVID BELTRAN FRANCO,AD Cronosport,66,66
+tr-2,6,alvaro-comin-jover,ALVARO COMIN JOVER,MC Trial Muel,56,56
+tr-2,7,inigo-beobide-aramendia,IÑIGO BEOBIDE ARAMENDIA,MC Trial Muel,49,49
+tr-2,8,iosu-echeverria-zubizarreta,IOSU ECHEVERRIA ZUBIZARRETA,,40,40
+tr-2,9,sergio-julian-romeo,SERGIO JULIAN ROMEO,MC Bajo Aragón,34,34
+tr-2,10,raul-monfort-monfort,RAUL MONFORT MONFORT,,23,23
+tr-2,11,jose-luis-fernandez-martinez,JOSE LUIS FERNANDEZ MARTINEZ,,16,16
+tr-2,12,ander-ruiz-markinez,ANDER RUIZ MARKINEZ,,15,15
+tr-2,13,jaume-mora-andreu,JAUME MORA ANDREU,,13,13
+tr-2,14,cash-sanders-harvey,CASH SANDERS HARVEY,,13,13
+tr-2,15,arkaitz-urdanoz-asensio,ARKAITZ URDANOZ ASENSIO,,11,11
+tr-2,16,bernard-riviere-cinnamond,BERNARD RIVIERE CINNAMOND,,11,11
+tr-2,17,yago-parellada-caralt,YAGO PARELLADA CARALT,,10,10
+tr-2,18,joan-gonzalez-berenguer,JOAN GONZALEZ BERENGUER,,7,7
+tr-3,1,ernesto-jimenez-cacho,ERNESTO JIMENEZ CACHO,,102,102
+tr-3,2,daniel-fernandez-martinez,DANIEL FERNANDEZ MARTINEZ,,89,89
+tr-3,3,raul-saumell-micolau,RAUL SAUMELL MICOLAU,M.C Trial Matarraña,86,86
+tr-3,4,cristian-poblador-guardia,CRISTIAN POBLADOR GUARDIA,A.D. Cronosport,78,78
+tr-3,5,marc-enric-salvatella-galiana,MARC ENRIC SALVATELLA GALIANA,,54,54
+tr-3,6,adrian-casals-renales,ADRIAN CASALS RENALES,,30,30
+tr-3,7,arnau-garcia-llorach,ARNAU GARCIA LLORACH,,23,23
+tr-3,8,ada-marti-margalef,ADA MARTI MARGALEF,,20,20
+tr-3,9,jose-manuel-jurado-rodriguez,JOSE MANUEL JURADO RODRIGUEZ,,20,20
+tr-3,10,alez-micolau-bel,ALEZ MICOLAU BEL,M.C. Mequinenza,20,20
+tr-3,11,miguel-angel-maroto-royo,MIGUEL ANGEL MAROTO ROYO,A.D. Aragón Sport,19,19
+tr-3,12,iosu-echeverria-zubizarreta,IOSU ECHEVERRIA ZUBIZARRETA,,17,17
+tr-3,13,enrique-ezequiel-perez-urban,ENRIQUE EZEQUIEL PEREZ URBAN,,17,17
+tr-3,14,fernando-ruiz-ripa,FERNANDO RUIZ RIPA,,13,13
+tr-3,15,daniel-moles-antoli,DANIEL MOLES ANTOLI,,11,11
+tr-3,16,jordi-sans-cardona,JORDI SANS CARDONA,,9,9
+tr-3,17,jose-luis-fernandez-martinez,JOSE LUIS FERNANDEZ MARTINEZ,,0,0
+tr-3-mas-50,1,rafael-sanchez-lopez,RAFAEL SANCHEZ LOPEZ,,126,126
+tr-3-mas-50,2,javier-pinol-tejedor,JAVIER PIÑOL TEJEDOR,M.C. Mequinenza,105,105
+tr-3-mas-50,3,daniel-santana-arellano,DANIEL SANTANA ARELLANO,M.C. Trial Muel,96,96
+tr-3-mas-50,4,manuel-garcia-fuster,MANUEL GARCIA FUSTER,M.C. Bajo Aragón,94,94
+tr-3-mas-50,5,mario-micolau-gerona,MARIO MICOLAU GERONA,M.C. Trial Matarraña,71,71
+tr-3-mas-50,6,vicente-labaila-cazador,VICENTE LABAILA CAZADOR,M.C. Mequinenza,20,20
+tr-3-mas-50,7,andoni-urdanoz-ortigosa,ANDONI URDANOZ ORTIGOSA,,18,18
+tr-3-mas-50,8,mike-antequera-pastor,MIKE ANTEQUERA PASTOR,M.C. Trial Muel,17,17
+tr-3-mas-50,9,arkaitz-urdanoz-asensio,ARKAITZ URDANOZ ASENSIO,,11,11
+tr-3-mas-50,11,david-renales-gomez,DAVID RENALES GOMEZ,,9,9
+tr-4,1,antonio-sillue-cuchi,ANTONIO SILLUE CUCHI,M.C. Mequinenza,121,121
+tr-4,2,ernesto-daban-miro,ERNESTO DABAN MIRO,M.C. Saidi,79,79
+tr-4,3,carlos-piazuelo-andreu,CARLOS PIAZUELO ANDREU,M.C. Bajo Aragón,76,76
+tr-4,4,jose-angel-cortes-ibanez,JOSE ANGEL CORTES IBAÑEZ,M.C. Calatayud,74,74
+tr-4,5,luis-zaforas-sanchez,LUIS ZAFORAS SANCHEZ,M.C. Bajo Aragón,57,57
+tr-4,6,miguel-espinos-pinol,MIGUEL ESPINOS PIÑOL,M.C. Saidi,55,55
+tr-4,7,daniel-oliver-pastor,DANIEL OLIVER PASTOR,M.C. Bajo Aragón,53,53
+tr-4,8,fernando-tomas-hinojosa,FERNANDO TOMAS HINOJOSA,,38,38
+tr-4,9,ruben-sanchez-latorre,RUBEN SANCHEZ LATORRE,M.C. Bajo Aragón,28,28
+tr-4,10,francisco-jose-sanchez-lloret,FRANCISCO JOSE SANCHEZ LLORET,,20,20
+tr-4,11,jose-sanchez-lloret,JOSE SANCHEZ LLORET,,20,20
+tr-4,12,rafael-abian-platero,RAFAEL ABIAN PLATERO,A.D. Cronosport,11,11
+tr-4,13,manuela-riviere-crespo,MANUELA RIVIERE CRESPO,,8,8
+tr-4,14,oriol-sans-torres,ORIOL SANS TORRES,,0,0
+tr-4-mas-50,1,javier-oliver-montolio,JAVIER OLIVER MONTOLIO,M.C. Bajo Aragón,124,124
+tr-4-mas-50,2,carmelo-florenza-ballabriga,CARMELO FLORENZA BALLABRIGA,M.C. Mequinenza,104,104
+tr-4-mas-50,3,francisco-jose-sanchez-lopez,FRANCISCO JOSE SANCHEZ LOPEZ,,72,72
+tr-4-mas-50,4,jose-juan-chardi-royo,JOSE JUAN CHARDI ROYO,M.C. Trial Muel,64,64
+tr-4-mas-50,5,javier-pitarch-troncho,JAVIER PITARCH TRONCHO,,46,46
+tr-4-mas-50,6,jose-maria-cosculluela-salinas,JOSE MARIA COSCULLUELA SALINAS,M.C. Trial Muel,43,43
+tr-4-mas-50,7,vicente-labaila-cazador,VICENTE LABAILA CAZADOR,M.C. Mequinenza,32,32
+tr-4-mas-50,8,ignacio-martin-murillo,IGNACIO MARTIN MURILLO,M.C. Trial Muel,26,26
+tr-4-mas-50,9,josep-lluis-marco-sastre,JOSEP LLUIS MARCO SASTRE,,13,13
+tr-4-mas-50,10,manuel-sanjuan-castello,MANUEL SANJUAN CASTELLO,M.C. Mequinenza,13,13
+tr-4-mas-50,11,andres-gallen-ceni,ANDRES GALLEN CENI,,11,11
+tr-4-mas-50,12,ramon-bestue-salinas,RAMON BESTUE SALINAS,M.C. Trial Muel,10,10
+tr-4-mas-50,13,antonio-marti-balaguer,ANTONIO MARTI BALAGUER,,0,0
+tr-4-mas-50,14,joan-torras-pinol,JOAN TORRAS PIÑOL,,0,0
+tr-cadete,1,jorge-perez-quilez,JORGE PEREZ QUILEZ,M.C. Andorra,113,113
+tr-cadete,2,gabriel-javega-omedas,GABRIEL JAVEGA OMEDAS,M.C. Trial Matarraña,92,92
+tr-cadete,3,aleix-alcon-tortosa,ALEIX ALCON TORTOSA,,77,77
+tr-cadete,4,luz-antonino-agudo,LUZ ANTONINO AGUDO,M.C. Trial Matarraña,20,20
+tr-promesas,1,paula-renales-orries,PAULA RENALES ORRIES,,40,40

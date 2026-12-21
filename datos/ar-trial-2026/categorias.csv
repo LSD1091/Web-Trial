@@ -1,0 +1,9 @@
+categoria_id,nombre,titulo,nivel,orden
+tr-1,TR-1,,,1
+tr-2,TR-2,,,2
+tr-3,TR-3,,,3
+tr-3-mas-50,TR-3+50,,,4
+tr-4,TR-4,,,5
+tr-4-mas-50,TR-4+50,,,6
+tr-cadete,TR-CADETE,,,7
+tr-promesas,TR-PROMESAS,,,8
