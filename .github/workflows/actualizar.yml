@@ -1,0 +1,108 @@
+# Lee las fuentes oficiales, guarda los datos nuevos y publica la web.
+name: Actualizar y publicar
+on:
+  schedule:            # Horas en UTC. GitHub puede retrasarlas.
+    - cron: "17 4 * * *"    # Cada día.
+    - cron: "37 18 * * 1"   # Lunes por la tarde: relee también las pruebas antiguas.
+  workflow_dispatch:   # Botón «Run workflow».
+    inputs:
+      completo:
+        description: Releer también las pruebas antiguas
+        type: boolean
+        default: false
+  push:                # Al cambiar la web o los datos manuales no se consulta ninguna fuente.
+    branches: [main]
+    paths-ignore: ["docs/**", "README.md", "revision/**"]
+permissions:
+  contents: read
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Pruebas automáticas
+        run: python -m unittest discover -s tests
+      - name: Leer las fuentes
+        id: leer
+        continue-on-error: true
+        shell: bash
+        env:
+          COMPLETO: ${{ github.event.schedule == '37 18 * * 1' || inputs.completo == true }}
+        run: |
+          set -o pipefail
+          opciones=""
+          [ "$COMPLETO" = "true" ] && opciones="--completo"
+          [ "$GITHUB_EVENT_NAME" = "push" ] && opciones="--sin-red"
+          python -m importadores $opciones | tee salida.txt && exit 0
+          echo "Ha fallado algo. Se reintenta una vez dentro de 10 minutos."
+          sleep 600
+          python -m importadores $opciones | tee salida.txt
+      - name: Resumen
+        if: always()
+        run: |
+          { echo '```'; cat salida.txt 2>/dev/null || echo "No llegó a leer las fuentes."; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Guardar los datos nuevos   # También si falló una fuente: lo demás es válido.
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos publicado revision
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Actualizar datos"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+      - name: Preparar la web
+        run: |
+          mkdir _site
+          cp -r index.html sw.js manifest.webmanifest iconos leaflet fuentes publicado _site/
+          version=$(cat index.html sw.js manifest.webmanifest iconos/* leaflet/leaflet.* fuentes/* | sha256sum | cut -c1-12)
+          sed -i "s/__VERSION__/$version/" _site/sw.js
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - name: Avisar si falla, o cerrar el aviso si ya funciona
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          LECTURA: ${{ steps.leer.outcome }}
+          TRABAJO: ${{ job.status }}
+          ENLACE: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          titulo="La actualización de datos ha fallado"
+          abierta=$(gh issue list --state open --search "in:title \"$titulo\"" --json number,title --jq "map(select(.title == \"$titulo\")) | .[0].number // empty")
+          if [ "$LECTURA" = "success" ] && [ "$TRABAJO" = "success" ]; then
+            # Un cambio manual no consulta las fuentes: no demuestra que ya funcionen.
+            if [ -n "$abierta" ] && [ "$GITHUB_EVENT_NAME" != "push" ]; then gh issue close "$abierta" --comment "Vuelve a funcionar: $ENLACE"; fi
+            exit 0
+          fi
+          { echo "La web sigue mostrando los últimos datos válidos."; echo; echo '```'
+            grep '^ERROR' salida.txt 2>/dev/null || echo "El proceso se detuvo antes de leer las fuentes."
+            echo '```'; echo; echo "Registro completo: $ENLACE"; echo "Qué hacer: apartado «Si algo falla» del README."; } > aviso.md
+          if [ -n "$abierta" ]; then gh issue comment "$abierta" --body-file aviso.md; else gh issue create --title "$titulo" --body-file aviso.md; fi
+  publicar:
+    needs: datos
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.web.outputs.page_url }}
+    steps:
+      - id: web
+        uses: actions/deploy-pages@v5

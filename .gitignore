@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .cache/
 .venv/
+salida.txt
+aviso.md
+_site/

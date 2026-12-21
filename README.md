@@ -1,9 +1,45 @@
 # Trial: Aragón y España
 
 Datos de calendario y clasificaciones de trial en moto, moderno y de clásicas, tomados de la FARAM y la RFME.
-Fases 2 y 3: datos, importadores y web (`index.html`). La actualización diaria, el modo sin conexión y la publicación llegarán en la fase 4.
+La web se publica en https://lsd1091.github.io/Web-Trial/ y se actualiza sola.
 
 > Web no oficial. Pendiente de autorización de la RFME y la FARAM.
+
+## Puesta en marcha (una sola vez)
+
+En GitHub: **Settings → Pages → Build and deployment → Source → GitHub Actions**.
+Después, **Actions → Actualizar y publicar → Run workflow**.
+
+## Qué ocurre solo
+
+| Cuándo | Qué hace |
+|---|---|
+| Cada día, 04:17 UTC | Lee la FARAM y la RFME, guarda los cambios y publica la web |
+| Lunes, 18:37 UTC | Lo mismo, releyendo también las pruebas antiguas |
+| Al cambiar un archivo en GitHub | Aplica lo manual y publica, sin consultar las fuentes |
+| Cuando quieras | **Actions → Actualizar y publicar → Run workflow** |
+
+GitHub puede retrasar las horas. No hay claves ni contraseñas que guardar.
+
+## Si algo falla
+
+Se reintenta a los 10 minutos. Si vuelve a fallar, se abre una incidencia en la pestaña **Issues** y GitHub te avisa
+según tus preferencias de notificación. La web sigue con los últimos datos válidos, y la incidencia se cierra sola al recuperarse.
+
+| Mensaje | Qué hacer |
+|---|---|
+| `HTTP Error 500`, `timed out`, `llega vacía` | La web oficial está caída o saturada. Espera al día siguiente |
+| `formato inesperado`, `¿ha cambiado el formato?` | Han cambiado su web: hay que adaptar el importador. Mientras, usa `manual/` |
+| `HTTP Error 403` | Han bloqueado la lectura automática. No se intenta saltar: carga los datos a mano |
+| Han desaparecido categorías o muchos pilotos | Comprueba la fuente. Si el cambio es real, hay que aceptarlo borrando esa edición en `datos/` y releyendo |
+| La publicación (`publicar`) falla | Revisa que Pages esté en «GitHub Actions» |
+
+Si durante 60 días no hay cambios en el repositorio, GitHub apaga la actualización programada: se reactiva en **Actions**.
+
+## Cada temporada
+
+Añade el año a `temporadas` en `config/fuentes.json`. Los nombres de sedes nuevas van en `config/lugares.csv` con sus coordenadas;
+sin ellas, la prueba sale sin distancia ni punto en el mapa.
 
 ## Carpetas
 
@@ -13,6 +49,7 @@ Fases 2 y 3: datos, importadores y web (`index.html`). La actualización diaria,
 | `manual/` | Correcciones, alias, retiradas y cargas a mano | **Sí** |
 | `datos/` | Lo importado, tal como se publica | No: se sobrescribe |
 | `publicado/` | JSON que leerá la web, con lo manual ya aplicado | No |
+| `index.html`, `sw.js`, `manifest.webmanifest` | La web, el uso sin conexión y la instalación | Solo para cambiar la web |
 | `revision/` | Nombres de piloto que se parecen | Solo consultar |
 
 ## Uso
@@ -34,6 +71,7 @@ Si una fuente falla, el comando termina con error y se quedan los últimos datos
 
 La web lee `publicado/`. Leaflet (`leaflet/`) y las letras Barlow (`fuentes/`) van incluidas; solo el fondo del mapa se pide a OpenStreetMap.
 Los favoritos se guardan en el navegador de cada persona. Si las actas de un campeonato llevan fotos, `actas_con_fotos` en `config/fuentes.json` evita enlazarlas.
+Para instalarla en el móvil: botón «Instalar» al pie (Android) o Compartir → Añadir a pantalla de inicio (iPhone).
 
 ## Corregir un dato
 
