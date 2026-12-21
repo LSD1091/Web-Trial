@@ -1,9 +1,9 @@
 # Trial: Aragón y España
 
 Datos de calendario y clasificaciones de trial en moto, moderno y de clásicas, tomados de la FARAM y la RFME.
-Fase 2: datos e importadores. La web y la ejecución diaria llegarán en las fases 3 y 4.
+Fases 2 y 3: datos, importadores y web (`index.html`). La actualización diaria, el modo sin conexión y la publicación llegarán en la fase 4.
 
-> Antes de hacer público este repositorio o la web, hay que pedir autorización a la RFME y a la FARAM.
+> Web no oficial. Pendiente de autorización de la RFME y la FARAM.
 
 ## Carpetas
 
@@ -27,6 +27,13 @@ Fase 2: datos e importadores. La web y la ejecución diaria llegarán en las fas
 
 La RFME deja de responder si se le pregunta deprisa. Por eso hay pausas y la primera carga tarda varios minutos.
 Si una fuente falla, el comando termina con error y se quedan los últimos datos válidos.
+
+## Ver la web en tu ordenador
+
+    python -m http.server        # y abre http://localhost:8000
+
+La web lee `publicado/`. Leaflet (`leaflet/`) y las letras Barlow (`fuentes/`) van incluidas; solo el fondo del mapa se pide a OpenStreetMap.
+Los favoritos se guardan en el navegador de cada persona. Si las actas de un campeonato llevan fotos, `actas_con_fotos` en `config/fuentes.json` evita enlazarlas.
 
 ## Corregir un dato
 
@@ -61,4 +68,4 @@ si no, hace falta un importador nuevo con las mismas funciones que `importadores
 
 ## Créditos
 
-Coordenadas aproximadas de los municipios: GeoNames (CC BY 4.0).
+Coordenadas aproximadas de los municipios: GeoNames (CC BY 4.0). Mapa: Leaflet (BSD-2) y OpenStreetMap (ODbL). Letra: Barlow (OFL).

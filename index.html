@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Calendario y clasificaciones de trial en moto de Aragón y España.">
+<title>Trial Aragón y España</title>
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<style>
+@font-face{font-family:"Barlow Condensed";font-weight:600;src:url(fuentes/barlow-condensed-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(fuentes/barlow-condensed-latin-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:400;src:url(fuentes/barlow-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(fuentes/barlow-latin-600-normal.woff2) format("woff2");font-display:swap}
+/* Los colores vienen de las puertas de una zona: flecha azul a la izquierda, roja a la derecha. */
+:root{--fondo:#e9edf0;--papel:#fff;--tinta:#141a21;--suave:#55616d;--linea:#cfd6dc;--azul:#1550b8;--rojo:#c8202f;--marca:#dfe8f8;--aviso:#fff1cc;--aviso-t:#5c4300;--noche:#141a21;--noche-t:#f4f6f8;--noche-s:#aeb9c4}
+@media (prefers-color-scheme:dark){:root{--fondo:#11161c;--papel:#1b222a;--tinta:#eef1f4;--suave:#a3afba;--linea:#343e49;--azul:#86b0ff;--rojo:#ff7d86;--marca:#22324f;--aviso:#40330d;--aviso-t:#ffe39a;--noche:#0a0d11}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1rem/1.45 Barlow,system-ui,sans-serif;padding-bottom:calc(4.6rem + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:"Barlow Condensed",system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:1.9rem;font-weight:700}h2{font-size:1.45rem;font-weight:700}h3{font-size:1.2rem;font-weight:600}
+p{margin:0}a{color:var(--azul)}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+[hidden]{display:none!important}
+.salto{position:absolute;left:-999px}.salto:focus{left:1rem;top:1rem;z-index:2000;background:var(--papel);padding:.6rem}
+.ancho{max-width:46rem;margin:0 auto;padding:0 1rem}
+header.cab{background:var(--noche);color:var(--noche-t);padding:.7rem 0}
+header.cab .ancho{display:flex;align-items:center;gap:.7rem}
+header.cab a{color:inherit;text-decoration:none;font:700 1.25rem/1 "Barlow Condensed",sans-serif;display:flex;gap:.55rem;align-items:center;min-height:2.2rem}
+.logo{width:1.75rem;height:1.25rem;flex:none}
+main.ancho{padding-top:1.1rem;padding-bottom:1.6rem}
+main:focus{outline:none}
+nav.pie{position:fixed;z-index:1000;left:0;right:0;bottom:0;background:var(--papel);border-top:1px solid var(--linea);padding-bottom:env(safe-area-inset-bottom)}
+nav.pie .ancho{display:grid;grid-template-columns:repeat(4,1fr);padding:0}
+nav.pie a{display:flex;flex-direction:column;align-items:center;gap:.15rem;padding:.55rem 0 .5rem;color:var(--suave);text-decoration:none;font-size:.82rem;border-top:3px solid transparent;margin-top:-1px}
+nav.pie a[aria-current]{color:var(--tinta);font-weight:600;border-color:var(--rojo)}
+nav.pie svg{width:1.45rem;height:1.45rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+section{margin-bottom:1.6rem}
+.fila{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.6rem}
+.suave{color:var(--suave)}.chico{font-size:.88rem}
+.panel{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:1rem}
+/* Próxima prueba, entre las dos puertas */
+.puerta{background:var(--noche);color:var(--noche-t);border-radius:6px;padding:1.15rem 2.1rem;position:relative;overflow:hidden}
+.puerta::before,.puerta::after{content:"";position:absolute;top:0;bottom:0;width:1.05rem}
+.puerta::before{left:0;background:#2f73e6;clip-path:polygon(0 0,45% 0,100% 50%,45% 100%,0 100%)}
+.puerta::after{right:0;background:#e23240;clip-path:polygon(100% 0,55% 0,0 50%,55% 100%,100% 100%)}
+.puerta .suave{color:var(--noche-s)}
+.puerta h2{font-size:1.9rem}
+.cuenta{display:flex;align-items:baseline;gap:.5rem;margin:.7rem 0 .8rem;font:700 1.35rem/1 "Barlow Condensed",sans-serif}
+.cuenta b{font-size:4rem;line-height:.85;font-variant-numeric:tabular-nums}
+.puerta .btn{background:var(--noche-t);color:#141a21;border-color:var(--noche-t)}
+.puerta .btn.sec{background:transparent;color:var(--noche-t);border-color:#66727e}
+.btns{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.4rem 1rem;border-radius:5px;border:1.5px solid var(--tinta);background:var(--tinta);color:var(--papel);font-weight:600;text-decoration:none}
+.btn.sec{background:transparent;color:var(--tinta);border-color:var(--linea)}
+.enlace{background:none;border:0;padding:.5rem 0;color:var(--azul);text-decoration:underline;min-height:2.75rem}
+.filtros{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:.8rem 0 1rem}
+.filtros .todo{grid-column:1/-1}
+label.campo{display:block;font-size:.84rem;color:var(--suave)}
+select,input[type=search]{display:block;width:100%;min-height:2.75rem;margin-top:.2rem;padding:.4rem .6rem;font-size:1rem;color:var(--tinta);background:var(--papel);border:1.5px solid var(--linea);border-radius:5px;text-overflow:ellipsis}
+ul.lista{list-style:none;margin:0;padding:0;background:var(--papel);border:1px solid var(--linea);border-radius:6px}
+ul.lista>li+li{border-top:1px solid var(--linea)}
+.prueba{display:grid;grid-template-columns:3.4rem 1fr;gap:.8rem;width:100%;text-align:left;background:none;border:0;padding:.75rem .9rem;align-items:center;text-decoration:none;color:inherit}
+.fecha{text-align:center;font-family:"Barlow Condensed",sans-serif;font-weight:600;line-height:1.05;color:var(--suave)}
+.fecha b{display:block;font-size:1.6rem;font-weight:700;color:var(--tinta);white-space:nowrap}
+.fecha.doble b{font-size:1.2rem}
+.prueba h3{overflow-wrap:anywhere}
+.et{display:inline-block;font-size:.8rem;font-weight:600;padding:.08rem .45rem;border-radius:3px;background:var(--marca);color:var(--tinta);margin-top:.25rem}
+.et.ojo{background:var(--aviso);color:var(--aviso-t)}
+.mes{margin:1.2rem 0 .5rem;text-transform:none}
+table{width:100%;border-collapse:collapse;background:var(--papel)}
+.tabla{border:1px solid var(--linea);border-radius:6px;overflow:hidden}
+th{font-size:.84rem;font-weight:600;color:var(--suave);text-align:left;padding:.5rem .4rem;border-bottom:1.5px solid var(--linea)}
+td{padding:.35rem .4rem;border-top:1px solid var(--linea);vertical-align:middle}
+tbody tr:first-child td{border-top:0}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.num{font:600 1.25rem/1 "Barlow Condensed",sans-serif;padding-right:.8rem}th.num{padding-right:.8rem}
+td.num small{font:400 .84rem Barlow,sans-serif;color:var(--suave)}
+td.pos,th.pos{width:2.9rem;text-align:center;font:700 1.25rem/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+th.pos{font:600 .84rem Barlow,sans-serif}
+tr.p1 .pos,tr.p2 .pos,tr.p3 .pos{color:var(--rojo)}
+tr.mio td{background:var(--marca)}
+.abrir{display:block;width:100%;text-align:left;background:none;border:0;padding:.3rem 0;min-height:2.75rem;line-height:1.25}
+.abrir span{display:block}
+.est{width:2.75rem;padding:0}
+.est button{width:2.75rem;height:2.75rem;background:none;border:0;padding:.65rem;display:block}
+.est svg{width:100%;height:100%;fill:none;stroke:var(--suave);stroke-width:1.7;stroke-linejoin:round;display:block}
+[aria-pressed=true] svg{fill:var(--rojo);stroke:var(--rojo)}
+tr.det td{padding:.2rem .9rem .9rem;background:var(--fondo)}
+.det ul{list-style:none;margin:0;padding:0}
+.det li span+span{white-space:nowrap}
+.det li{display:flex;justify-content:space-between;gap:1rem;padding:.35rem 0;border-bottom:1px solid var(--linea)}
+.nota{background:var(--aviso);color:var(--aviso-t);border-radius:5px;padding:.6rem .8rem;margin:0 0 .8rem}
+.fuente{margin-top:.8rem;font-size:.88rem;color:var(--suave);overflow-wrap:anywhere}
+#mapa{height:min(58vh,30rem);border:1px solid var(--linea);border-radius:6px;background:var(--fondo);z-index:0;margin-bottom:1rem}
+.leaflet-container{font:inherit}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--papel);color:var(--tinta)}
+.leyenda{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin-bottom:.6rem;font-size:.88rem}
+.leyenda i{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;margin-right:.35rem;vertical-align:-.08rem}
+.ficha dl{margin:0;background:var(--papel);border:1px solid var(--linea);border-radius:6px}
+.ficha dl>div{display:grid;grid-template-columns:7.2rem 1fr;gap:.8rem;padding:.65rem .9rem}
+.ficha dl>div+div{border-top:1px solid var(--linea)}
+dt{color:var(--suave)}dd{margin:0;overflow-wrap:anywhere}
+.ficha h1{margin:.2rem 0}.ficha .btns{margin:1rem 0}
+.volver{display:inline-flex;align-items:center;min-height:2.75rem}
+.vacio{padding:1.3rem 1rem;color:var(--suave)}
+.coinc{margin-top:.5rem;max-height:19rem;overflow:auto}
+.coinc button{display:block;width:100%;text-align:left;background:none;border:0;padding:.55rem .9rem;min-height:2.75rem}
+.mia{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;padding:.7rem .9rem;text-decoration:none;color:inherit;align-items:center}
+.mia b{font:700 1.5rem/1 "Barlow Condensed",sans-serif}
+footer{border-top:1px solid var(--linea);padding:1rem 0 1.4rem;font-size:.88rem;color:var(--suave)}
+footer p+p{margin-top:.4rem}
+.solo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (max-width:23rem){.filtros{grid-template-columns:1fr 1fr}.puerta{padding-inline:1.7rem}}
+</style>
+</head>
+<body>
+<a class="salto" href="#contenido">Ir al contenido</a>
+<header class="cab"><div class="ancho"><a href="#/">
+<svg class="logo" viewBox="0 0 28 20" aria-hidden="true"><path d="M0 0h5l7 10-7 10H0z" fill="#2f73e6"/><path d="M28 0h-5l-7 10 7 10h5z" fill="#e23240"/></svg>
+Trial Aragón y España</a></div></header>
+<main id="contenido" class="ancho" tabindex="-1"><p class="vacio">Cargando datos…</p></main>
+<footer><div class="ancho" id="pie"></div></footer>
+<nav class="pie" aria-label="Secciones"><div class="ancho">
+<a href="#/" data-v=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Inicio</a>
+<a href="#/clasificacion" data-v="clasificacion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20V5h6v15M3 20v-9h6M15 9h6v11M2 20h20"/></svg>Clasificación</a>
+<a href="#/calendario" data-v="calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Calendario</a>
+<a href="#/mapa" data-v="mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Mapa</a>
+</div></nav>
+<script src="leaflet/leaflet.js" defer></script>
+<script>
+"use strict";
+const DATOS = "publicado/", ZGZ = [41.6488, -0.8891];
+const $ = (s, d = document) => d.querySelector(s), main = $("#contenido");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const url = u => /^https?:\/\//i.test(u || "") ? esc(u) : "";
+const ext = (u, t) => `<a href="${url(u)}" target="_blank" rel="noopener">${esc(t)}<span class="solo"> (se abre en otra pestaña)</span></a>`;
+const sinTildes = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const MENORES = new Set(["de", "del", "la", "las", "los", "y", "i", "el"]);
+const nombre = s => s.toLowerCase().split(" ").map((p, i) => i && MENORES.has(p) ? p : p.replace(/(^|[-.'(])(\p{L})/gu, (m, a, b) => a + b.toUpperCase())).join(" ");
+const memoria = {
+  leer(k) { try { return JSON.parse(localStorage.getItem("trial-" + k)); } catch { return null; } },
+  poner(k, v) { try { v == null ? localStorage.removeItem("trial-" + k) : localStorage.setItem("trial-" + k, JSON.stringify(v)); } catch { alert("El navegador no permite guardar favoritos."); } }
+};
+
+/* ---------- Datos ---------- */
+let indice = null;
+const ediciones = {};
+async function json(f) {
+  const r = await fetch(DATOS + f, { cache: "no-cache" });
+  if (!r.ok) throw new Error(`${f}: ${r.status}`);
+  return r.json();
+}
+const cargar = id => ediciones[id] ??= json(indice.ediciones.find(e => e.edicion === id).archivo).catch(e => { delete ediciones[id]; throw e; });
+const cargarVarias = l => Promise.all(l.map(e => cargar(e.edicion)));
+
+/* ---------- Fechas ---------- */
+const hoy = () => { const d = new Date(); return iso(d); };
+const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const dia = s => { const [a, m, d] = s.split("-").map(Number); return new Date(a, m - 1, d, 12); };
+const fmt = (s, o) => new Intl.DateTimeFormat("es-ES", o).format(dia(s));
+const larga = s => fmt(s, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+const rango = p => !p.inicio ? "Fecha sin publicar" : p.fin && p.fin !== p.inicio ? `Del ${fmt(p.inicio, { weekday: "long", day: "numeric", month: "long" })} al ${larga(p.fin)}` : larga(p.inicio);
+const momento = s => s ? new Intl.DateTimeFormat("es-ES", { dateStyle: "long", timeStyle: "short" }).format(new Date(s)) : "";
+const faltan = s => Math.round((dia(s) - dia(hoy())) / 864e5);
+
+/* ---------- Pruebas ---------- */
+const ESTADOS = { suspendida: "Suspendida", aplazada: "Aplazada", por_confirmar: "Por confirmar", finalizada: "Finalizada" };
+const estado = p => p.estado === "prevista" && p.fin && p.fin < hoy() ? "finalizada" : p.estado;
+const activa = p => !["suspendida", "aplazada"].includes(p.estado) && p.inicio && (p.fin || p.inicio) >= hoy();
+function titulo(p, e) {
+  if (e.ambito === "ar") return p.nombre;
+  const d = /\((s[áa]bado|domingo)\)/i.exec(p.nombre);
+  return (p.localidad || p.nombre) + (d ? ` (${d[1].toLowerCase()})` : "");
+}
+const lugar = p => [p.localidad, p.provincia].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
+function km(p) {
+  if (!p.latitud || !p.longitud) return null;
+  const r = x => x * Math.PI / 180, [a, b] = ZGZ, c = +p.latitud, d = +p.longitud;
+  const h = Math.sin(r(c - a) / 2) ** 2 + Math.cos(r(a)) * Math.cos(r(c)) * Math.sin(r(d - b) / 2) ** 2;
+  return Math.round(12742 * Math.asin(Math.sqrt(h)));
+}
+const distancia = p => km(p) == null ? "" : `${km(p)} km en línea recta desde Zaragoza`;
+const enlacePrueba = (p, e) => `#/prueba?ed=${e.edicion}&id=${encodeURIComponent(p.prueba_id)}`;
+function filaPrueba({ p, e }) {
+  const doble = p.fin && p.fin !== p.inicio, es = estado(p);
+  const f = p.inicio ? `<b>${+p.inicio.slice(8)}${doble ? "–" + +p.fin.slice(8) : ""}</b>${fmt(p.inicio, { month: "short" })}` : "<b>?</b>s/f";
+  return `<li><a class="prueba" href="${enlacePrueba(p, e)}"><span class="fecha${doble ? " doble" : ""}">${f}</span><span>
+<h3>${esc(titulo(p, e))}</h3><span class="suave chico">${esc(e.campeonato)}${km(p) == null ? "" : ` · ${km(p)} km*`}</span>
+${es !== "prevista" ? `<br><span class="et${es === "finalizada" ? "" : " ojo"}">${ESTADOS[es] || esc(es)}</span>` : ""}</span></a></li>`;
+}
+const NOTA_KM = `<p class="fuente">* Distancia en línea recta desde Zaragoza, no por carretera.</p>`;
+
+/* ---------- Exportar a calendario ---------- */
+function ics(lista) {
+  const t = s => String(s).replace(/\\/g, "\\\\").replace(/([;,])/g, "\\$1").replace(/\r?\n/g, "\\n");
+  const pliega = l => { // 75 octetos por línea como máximo
+    const cod = new TextEncoder(); let out = "", n = 0;
+    for (const c of l) { const b = cod.encode(c).length; if (n + b > 74) { out += "\r\n "; n = 1; } out += c; n += b; }
+    return out;
+  };
+  const sig = s => { const d = dia(s); d.setDate(d.getDate() + 1); return iso(d).replace(/-/g, ""); };
+  const sello = new Date().toISOString().replace(/[-:]|\.\d+/g, "");
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Trial Aragon y Espana//ES", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
+  for (const { p, e } of lista.filter(x => x.p.inicio)) {
+    const es = estado(p);
+    L.push("BEGIN:VEVENT", `UID:${e.campeonato_id}-${p.prueba_id}@trial-aragon-espana`, `DTSTAMP:${sello}`,
+      `DTSTART;VALUE=DATE:${p.inicio.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${sig(p.fin || p.inicio)}`,
+      `SUMMARY:${t(`${ESTADOS[es] && es !== "finalizada" ? ESTADOS[es].toUpperCase() + ": " : ""}Trial ${titulo(p, e).replace(/^trial /i, "")}`)}`,
+      `DESCRIPTION:${t(`${e.campeonato}\n${p.organizador ? "Organiza: " + p.organizador + "\n" : ""}Horario: ${p.horario_texto || "no disponible"}\nFuente: ${p.fuente_url}`)}`);
+    if (lugar(p)) L.push(`LOCATION:${t(lugar(p))}`);
+    if (km(p) != null) L.push(`GEO:${p.latitud};${p.longitud}`);
+    if (/^https?:/.test(p.fuente_url)) L.push(`URL:${p.fuente_url}`);
+    L.push(`STATUS:${es === "suspendida" ? "CANCELLED" : es === "aplazada" || es === "por_confirmar" ? "TENTATIVE" : "CONFIRMED"}`, "TRANSP:TRANSPARENT", "END:VEVENT");
+  }
+  L.push("END:VCALENDAR");
+  return L.map(pliega).join("\r\n") + "\r\n";
+}
+function descargar(lista, archivo) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics(lista)], { type: "text/calendar;charset=utf-8" }));
+  a.download = archivo + ".ics"; document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+
+/* ---------- Filtros ---------- */
+const NOM_MOD = { moderna: "Moderno", clasica: "Clásicas" };
+const temporadas = () => [...new Set(indice.ediciones.map(e => e.temporada))].sort();
+const ambitos = () => [...new Map(indice.ediciones.map(e => [e.ambito, e.ambito_nombre]))];
+const opciones = (l, v) => l.map(([a, b]) => `<option value="${esc(a)}"${String(a) === String(v) ? " selected" : ""}>${esc(b)}</option>`).join("");
+const desplegable = (id, texto, l, v, clase = "") => `<label class="campo ${clase}">${texto}<select data-f="${id}">${opciones(l, v)}</select></label>`;
+const ir = (v, q) => { location.hash = `#/${v}?${new URLSearchParams(q)}`; };
+function alFiltrar(v, q) {
+  main.querySelectorAll("[data-f]").forEach(s => s.onchange = () => {
+    const n = { ...q, [s.dataset.f]: s.value };
+    if (["t", "a", "m"].includes(s.dataset.f)) { delete n.p; if (v === "clasificacion") delete n.c; }
+    if (s.dataset.f === "c") delete n.p;
+    foco = s.dataset.f; ir(v, n);
+  });
+}
+let foco = null;
+
+const pieFuente = (e, tipo) => {
+  const f = e.fuentes[tipo];
+  if (!f || !f.url) return "";
+  return `<p class="fuente">${tipo === "calendario" ? "Calendario" : "Clasificación"}: ${ext(f.url, `fuente oficial (${e.federacion})`)}. Comprobado el ${esc(momento(f.comprobado))}${f.cambiado ? `; último cambio detectado el ${esc(momento(f.cambiado))}` : ""}.</p>`;
+};
+const ESTRELLA = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.7 6.3.8-4.600 4.300 1.200 6.200L12 17l-5.600 3 1.200-6.200L3 9.500l6.300-.8z"/></svg>`;
+
+/* ---------- Inicio ---------- */
+async function inicio(q) {
+  const h = hoy(), ahora = +h.slice(0, 4);
+  const eds = await cargarVarias(indice.ediciones.filter(e => e.temporada >= ahora && (!q.a || e.ambito === q.a) && (!q.m || e.modalidad === q.m)));
+  const prox = eds.flatMap(e => e.pruebas.filter(activa).map(p => ({ p, e }))).sort((a, b) => a.p.inicio.localeCompare(b.p.inicio));
+  const s = prox[0];
+  let html = `<h1>Próxima prueba</h1><div class="filtros" style="grid-template-columns:1fr 1fr">
+${desplegable("a", "Ámbito", [["", "Aragón y España"], ...ambitos()], q.a || "")}${desplegable("m", "Modalidad", [["", "Todas"], ...Object.entries(NOM_MOD)], q.m || "")}</div>`;
+  if (s) {
+    const n = faltan(s.p.inicio);
+    const cuenta = n > 1 ? `<b>${n}</b> días` : n === 1 ? "Es mañana" : n === 0 ? "Es hoy" : "En curso";
+    html += `<section class="puerta" aria-label="Próxima prueba"><h2>${esc(titulo(s.p, s.e))}</h2><p class="suave">${esc(s.e.campeonato)}</p>
+<p class="cuenta">${n > 1 ? '<span class="solo">Faltan</span>' : ""}${cuenta}</p>
+<p>${esc(rango(s.p))}</p><p>${esc(lugar(s.p))}</p><p class="suave chico">${esc(distancia(s.p))}</p>
+<div class="btns" style="margin-top:1rem"><a class="btn" href="${enlacePrueba(s.p, s.e)}">Ver la ficha</a><button class="btn sec" id="ics1">Añadir al calendario</button></div></section>`;
+    if (prox.length > 1) html += `<section><div class="fila"><h2>Después</h2><a href="#/calendario?t=${s.e.temporada}">Todo el calendario</a></div><ul class="lista">${prox.slice(1, 4).map(filaPrueba).join("")}</ul>${NOTA_KM}</section>`;
+  } else html += `<p class="panel vacio">No hay próximas pruebas publicadas con estos filtros.</p>`;
+  html += `<section id="mio"></section><section id="micat"></section>`;
+  main.innerHTML = html;
+  alFiltrar("", q);
+  if (s) $("#ics1").onclick = () => descargar([s], `trial-${s.p.inicio}`);
+  await Promise.all([miPiloto(), miCategoria()]);
+}
+const conClasificacion = () => indice.ediciones.filter(e => e.n_clasificados);
+async function miPiloto() {
+  const yo = memoria.leer("piloto"), caja = $("#mio"), eds = await cargarVarias(conClasificacion());
+  if (!caja) return;
+  if (!yo) {
+    const gente = new Map();
+    eds.forEach(e => e.clasificaciones.forEach(c => gente.set(c.piloto_id, c.piloto)));
+    caja.innerHTML = `<h2>Mi piloto</h2><p class="suave" style="margin:.2rem 0 .6rem">Elige un nombre y verás aquí sus posiciones. Solo se guarda en este navegador.</p>
+<label class="campo">Buscar piloto<input type="search" id="busca" autocomplete="off" placeholder="Nombre o apellido"></label><div id="coinc" aria-live="polite"></div>`;
+    $("#busca").oninput = ev => {
+      const t = sinTildes(ev.target.value.trim()).split(/\s+/).filter(Boolean), z = $("#coinc");
+      if (t.join("").length < 2) { z.innerHTML = ""; return; }
+      const l = [...gente].filter(([, n]) => t.every(x => sinTildes(n).includes(x))).sort((a, b) => a[1].localeCompare(b[1])).slice(0, 30);
+      z.innerHTML = l.length ? `<div class="panel coinc" style="padding:0">${l.map(([i, n]) => `<button data-i="${esc(i)}">${esc(nombre(n))}</button>`).join("")}</div>` : `<p class="vacio">Nadie con ese nombre en las clasificaciones publicadas.</p>`;
+      z.querySelectorAll("button").forEach(b => b.onclick = () => { memoria.poner("piloto", { id: b.dataset.i, nombre: gente.get(b.dataset.i) }); miPiloto(); });
+    };
+    return;
+  }
+  const filas = eds.flatMap(e => e.clasificaciones.filter(c => c.piloto_id === yo.id).map(c => ({ c, e }))).sort((a, b) => b.e.temporada - a.e.temporada);
+  caja.innerHTML = `<div class="fila"><h2>Mi piloto: ${esc(nombre(yo.nombre))}</h2><button class="enlace" id="quita">Quitar</button></div>` +
+    (filas.length ? `<ul class="lista">${filas.map(({ c, e }) => filaMia(e, c.categoria_id, `${esc(c.puntos)} puntos`, `${esc(c.posicion)}.º`)).join("")}</ul>` : `<p class="panel vacio">No aparece en las clasificaciones publicadas.</p>`);
+  $("#quita").onclick = () => { memoria.poner("piloto", null); miPiloto(); };
+}
+const nomCat = (e, id) => e.categorias.find(c => c.categoria_id === id)?.nombre || id;
+const enlaceCat = (e, c) => `#/clasificacion?t=${e.temporada}&a=${e.ambito}&m=${e.modalidad}&c=${encodeURIComponent(c)}`;
+const filaMia = (e, cat, texto, dato) => `<li><a class="mia" href="${enlaceCat(e, cat)}"><span>${esc(nomCat(e, cat))}<br><span class="suave chico">${esc(e.campeonato)} ${e.temporada}</span></span><span class="num"><b>${dato}</b><br><span class="suave chico">${texto}</span></span></a></li>`;
+async function miCategoria() {
+  const mi = memoria.leer("categoria"), caja = $("#micat");
+  if (!mi) { caja.innerHTML = `<h2>Mi categoría</h2><p class="suave" style="margin-top:.2rem">Márcala con la estrella en <a href="#/clasificacion">Clasificación</a> y verás aquí a los tres primeros.</p>`; return; }
+  const l = conClasificacion().filter(e => e.campeonato_id === mi.camp).sort((a, b) => b.temporada - a.temporada);
+  const e = l[0] && await cargar(l[0].edicion);
+  if (!$("#micat")) return;
+  const top = e ? e.clasificaciones.filter(c => c.categoria_id === mi.cat).slice(0, 3) : [];
+  caja.innerHTML = `<div class="fila"><h2>Mi categoría: ${esc(mi.nombre)}</h2><button class="enlace" id="quitac">Quitar</button></div>` +
+    (top.length ? `<div class="tabla"><table><caption class="solo">Tres primeros</caption><tbody>${top.map(c => `<tr class="p${esc(c.posicion)}"><td class="pos">${esc(c.posicion)}</td><td>${esc(nombre(c.piloto))}</td><td class="num">${esc(c.puntos)}</td></tr>`).join("")}</tbody></table></div><p class="fuente"><a href="${enlaceCat(e, mi.cat)}">Ver la clasificación completa</a> · ${esc(e.campeonato)} ${e.temporada}${e.provisional ? " (provisional)" : ""}</p>` : `<p class="panel vacio">Aún no hay clasificación publicada.</p>`);
+  $("#quitac").onclick = () => { memoria.poner("categoria", null); miCategoria(); };
+}
+
+/* ---------- Clasificación ---------- */
+async function clasificacion(q) {
+  const con = conClasificacion(), ult = con.reduce((m, e) => Math.max(m, e.temporada), 0);
+  const t = +(q.t || ult), a = q.a || "ar", m = q.m || "moderna", F = { ...q, t, a, m };
+  const ed = indice.ediciones.find(e => e.temporada === t && e.ambito === a && e.modalidad === m && !/autonomias/.test(e.campeonato_id));
+  let html = `<h1>Clasificación</h1><div class="filtros">${desplegable("t", "Temporada", temporadas().map(x => [x, x]), t)}${desplegable("a", "Ámbito", ambitos(), a)}${desplegable("m", "Modalidad", Object.entries(NOM_MOD), m)}`;
+  if (!ed || !ed.n_clasificados) {
+    main.innerHTML = html + `</div><p class="panel vacio">${ed ? `La ${esc(ed.federacion)} aún no ha publicado la clasificación de ${t}.` : "No hay un campeonato oficial con estos filtros."}</p>`;
+    return alFiltrar("clasificacion", F);
+  }
+  const e = await cargar(ed.edicion), fav = memoria.leer("categoria"), yo = memoria.leer("piloto");
+  const c = e.categorias.find(x => x.categoria_id === q.c) || e.categorias.find(x => fav && fav.camp === e.campeonato_id && fav.cat === x.categoria_id) || e.categorias[0];
+  const res = e.resultados.filter(r => r.categoria_id === c.categoria_id);
+  const vistas = [];
+  e.pruebas.forEach(p => { const j = [...new Set(res.filter(r => r.prueba_id === p.prueba_id).map(r => r.jornada))].sort(); j.forEach(x => vistas.push([`${p.prueba_id}.${x}`, titulo(p, e) + (j.length > 1 ? `, día ${x}` : "")])); });
+  const v = vistas.find(x => x[0] === q.p), esFav = fav && fav.camp === e.campeonato_id && fav.cat === c.categoria_id;
+  html += `${desplegable("c", "Categoría", e.categorias.map(x => [x.categoria_id, x.nombre + (x.titulo ? ` (${x.titulo})` : "")]), c.categoria_id, "todo")}
+${desplegable("p", "Ver", [["", "General"], ...vistas], v ? v[0] : "", "todo")}</div>
+<div class="fila" style="align-items:center"><h2>${esc(c.nombre)}<br><span class="suave" style="font-size:1.05rem">${v ? esc(v[1]) : "General"}</span></h2><span class="est" style="display:flex;align-items:center;width:auto"><button id="favc" aria-pressed="${!!esFav}" aria-label="Guardar como mi categoría">${ESTRELLA}</button></span></div>`;
+  if (e.provisional) html += `<p class="nota">La ${esc(e.federacion)} publica esta clasificación como provisional.</p>`;
+  const estrella = r => `<td class="est"><button data-fav="${esc(r.piloto_id)}" data-n="${esc(r.piloto)}" aria-pressed="${!!yo && yo.id === r.piloto_id}" aria-label="Guardar a ${esc(nombre(r.piloto))} como mi piloto">${ESTRELLA}</button></td>`;
+  const mia = r => `p${esc(r.posicion)}${yo && yo.id === r.piloto_id ? " mio" : ""}`;
+  const mano = r => r.corregido ? ` <span class="et ojo">Corregido a mano</span>` : "";
+  if (!v) {
+    const filas = e.clasificaciones.filter(x => x.categoria_id === c.categoria_id);
+    html += `<div class="tabla"><table><caption class="solo">General de ${esc(c.nombre)}</caption><thead><tr><th class="pos">Pos.</th><th>Piloto</th><th class="num">Puntos</th><th><span class="solo">Favorito</span></th></tr></thead><tbody>` +
+      filas.map((r, i) => `<tr class="${mia(r)}"><td class="pos">${esc(r.posicion)}</td><td><button class="abrir" aria-expanded="false" aria-controls="d${i}" data-d="${i}"><span>${esc(nombre(r.piloto))}${mano(r)}</span>${r.club ? `<span class="suave chico">${esc(r.club)}</span>` : ""}</button></td><td class="num">${esc(r.puntos)}</td>${estrella(r)}</tr>
+<tr class="det" id="d${i}" hidden><td colspan="4"></td></tr>`).join("") + `</tbody></table></div><p class="fuente">Toca un nombre para ver sus puntos en cada prueba.</p>`;
+    main.innerHTML = html + pieFuente(e, "clasificacion") + `<p class="fuente">${ext(e.web, "Página oficial del campeonato")}</p>`;
+    const nomV = Object.fromEntries(vistas);
+    const orden = Object.fromEntries(e.pruebas.map((p, i) => [p.prueba_id, i]));
+    main.querySelectorAll(".abrir").forEach(b => b.onclick = () => {
+      const d = $("#d" + b.dataset.d), r = filas[b.dataset.d], abre = d.hidden;
+      d.hidden = !abre; b.setAttribute("aria-expanded", abre);
+      const l = [...r.pruebas].sort((x, y) => orden[x.prueba_id] - orden[y.prueba_id] || x.jornada.localeCompare(y.jornada));
+      d.firstElementChild.innerHTML = l.length ? `<ul>${l.map(x => `<li><span>${esc(nomV[`${x.prueba_id}.${x.jornada}`] || titulo(e.pruebas[orden[x.prueba_id]] || { nombre: "Prueba", localidad: "" }, e))}</span><span>${x.puntos !== "" ? `${esc(x.puntos)} puntos` : esc(x.incidencia || "Sin puntos")}</span></li>`).join("")}</ul>` : "Sin detalle publicado.";
+    });
+  } else {
+    const [pid, j] = v[0].split("."), p = e.pruebas.find(x => x.prueba_id === pid);
+    const pts = new Map(e.clasificaciones.filter(x => x.categoria_id === c.categoria_id).map(x => [x.piloto_id, x.pruebas.find(y => y.prueba_id === pid && y.jornada === j)?.puntos]));
+    const filas = res.filter(r => r.prueba_id === pid && r.jornada === j);
+    html += `<div class="tabla"><table><caption class="solo">${esc(v[1])}</caption><thead><tr><th class="pos">Pos.</th><th>Piloto</th><th class="num">Penaliz.</th><th class="num">Puntos</th></tr></thead><tbody>` +
+      filas.map(r => `<tr class="${mia(r)}"><td class="pos">${esc(r.penalizacion ? r.posicion : "–")}</td><td><span style="display:block;padding:.45rem 0;line-height:1.25">${esc(nombre(r.piloto))}${mano(r)}</span></td><td class="num">${r.penalizacion ? esc(r.penalizacion) : `<small>${esc(r.incidencia)}</small>`}</td><td class="num">${esc(pts.get(r.piloto_id) || "–")}</td></tr>`).join("") +
+      `</tbody></table></div><p class="fuente">Penalización: suma de fallos en las zonas; gana quien menos tiene. ${a === "es" ? "La RFME solo publica aquí a quien entra en la general." : ""}</p>
+<p class="fuente"><a href="${enlacePrueba(p, e)}">Ficha de la prueba</a>${p.resultados_url ? ` · ${ext(p.resultados_url, "Acta oficial (PDF)")}` : ""}</p>`;
+    main.innerHTML = html + pieFuente(e, "clasificacion");
+  }
+  alFiltrar("clasificacion", { ...F, c: c.categoria_id, ...(v ? { p: v[0] } : {}) });
+  $("#favc").onclick = ev => { const on = ev.currentTarget.getAttribute("aria-pressed") === "true"; memoria.poner("categoria", on ? null : { camp: e.campeonato_id, cat: c.categoria_id, nombre: c.nombre }); ev.currentTarget.setAttribute("aria-pressed", !on); };
+  main.querySelectorAll("[data-fav]").forEach(b => b.onclick = () => {
+    const on = b.getAttribute("aria-pressed") === "true";
+    memoria.poner("piloto", on ? null : { id: b.dataset.fav, nombre: b.dataset.n });
+    main.querySelectorAll("[data-fav]").forEach(x => { const s = !on && x === b; x.setAttribute("aria-pressed", s); x.closest("tr").classList.toggle("mio", s); });
+  });
+}
+
+/* ---------- Calendario y mapa ---------- */
+function temporadaPorDefecto() { const a = +hoy().slice(0, 4), t = temporadas(); return indice.proxima || (t.includes(a) ? a : t.at(-1)); }
+async function filtradas(q) {
+  const t = +(q.t || temporadaPorDefecto());
+  const eds = await cargarVarias(indice.ediciones.filter(e => e.temporada === t && (!q.a || e.ambito === q.a) && (!q.m || e.modalidad === q.m)));
+  const l = eds.flatMap(e => e.pruebas.map(p => ({ p, e }))).sort((x, y) => (x.p.inicio || "9999").localeCompare(y.p.inicio || "9999"));
+  const f = `<div class="filtros">${desplegable("t", "Temporada", temporadas().map(x => [x, x]), t)}${desplegable("a", "Ámbito", [["", "Todos"], ...ambitos()], q.a || "")}${desplegable("m", "Modalidad", [["", "Todas"], ...Object.entries(NOM_MOD)], q.m || "")}</div>`;
+  const vacias = eds.filter(e => !e.pruebas.length).map(e => `<p class="nota">${esc(e.campeonato)}: la ${esc(e.federacion)} aún no ha publicado el calendario de ${t}.</p>`).join("");
+  return { t, eds, l, f, vacias };
+}
+async function calendario(q) {
+  const { t, eds, l, f, vacias } = await filtradas(q);
+  let html = `<h1>Calendario</h1>${f}${vacias}`, mes = null, abierto = false;
+  if (l.length) html += `<button class="btn sec" id="icsT">Exportar ${l.filter(x => x.p.inicio).length === 1 ? "la prueba" : `las ${l.filter(x => x.p.inicio).length} pruebas`} (.ics)</button>`;
+  for (const x of l) {
+    const k = x.p.inicio.slice(0, 7);
+    if (k !== mes) { html += `${abierto ? "</ul>" : ""}<h2 class="mes">${k ? fmt(x.p.inicio, { month: "long", year: "numeric" }).replace(/^./, c => c.toUpperCase()) : "Sin fecha publicada"}</h2><ul class="lista">`; mes = k; abierto = true; }
+    html += filaPrueba(x);
+  }
+  if (abierto) html += "</ul>" + NOTA_KM;
+  else if (!vacias) html += `<p class="panel vacio">No hay pruebas con estos filtros.</p>`;
+  const vistas = new Set();
+  html += eds.filter(e => !vistas.has(e.federacion) && vistas.add(e.federacion)).map(e => pieFuente(e, "calendario")).join("");
+  main.innerHTML = html;
+  alFiltrar("calendario", q);
+  if (l.length) $("#icsT").onclick = () => descargar(l, `trial-${t}${q.a ? "-" + q.a : ""}${q.m ? "-" + q.m : ""}`);
+}
+let mapaL = null;
+async function mapa(q) {
+  const { l, f, vacias } = await filtradas(q);
+  const con = l.filter(x => km(x.p) != null), sin = l.filter(x => km(x.p) == null);
+  const COL = { ar: "#c8202f", es: "#1550b8" };
+  main.innerHTML = `<h1>Mapa</h1>${f}${vacias}<p class="leyenda">${ambitos().map(([i, n]) => `<span><i style="background:${COL[i] || "#666"}"></i>${esc(n)}</span>`).join("")}<span><i style="background:#141a21;outline:2px solid #fff"></i>Zaragoza</span></p>
+<div id="mapa" role="region" aria-label="Mapa de pruebas"></div>
+${con.length ? `<h2 style="margin-bottom:.6rem">De más cerca a más lejos</h2><ul class="lista">${[...con].sort((a, b) => km(a.p) - km(b.p)).map(filaPrueba).join("")}</ul>${NOTA_KM}` : ""}
+${sin.length ? `<h2 class="mes">Sin ubicación en el mapa</h2><ul class="lista">${sin.map(filaPrueba).join("")}</ul>` : ""}
+<p class="fuente">Los puntos señalan el municipio, no el lugar exacto. Coordenadas: GeoNames (CC BY 4.0).</p>`;
+  alFiltrar("mapa", q);
+  if (!window.L) { $("#mapa").innerHTML = `<p class="vacio">No se ha podido cargar el mapa. Abajo tienes la lista.</p>`; return; }
+  mapaL = L.map("mapa", { scrollWheelZoom: false }).setView(ZGZ, 6);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 17, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(mapaL);
+  L.circleMarker(ZGZ, { radius: 6, color: "#fff", weight: 2, fillColor: "#141a21", fillOpacity: 1 }).addTo(mapaL).bindPopup("Zaragoza");
+  const g = new Map();
+  con.forEach(x => { const k = `${x.p.latitud},${x.p.longitud}`; g.has(k) ? g.get(k).push(x) : g.set(k, [x]); });
+  g.forEach(xs => L.circleMarker([+xs[0].p.latitud, +xs[0].p.longitud], { radius: 10, color: "#fff", weight: 2, fillColor: COL[xs[0].e.ambito] || "#666", fillOpacity: 1 }).addTo(mapaL)
+    .bindPopup(xs.map(({ p, e }) => `<p style="margin:.3rem 0"><a href="${enlacePrueba(p, e)}">${esc(titulo(p, e))}</a><br>${esc(rango(p))}</p>`).join("") + `<p style="margin:.3rem 0">${esc(distancia(xs[0].p))}</p>`));
+  if (g.size) mapaL.fitBounds([ZGZ, ...[...g.values()].map(x => [+x[0].p.latitud, +x[0].p.longitud])], { padding: [28, 28], maxZoom: 9 });
+}
+
+/* ---------- Ficha ---------- */
+async function ficha(q) {
+  const i = indice.ediciones.find(e => e.edicion === q.ed), e = i && await cargar(q.ed), p = e && e.pruebas.find(x => x.prueba_id === q.id);
+  if (!p) { main.innerHTML = `<h1>Prueba no encontrada</h1><p><a class="volver" href="#/calendario">Ir al calendario</a></p>`; return; }
+  const no = `<span class="suave">No disponible</span>`, es = estado(p), doc = (u, t) => url(u) ? ext(u, t) : no;
+  const f = s => fmt(s, { day: "numeric", month: "long", year: "numeric" });
+  const ins = p.inscripcion_desde || p.inscripcion_hasta ? esc([p.inscripcion_desde && `Desde el ${f(p.inscripcion_desde)}`, p.inscripcion_hasta && `${p.inscripcion_desde ? "hasta" : "Hasta"} el ${f(p.inscripcion_hasta)}`].filter(Boolean).join(" ")) + `<br>${ext(p.fuente_url, "Inscripción en la web oficial")}` : no;
+  const ir_ = km(p) == null ? no : `${ext(`https://www.google.com/maps/dir/?api=1&destination=${p.latitud},${p.longitud}`, "Abrir ruta al municipio")}<br><span class="suave chico">${esc(distancia(p))}. El punto es el municipio, no el paddock.</span>`;
+  const res = p.resultados_url ? ext(p.resultados_url, "Acta oficial (PDF)") : p.acta_con_fotos ? ext(e.web, "Página oficial del campeonato") + `<br><span class="suave chico">No enlazamos el acta porque incluye fotos de pilotos, entre ellos menores.</span>` : no;
+  const hay = e.resultados.some(r => r.prueba_id === p.prueba_id);
+  main.innerHTML = `<article class="ficha"><a class="volver" href="#/calendario?t=${e.temporada}">Volver al calendario</a>
+<h1>${esc(titulo(p, e))}</h1><p class="suave">${esc(e.campeonato)} ${e.temporada} · ${NOM_MOD[e.modalidad]}</p>
+${es !== "prevista" ? `<p><span class="et${es === "finalizada" ? "" : " ojo"}">${ESTADOS[es] || esc(es)}</span></p>` : ""}
+<div class="btns">${p.inicio ? `<button class="btn" id="icsF">Añadir al calendario (.ics)</button>` : ""}${hay ? `<a class="btn sec" href="#/clasificacion?t=${e.temporada}&a=${e.ambito}&m=${e.modalidad}">Ver clasificación</a>` : ""}</div>
+<dl><div><dt>Fecha</dt><dd>${esc(rango(p))}</dd></div><div><dt>Lugar</dt><dd>${esc(lugar(p)) || no}</dd></div><div><dt>Organiza</dt><dd>${esc(p.organizador) || no}</dd></div>
+<div><dt>Horarios</dt><dd>${p.horario_texto ? esc(p.horario_texto) + (p.horarios_url ? "<br>" : "") : ""}${p.horarios_url ? doc(p.horarios_url, "Ver horarios") : p.horario_texto ? "" : no}</dd></div>
+<div><dt>Cartel</dt><dd>${doc(p.cartel_url, "Ver cartel")}</dd></div><div><dt>Inscripción</dt><dd>${ins}</dd></div><div><dt>Reglamento</dt><dd>${doc(p.reglamento_url, "Ver reglamento")}</dd></div>
+<div><dt>Cómo llegar</dt><dd>${ir_}</dd></div><div><dt>Resultados</dt><dd>${res}</dd></div></dl>
+${p.manual ? `<p class="fuente">Dato añadido a mano desde ${ext(p.fuente_url, "este documento oficial")}.</p>` : pieFuente(e, "calendario")}</article>`;
+  if (p.inicio) $("#icsF").onclick = () => descargar([{ p, e }], `trial-${p.inicio}`);
+}
+
+/* ---------- Navegación ---------- */
+const VISTAS = { "": inicio, clasificacion, calendario, mapa, prueba: ficha };
+let turno = 0, primera = true, cola = Promise.resolve();
+const pintar = () => { const n = ++turno; return cola = cola.then(() => n === turno && dibujar()); }; // De una en una: una carga lenta no pisa a la siguiente.
+// Temporada por defecto: la primera con pruebas por disputar.
+async function buscarTemporada() {
+  const a = +hoy().slice(0, 4);
+  for (const t of temporadas().filter(x => x >= a)) if ((await cargarVarias(indice.ediciones.filter(e => e.temporada === t))).some(e => e.pruebas.some(activa))) return t;
+  return null;
+}
+async function dibujar() {
+  const m = /^#\/([a-z]*)(?:\?(.*))?$/.exec(location.hash) || ["", "", ""], v = VISTAS[m[1]] ? m[1] : "";
+  document.querySelectorAll("nav.pie a").forEach(a => a.dataset.v === (v === "prueba" ? "calendario" : v) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  if (mapaL) { mapaL.remove(); mapaL = null; }
+  try {
+    if (!indice) {
+      const nuevo = await json("indice.json"); indice = nuevo;
+      try { indice.proxima = await buscarTemporada(); } catch (e) { indice = null; throw e; }
+      $("#pie").innerHTML = `<p>Web no oficial. Los datos son de ${ext("https://faram.es/campeonatos", "FARAM")} y ${ext("https://rfme.com/campeonatos/clasificaciones/", "RFME")}, tal como los publican.</p><p>Datos generados el ${esc(momento(indice.generado))}.</p>`;
+    }
+    await VISTAS[v](Object.fromEntries(new URLSearchParams(m[2] || "")));
+    document.title = ($("h1", main)?.textContent || "Inicio") + " · Trial Aragón y España";
+    if (foco) { $(`[data-f="${foco}"]`)?.focus({ preventScroll: true }); foco = null; }
+    else if (!primera) { scrollTo(0, 0); main.focus({ preventScroll: true }); }
+    primera = false;
+  } catch (err) {
+    console.error(err);
+    main.innerHTML = `<h1>No se han podido cargar los datos</h1><p style="margin:.5rem 0 1rem">Comprueba la conexión y vuelve a intentarlo.</p><button class="btn" onclick="pintar()">Reintentar</button>`;
+  }
+}
+addEventListener("hashchange", () => { if (/^#\//.test(location.hash) || !location.hash) pintar(); });
+addEventListener("DOMContentLoaded", pintar);
+</script>
+</body>
+</html>

@@ -79,6 +79,10 @@ def publicar(config):
                 c["pruebas"] = puntos[c["categoria_id"], c["piloto_id"]]
             for r in t["resultados"]:
                 r.pop("vigente", None)
+            if camp.get("actas_con_fotos"):  # Hay menores: la web no enlaza actas con fotos de pilotos.
+                for p in t["pruebas"]:
+                    if p["resultados_url"]:
+                        p["resultados_url"], p["acta_con_fotos"] = "", "1"
             datos = {
                 "edicion": ed, "campeonato": camp["nombre"], "campeonato_id": camp["id"], "temporada": temporada, "ambito": camp["ambito"],
                 "ambito_nombre": amb[camp["ambito"]]["nombre"], "federacion": amb[camp["ambito"]]["federacion"], "modalidad": camp["modalidad"],

@@ -9965,6 +9965,7 @@
  "provisional": false,
  "pruebas": [
   {
+   "acta_con_fotos": "1",
    "cartel_url": "https://api-fedemoto.podiumsoft.info/file/74130",
    "estado": "finalizada",
    "fin": "2026-03-01",
@@ -9983,10 +9984,11 @@
    "provincia": "Alicante",
    "prueba_id": "66601",
    "reglamento_url": "",
-   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/74888",
+   "resultados_url": "",
    "vigente": "1"
   },
   {
+   "acta_con_fotos": "1",
    "cartel_url": "https://api-fedemoto.podiumsoft.info/file/76353",
    "estado": "finalizada",
    "fin": "2026-04-26",
@@ -10005,10 +10007,11 @@
    "provincia": "Guadalajara",
    "prueba_id": "66607",
    "reglamento_url": "",
-   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/76760",
+   "resultados_url": "",
    "vigente": "1"
   },
   {
+   "acta_con_fotos": "1",
    "cartel_url": "https://api-fedemoto.podiumsoft.info/file/77340",
    "estado": "finalizada",
    "fin": "2026-05-31",
@@ -10027,10 +10030,11 @@
    "provincia": "Barcelona",
    "prueba_id": "66609",
    "reglamento_url": "",
-   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/77805",
+   "resultados_url": "",
    "vigente": "1"
   },
   {
+   "acta_con_fotos": "1",
    "cartel_url": "https://api-fedemoto.podiumsoft.info/file/77541",
    "estado": "finalizada",
    "fin": "2026-07-04",
@@ -10049,10 +10053,11 @@
    "provincia": "León",
    "prueba_id": "66613",
    "reglamento_url": "",
-   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/78577",
+   "resultados_url": "",
    "vigente": "1"
   },
   {
+   "acta_con_fotos": "1",
    "cartel_url": "https://api-fedemoto.podiumsoft.info/file/77542",
    "estado": "finalizada",
    "fin": "2026-07-05",
@@ -10071,10 +10076,11 @@
    "provincia": "León",
    "prueba_id": "66614",
    "reglamento_url": "",
-   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/78550",
+   "resultados_url": "",
    "vigente": "1"
   },
   {
+   "acta_con_fotos": "1",
    "cartel_url": "https://api-fedemoto.podiumsoft.info/file/78893",
    "estado": "finalizada",
    "fin": "2026-09-13",
@@ -10093,10 +10099,11 @@
    "provincia": "A Coruña",
    "prueba_id": "66610",
    "reglamento_url": "",
-   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/79469",
+   "resultados_url": "",
    "vigente": "1"
   },
   {
+   "acta_con_fotos": "1",
    "cartel_url": "https://api-fedemoto.podiumsoft.info/file/79089",
    "estado": "finalizada",
    "fin": "2026-10-24",
@@ -10115,10 +10122,11 @@
    "provincia": "Girona",
    "prueba_id": "66611",
    "reglamento_url": "",
-   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/80472",
+   "resultados_url": "",
    "vigente": "1"
   },
   {
+   "acta_con_fotos": "1",
    "cartel_url": "https://api-fedemoto.podiumsoft.info/file/79090",
    "estado": "finalizada",
    "fin": "2026-10-25",
@@ -10137,7 +10145,7 @@
    "provincia": "Girona",
    "prueba_id": "66612",
    "reglamento_url": "",
-   "resultados_url": "https://api-fedemoto.podiumsoft.info/file/80476",
+   "resultados_url": "",
    "vigente": "1"
   }
  ],
