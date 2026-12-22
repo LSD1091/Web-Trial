@@ -4,6 +4,7 @@ import datetime as dt
 
 from .almacen import COLUMNAS, RAIZ, clave, escribir_csv, escribir_json, leer_csv, leer_edicion, leer_json
 from .pilotos import Pilotos, dudosos
+from .texto import slug
 
 TABLAS_MANUALES = ("pruebas", "clasificaciones", "puntos", "resultados")
 
@@ -97,7 +98,8 @@ def publicar(config):
             indice.append({k: datos[k] for k in ("edicion", "campeonato", "campeonato_id", "temporada", "ambito", "ambito_nombre", "federacion", "modalidad", "provisional", "web")}
                           | {"archivo": f"{ed}.json", "n_pruebas": len(datos["pruebas"]), "n_clasificados": len(datos["clasificaciones"]),
                              "categorias": [c["nombre"] for c in datos["categorias"]]})
-    escribir_json(RAIZ / "publicado/indice.json", {"generado": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "ediciones": indice})
     pares = dudosos(nombres)
+    escribir_json(RAIZ / "publicado/indice.json", {"generado": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "ediciones": indice,
+                                                   "reglamentos": config.get("reglamentos", []), "dudosos": [[slug(p["nombre_a"]), slug(p["nombre_b"])] for p in pares]})
     escribir_csv(RAIZ / "revision/pilotos_dudosos.csv", ["nombre_a", "nombre_b", "motivo", "aparece_a", "aparece_b"], pares)
     return avisos, len(pares)

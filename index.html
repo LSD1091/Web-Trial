@@ -18,8 +18,8 @@
 @font-face{font-family:Barlow;font-weight:400;src:url(fuentes/barlow-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Barlow;font-weight:600;src:url(fuentes/barlow-latin-600-normal.woff2) format("woff2");font-display:swap}
 /* Los colores vienen de las puertas de una zona: flecha azul a la izquierda, roja a la derecha. */
-:root{--fondo:#e9edf0;--papel:#fff;--tinta:#141a21;--suave:#55616d;--linea:#cfd6dc;--azul:#1550b8;--rojo:#c8202f;--marca:#dfe8f8;--aviso:#fff1cc;--aviso-t:#5c4300;--noche:#141a21;--noche-t:#f4f6f8;--noche-s:#aeb9c4}
-@media (prefers-color-scheme:dark){:root{--fondo:#11161c;--papel:#1b222a;--tinta:#eef1f4;--suave:#a3afba;--linea:#343e49;--azul:#86b0ff;--rojo:#ff7d86;--marca:#22324f;--aviso:#40330d;--aviso-t:#ffe39a;--noche:#0a0d11}}
+:root{--fondo:#e9edf0;--papel:#fff;--tinta:#141a21;--suave:#55616d;--linea:#cfd6dc;--azul:#1550b8;--rojo:#c8202f;--marca:#dfe8f8;--aviso:#fff1cc;--aviso-t:#5c4300;--noche:#141a21;--noche-t:#f4f6f8;--noche-s:#aeb9c4;--trazo:#1550b8}
+@media (prefers-color-scheme:dark){:root{--fondo:#11161c;--papel:#1b222a;--tinta:#eef1f4;--suave:#a3afba;--linea:#343e49;--azul:#86b0ff;--rojo:#ff7d86;--marca:#22324f;--aviso:#40330d;--aviso-t:#ffe39a;--noche:#0a0d11;--trazo:#4d8bf0}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1rem/1.45 Barlow,system-ui,sans-serif;padding-bottom:calc(4.6rem + env(safe-area-inset-bottom))}
@@ -39,9 +39,9 @@ header.cab a{color:inherit;text-decoration:none;font:700 1.25rem/1 "Barlow Conde
 main.ancho{padding-top:1.1rem;padding-bottom:1.6rem}
 main:focus{outline:none}
 nav.pie{position:fixed;z-index:1000;left:0;right:0;bottom:0;background:var(--papel);border-top:1px solid var(--linea);padding-bottom:env(safe-area-inset-bottom)}
-nav.pie .ancho{display:grid;grid-template-columns:repeat(4,1fr);padding:0}
-nav.pie a{display:flex;flex-direction:column;align-items:center;gap:.15rem;padding:.55rem 0 .5rem;color:var(--suave);text-decoration:none;font-size:.82rem;border-top:3px solid transparent;margin-top:-1px}
-nav.pie a[aria-current]{color:var(--tinta);font-weight:600;border-color:var(--rojo)}
+nav.pie .ancho{display:grid;grid-template-columns:repeat(5,1fr);padding:0}
+nav.pie a{display:flex;flex-direction:column;align-items:center;gap:.15rem;padding:.55rem 0 .5rem;color:var(--suave);text-decoration:none;font:600 .95rem/1.2 "Barlow Condensed",sans-serif;border-top:3px solid transparent;margin-top:-1px}
+nav.pie a[aria-current]{color:var(--tinta);border-color:var(--rojo)}
 nav.pie svg{width:1.45rem;height:1.45rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 section{margin-bottom:1.6rem}
 .fila{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.6rem}
@@ -115,6 +115,30 @@ dt{color:var(--suave)}dd{margin:0;overflow-wrap:anywhere}
 .coinc button{display:block;width:100%;text-align:left;background:none;border:0;padding:.55rem .9rem;min-height:2.75rem}
 .mia{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;padding:.7rem .9rem;text-decoration:none;color:inherit;align-items:center}
 .mia b{font:700 1.5rem/1 "Barlow Condensed",sans-serif}
+.resumen{display:flex;gap:1.6rem;margin:.5rem 0 .8rem}
+.resumen b{display:block;font:700 2rem/1 "Barlow Condensed",sans-serif}
+.metrica{display:inline-flex;border:1.5px solid var(--linea);border-radius:5px;overflow:hidden;margin-bottom:.4rem}
+.metrica button{background:none;border:0;min-height:2.75rem;padding:.3rem 1rem}
+.metrica button[aria-pressed=true]{background:var(--tinta);color:var(--papel);font-weight:600}
+.graf{position:relative;padding:.7rem .6rem .4rem;margin-bottom:.7rem}
+.graf svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.graf text{font:400 12px Barlow,sans-serif;fill:var(--suave)}.graf text.val{font-weight:600;font-size:13px;fill:var(--tinta)}
+.graf .rej{stroke:var(--linea);stroke-width:1}.graf .guia{stroke:var(--suave);stroke-width:1}
+.graf .lin{fill:none;stroke:var(--trazo);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.graf circle{fill:var(--trazo);stroke:var(--papel);stroke-width:2}
+.globo{min-height:2.7rem;font-size:.88rem;padding:0 .3rem}.globo b{font-size:1rem}
+.detalle td{padding:.5rem .4rem}.detalle td.num{padding-right:.8rem}.detalle td:first-child,.detalle th:first-child{padding-left:.9rem}
+.norma h2{margin-bottom:.5rem}.norma ul{margin:0;padding-left:1.15rem}.norma li+li{margin-top:.35rem}.norma p+p,.norma ul+p,.norma p+ul,.norma .tabla+p{margin-top:.6rem}
+.norma .puntos+p{margin-top:.6rem}.norma .nota,.nota+section{margin-top:1.1rem}.norma .nota{margin-bottom:1.1rem}.norma .tabla td,.norma .tabla th{padding:.45rem .6rem;vertical-align:top}
+.norma ul+details{margin-top:.8rem}.norma details{border-top:1px solid var(--linea);padding:.2rem 0}.norma summary{cursor:pointer;min-height:2.75rem;display:flex;align-items:center;justify-content:space-between;font-weight:600}
+.norma summary::after{content:"+";font-size:1.4rem;color:var(--suave)}.norma details[open] summary::after{content:"–"}
+.norma details>:last-child{margin-bottom:.8rem}
+.art{color:var(--suave);font-size:.84rem;white-space:nowrap}
+.puntos{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--linea);border:1px solid var(--linea);border-radius:6px;overflow:hidden;text-align:center}
+.puntos div{background:var(--papel);padding:.45rem .2rem;font-size:.84rem;color:var(--suave)}.puntos b{display:block;color:var(--tinta);font:700 1.4rem/1.1 "Barlow Condensed",sans-serif}
+.color{display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin-right:.4rem;vertical-align:-.05rem}
+.tiempo{margin-top:.8rem;padding-top:.7rem;border-top:1px solid #3a444f}.tiempo a{color:inherit}
+.dd-t p+p,.tiempo p+p{margin-top:.3rem}
 footer{border-top:1px solid var(--linea);padding:1rem 0 1.4rem;font-size:.88rem;color:var(--suave)}
 footer p+p{margin-top:.4rem}
 .solo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -134,6 +158,7 @@ Trial Aragón y España</a></div></header>
 <a href="#/clasificacion" data-v="clasificacion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20V5h6v15M3 20v-9h6M15 9h6v11M2 20h20"/></svg>Clasificación</a>
 <a href="#/calendario" data-v="calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Calendario</a>
 <a href="#/mapa" data-v="mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Mapa</a>
+<a href="#/normas" data-v="normas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></svg>Normas</a>
 </div></nav>
 <script src="leaflet/leaflet.js" defer></script>
 <script>
@@ -269,7 +294,7 @@ ${desplegable("a", "Ámbito", [["", "Aragón y España"], ...ambitos()], q.a || 
     const cuenta = n > 1 ? `<b>${n}</b> días` : n === 1 ? "Es mañana" : n === 0 ? "Es hoy" : "En curso";
     html += `<section class="puerta" aria-label="Próxima prueba"><h2>${esc(titulo(s.p, s.e))}</h2><p class="suave">${esc(s.e.campeonato)}</p>
 <p class="cuenta">${n > 1 ? '<span class="solo">Faltan</span>' : ""}${cuenta}</p>
-<p>${esc(rango(s.p))}</p><p>${esc(lugar(s.p))}</p><p class="suave chico">${esc(distancia(s.p))}</p>
+<p>${esc(rango(s.p))}</p><p>${esc(lugar(s.p))}</p><p class="suave chico">${esc(distancia(s.p))}</p><div class="tiempo chico" id="tiempo"></div>
 <div class="btns" style="margin-top:1rem"><a class="btn" href="${enlacePrueba(s.p, s.e)}">Ver la ficha</a><button class="btn sec" id="ics1">Añadir al calendario</button></div></section>`;
     if (prox.length > 1) html += `<section><div class="fila"><h2>Después</h2><a href="#/calendario?t=${s.e.temporada}">Todo el calendario</a></div><ul class="lista">${prox.slice(1, 4).map(filaPrueba).join("")}</ul>${NOTA_KM}</section>`;
   } else html += `<p class="panel vacio">No hay próximas pruebas publicadas con estos filtros.</p>`;
@@ -277,31 +302,39 @@ ${desplegable("a", "Ámbito", [["", "Aragón y España"], ...ambitos()], q.a || 
   main.innerHTML = html;
   alFiltrar("", q);
   if (s) $("#ics1").onclick = () => descargar([s], `trial-${s.p.inicio}`);
+  if (s) tiempo(s.p, $("#tiempo"));
   await Promise.all([miPiloto(), miCategoria()]);
 }
 const conClasificacion = () => indice.ediciones.filter(e => e.n_clasificados);
+const BUSCADOR = `<label class="campo">Buscar piloto<input type="search" id="busca" autocomplete="off" placeholder="Nombre o apellido"></label><div id="coinc" aria-live="polite"></div>`;
+function personas(eds) {
+  const g = new Map();
+  eds.forEach(e => [...e.resultados, ...e.clasificaciones].forEach(c => { if (!c.piloto_id.startsWith("oculto-")) g.set(c.piloto_id, c.piloto); }));
+  return g;
+}
+function buscador(gente, elegir) {
+  $("#busca").oninput = ev => {
+    const t = sinTildes(ev.target.value.trim()).split(/\s+/).filter(Boolean), z = $("#coinc");
+    if (t.join("").length < 2) { z.innerHTML = ""; return; }
+    const l = [...gente].filter(([, n]) => t.every(x => sinTildes(n).includes(x))).sort((a, b) => a[1].localeCompare(b[1])).slice(0, 30);
+    z.innerHTML = l.length ? `<div class="panel coinc" style="padding:0">${l.map(([i, n]) => `<button data-i="${esc(i)}">${esc(nombre(n))}</button>`).join("")}</div>` : `<p class="vacio">Nadie con ese nombre en los resultados publicados.</p>`;
+    z.querySelectorAll("button").forEach(b => b.onclick = () => elegir(b.dataset.i, gente.get(b.dataset.i)));
+  };
+}
 async function miPiloto() {
   const yo = memoria.leer("piloto"), caja = $("#mio"), eds = await cargarVarias(conClasificacion());
   if (!caja) return;
   if (!yo) {
-    const gente = new Map();
-    eds.forEach(e => e.clasificaciones.forEach(c => gente.set(c.piloto_id, c.piloto)));
-    caja.innerHTML = `<h2>Mi piloto</h2><p class="suave" style="margin:.2rem 0 .6rem">Elige un nombre y verás aquí sus posiciones. Solo se guarda en este navegador.</p>
-<label class="campo">Buscar piloto<input type="search" id="busca" autocomplete="off" placeholder="Nombre o apellido"></label><div id="coinc" aria-live="polite"></div>`;
-    $("#busca").oninput = ev => {
-      const t = sinTildes(ev.target.value.trim()).split(/\s+/).filter(Boolean), z = $("#coinc");
-      if (t.join("").length < 2) { z.innerHTML = ""; return; }
-      const l = [...gente].filter(([, n]) => t.every(x => sinTildes(n).includes(x))).sort((a, b) => a[1].localeCompare(b[1])).slice(0, 30);
-      z.innerHTML = l.length ? `<div class="panel coinc" style="padding:0">${l.map(([i, n]) => `<button data-i="${esc(i)}">${esc(nombre(n))}</button>`).join("")}</div>` : `<p class="vacio">Nadie con ese nombre en las clasificaciones publicadas.</p>`;
-      z.querySelectorAll("button").forEach(b => b.onclick = () => { memoria.poner("piloto", { id: b.dataset.i, nombre: gente.get(b.dataset.i) }); miPiloto(); });
-    };
+    caja.innerHTML = `<h2>Mi piloto</h2><p class="suave" style="margin:.2rem 0 .6rem">Elige un nombre y verás aquí sus posiciones. Solo se guarda en este navegador.</p>${BUSCADOR}<p><a class="volver" href="#/piloto">Ver los resultados de cualquier piloto</a></p>`;
+    buscador(personas(eds), (id, n) => { memoria.poner("piloto", { id, nombre: n }); miPiloto(); });
     return;
   }
   const filas = eds.flatMap(e => e.clasificaciones.filter(c => c.piloto_id === yo.id).map(c => ({ c, e }))).sort((a, b) => b.e.temporada - a.e.temporada);
   caja.innerHTML = `<div class="fila"><h2>Mi piloto: ${esc(nombre(yo.nombre))}</h2><button class="enlace" id="quita">Quitar</button></div>` +
-    (filas.length ? `<ul class="lista">${filas.map(({ c, e }) => filaMia(e, c.categoria_id, `${esc(c.puntos)} puntos`, `${esc(c.posicion)}.º`)).join("")}</ul>` : `<p class="panel vacio">No aparece en las clasificaciones publicadas.</p>`);
+    (filas.length ? `<ul class="lista">${filas.map(({ c, e }) => filaMia(e, c.categoria_id, `${esc(c.puntos)} puntos`, `${esc(c.posicion)}.º`)).join("")}</ul>` : `<p class="panel vacio">No aparece en las clasificaciones publicadas.</p>`) + `<p><a class="volver" href="${enlacePiloto(yo.id)}">Ver sus resultados prueba a prueba</a></p>`;
   $("#quita").onclick = () => { memoria.poner("piloto", null); miPiloto(); };
 }
+const enlacePiloto = id => `#/piloto?id=${encodeURIComponent(id)}`;
 const nomCat = (e, id) => e.categorias.find(c => c.categoria_id === id)?.nombre || id;
 const enlaceCat = (e, c) => `#/clasificacion?t=${e.temporada}&a=${e.ambito}&m=${e.modalidad}&c=${encodeURIComponent(c)}`;
 const filaMia = (e, cat, texto, dato) => `<li><a class="mia" href="${enlaceCat(e, cat)}"><span>${esc(nomCat(e, cat))}<br><span class="suave chico">${esc(e.campeonato)} ${e.temporada}</span></span><span class="num"><b>${dato}</b><br><span class="suave chico">${texto}</span></span></a></li>`;
@@ -353,13 +386,14 @@ ${desplegable("p", "Ver", [["", "General"], ...vistas], v ? v[0] : "", "todo")}<
       d.hidden = !abre; b.setAttribute("aria-expanded", abre);
       const l = [...r.pruebas].sort((x, y) => orden[x.prueba_id] - orden[y.prueba_id] || x.jornada.localeCompare(y.jornada));
       d.firstElementChild.innerHTML = l.length ? `<ul>${l.map(x => `<li><span>${esc(nomV[`${x.prueba_id}.${x.jornada}`] || titulo(e.pruebas[orden[x.prueba_id]] || { nombre: "Prueba", localidad: "" }, e))}</span><span>${x.puntos !== "" ? `${esc(x.puntos)} puntos` : esc(x.incidencia || "Sin puntos")}</span></li>`).join("")}</ul>` : "Sin detalle publicado.";
+      if (!r.piloto_id.startsWith("oculto-")) d.firstElementChild.innerHTML += `<a class="volver" href="${enlacePiloto(r.piloto_id)}">Ver todos sus resultados</a>`;
     });
   } else {
     const [pid, j] = v[0].split("."), p = e.pruebas.find(x => x.prueba_id === pid);
     const pts = new Map(e.clasificaciones.filter(x => x.categoria_id === c.categoria_id).map(x => [x.piloto_id, x.pruebas.find(y => y.prueba_id === pid && y.jornada === j)?.puntos]));
     const filas = res.filter(r => r.prueba_id === pid && r.jornada === j);
     html += `<div class="tabla"><table><caption class="solo">${esc(v[1])}</caption><thead><tr><th class="pos">Pos.</th><th>Piloto</th><th class="num">Penaliz.</th><th class="num">Puntos</th></tr></thead><tbody>` +
-      filas.map(r => `<tr class="${mia(r)}"><td class="pos">${esc(r.penalizacion ? r.posicion : "–")}</td><td><span style="display:block;padding:.45rem 0;line-height:1.25">${esc(nombre(r.piloto))}${mano(r)}</span></td><td class="num">${r.penalizacion ? esc(r.penalizacion) : `<small>${esc(r.incidencia)}</small>`}</td><td class="num">${esc(pts.get(r.piloto_id) || "–")}</td></tr>`).join("") +
+      filas.map(r => `<tr class="${mia(r)}"><td class="pos">${esc(r.penalizacion ? r.posicion : "–")}</td><td><span style="display:block;padding:.45rem 0;line-height:1.25">${r.piloto_id.startsWith("oculto-") ? esc(nombre(r.piloto)) : `<a href="${enlacePiloto(r.piloto_id)}" style="color:inherit">${esc(nombre(r.piloto))}</a>`}${mano(r)}</span></td><td class="num">${r.penalizacion ? esc(r.penalizacion) : `<small>${esc(r.incidencia)}</small>`}</td><td class="num">${esc(pts.get(r.piloto_id) || "–")}</td></tr>`).join("") +
       `</tbody></table></div><p class="fuente">Penalización: suma de fallos en las zonas; gana quien menos tiene. ${a === "es" ? "La RFME solo publica aquí a quien entra en la general." : ""}</p>
 <p class="fuente"><a href="${enlacePrueba(p, e)}">Ficha de la prueba</a>${p.resultados_url ? ` · ${ext(p.resultados_url, "Acta oficial (PDF)")}` : ""}</p>`;
     main.innerHTML = html + pieFuente(e, "clasificacion");
@@ -431,6 +465,8 @@ async function ficha(q) {
   const ins = p.inscripcion_desde || p.inscripcion_hasta ? esc([p.inscripcion_desde && `Desde el ${f(p.inscripcion_desde)}`, p.inscripcion_hasta && `${p.inscripcion_desde ? "hasta" : "Hasta"} el ${f(p.inscripcion_hasta)}`].filter(Boolean).join(" ")) + `<br>${ext(p.fuente_url, "Inscripción en la web oficial")}` : no;
   const ir_ = km(p) == null ? no : `${ext(`https://www.google.com/maps/dir/?api=1&destination=${p.latitud},${p.longitud}`, "Abrir ruta al municipio")}<br><span class="suave chico">${esc(distancia(p))}. El punto es el municipio, no el paddock.</span>`;
   const res = p.resultados_url ? ext(p.resultados_url, "Acta oficial (PDF)") : p.acta_con_fotos ? ext(e.web, "Página oficial del campeonato") + `<br><span class="suave chico">No enlazamos el acta porque incluye fotos de pilotos, entre ellos menores.</span>` : no;
+  const rg = indice.reglamentos.filter(x => x.campeonatos?.includes(e.campeonato_id) && x.temporada <= e.temporada).sort((a, b) => b.temporada - a.temporada)[0];
+  const reg = url(p.reglamento_url) ? ext(p.reglamento_url, "Ver reglamento") : !rg ? no : ext(rg.url, rg.titulo) + `<br><span class="suave chico">Es el general del campeonato${rg.temporada === e.temporada ? "" : `; no tenemos el de ${e.temporada}`}.</span> <a class="chico" href="#/normas">Resumen de normas</a>`;
   const hay = e.resultados.some(r => r.prueba_id === p.prueba_id);
   main.innerHTML = `<article class="ficha"><a class="volver" href="#/calendario?t=${e.temporada}">Volver al calendario</a>
 <h1>${esc(titulo(p, e))}</h1><p class="suave">${esc(e.campeonato)} ${e.temporada} · ${NOM_MOD[e.modalidad]}</p>
@@ -438,14 +474,173 @@ ${es !== "prevista" ? `<p><span class="et${es === "finalizada" ? "" : " ojo"}">$
 <div class="btns">${p.inicio ? `<button class="btn" id="icsF">Añadir al calendario (.ics)</button>` : ""}${hay ? `<a class="btn sec" href="#/clasificacion?t=${e.temporada}&a=${e.ambito}&m=${e.modalidad}">Ver clasificación</a>` : ""}</div>
 <dl><div><dt>Fecha</dt><dd>${esc(rango(p))}</dd></div><div><dt>Lugar</dt><dd>${esc(lugar(p)) || no}</dd></div><div><dt>Organiza</dt><dd>${esc(p.organizador) || no}</dd></div>
 <div><dt>Horarios</dt><dd>${p.horario_texto ? esc(p.horario_texto) + (p.horarios_url ? "<br>" : "") : ""}${p.horarios_url ? doc(p.horarios_url, "Ver horarios") : p.horario_texto ? "" : no}</dd></div>
-<div><dt>Cartel</dt><dd>${doc(p.cartel_url, "Ver cartel")}</dd></div><div><dt>Inscripción</dt><dd>${ins}</dd></div><div><dt>Reglamento</dt><dd>${doc(p.reglamento_url, "Ver reglamento")}</dd></div>
-<div><dt>Cómo llegar</dt><dd>${ir_}</dd></div><div><dt>Resultados</dt><dd>${res}</dd></div></dl>
+<div><dt>Cartel</dt><dd>${doc(p.cartel_url, "Ver cartel")}</dd></div><div><dt>Inscripción</dt><dd>${ins}</dd></div><div><dt>Reglamento</dt><dd>${reg}</dd></div>
+<div><dt>Cómo llegar</dt><dd>${ir_}</dd></div>${activa(p) ? `<div><dt>El tiempo</dt><dd class="dd-t" id="tiempo"></dd></div>` : ""}<div><dt>Resultados</dt><dd>${res}</dd></div></dl>
 ${p.manual ? `<p class="fuente">Dato añadido a mano desde ${ext(p.fuente_url, "este documento oficial")}.</p>` : pieFuente(e, "calendario")}</article>`;
   if (p.inicio) $("#icsF").onclick = () => descargar([{ p, e }], `trial-${p.inicio}`);
+  if (activa(p)) tiempo(p, $("#tiempo"));
+}
+
+/* ---------- El tiempo (Open-Meteo, licencia CC BY 4.0) ---------- */
+const DIAS_PREVISION = 14; // El servicio llega a 16 días contando hoy, pero el último puede venir vacío.
+const CIELO = { 0: "Despejado", 1: "Casi despejado", 2: "Nubes y claros", 3: "Cubierto", 45: "Niebla", 48: "Niebla helada", 51: "Llovizna débil", 53: "Llovizna", 55: "Llovizna intensa", 56: "Llovizna helada", 57: "Llovizna helada intensa",
+  61: "Lluvia débil", 63: "Lluvia", 65: "Lluvia fuerte", 66: "Lluvia helada", 67: "Lluvia helada fuerte", 71: "Nieve débil", 73: "Nieve", 75: "Nieve fuerte", 77: "Granos de nieve", 80: "Chubascos débiles", 81: "Chubascos", 82: "Chubascos muy fuertes",
+  85: "Chubascos de nieve", 86: "Chubascos de nieve fuertes", 95: "Tormenta", 96: "Tormenta con granizo", 97: "Tormenta fuerte", 99: "Tormenta con granizo fuerte" };
+const previsiones = {};
+const masDias = (s, n) => { const d = dia(s); d.setDate(d.getDate() + n); return iso(d); };
+async function tiempo(p, caja) {
+  const h = hoy(), tope = masDias(h, DIAS_PREVISION), fin = p.fin || p.inicio;
+  if (km(p) == null) { caja.textContent = "Previsión no disponible: falta la ubicación del municipio."; return; }
+  if (p.inicio > tope) { caja.textContent = `Previsión del tiempo: disponible desde el ${fmt(masDias(p.inicio, -DIAS_PREVISION), { day: "numeric", month: "long" })}.`; return; }
+  const q = new URLSearchParams({ latitude: p.latitud, longitude: p.longitud, daily: "weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_gusts_10m_max",
+    timezone: "auto", start_date: p.inicio < h ? h : p.inicio, end_date: fin > tope ? tope : fin });
+  caja.textContent = "Consultando la previsión…";
+  try {
+    const k = String(q), v = previsiones[k];
+    const d = v && Date.now() - v.t < 36e5 ? v.d : await fetch("https://api.open-meteo.com/v1/forecast?" + k, { referrerPolicy: "no-referrer", signal: AbortSignal.timeout(10000) }).then(async r => { if (!r.ok) throw new Error(r.status); return (await r.json()).daily; });
+    const n = (c, i, dec = 0) => typeof d[c]?.[i] === "number" ? d[c][i].toLocaleString("es-ES", { maximumFractionDigits: dec }) : null;
+    const filas = d.time.map((f, i) => n("temperature_2m_max", i) == null ? "" : `<p><b>${esc(fmt(f, { weekday: "long", day: "numeric" }).replace(/^./, c => c.toUpperCase()))}:</b> ${esc([CIELO[d.weather_code?.[i]], `${n("temperature_2m_min", i)} a ${n("temperature_2m_max", i)} °C`,
+      n("precipitation_probability_max", i) != null && `lluvia ${n("precipitation_probability_max", i)} % (${n("precipitation_sum", i, 1) ?? "?"} mm)`, n("wind_gusts_10m_max", i) != null && `rachas de ${n("wind_gusts_10m_max", i)} km/h`].filter(Boolean).join(", "))}</p>`).join("");
+    if (!filas) throw new Error("sin datos");
+    previsiones[k] = { t: Date.now(), d };
+    caja.innerHTML = filas + `${fin > tope ? `<p>El último día aún queda fuera de la previsión.</p>` : ""}<p class="suave">Previsión para el municipio; cuanto más lejos, menos segura. ${ext("https://open-meteo.com/", "Weather data by Open-Meteo.com")} (${ext("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0")}), textos traducidos.</p>`;
+  } catch (err) { console.warn("Previsión:", err); caja.textContent = "Ahora no se puede consultar la previsión del tiempo."; }
+}
+
+/* ---------- Piloto ---------- */
+// Una entrada por prueba y día: puntos de la general y puesto del acta, tal como se publican.
+function trayectoria(e, cat, id) {
+  const g = e.clasificaciones.find(c => c.piloto_id === id && c.categoria_id === cat);
+  const mios = e.resultados.filter(r => r.piloto_id === id), claves = new Map();
+  (g?.pruebas || []).forEach(x => claves.set(`${x.prueba_id}.${x.jornada}`, { pts: x }));
+  mios.filter(r => r.categoria_id === cat).forEach(r => { const k = `${r.prueba_id}.${r.jornada}`; claves.set(k, { ...claves.get(k), res: r }); });
+  const dias = {};
+  e.resultados.forEach(r => (dias[r.prueba_id] ??= new Set()).add(r.jornada));
+  const l = [];
+  e.pruebas.forEach(p => [...claves.keys()].filter(k => k.startsWith(p.prueba_id + ".")).sort().forEach(k => {
+    const x = claves.get(k), j = k.slice(p.prueba_id.length + 1);
+    if (!x.res) { // En Aragón, los +50 salen en el acta de su categoría base.
+      const o = mios.filter(r => r.prueba_id === p.prueba_id && r.jornada === j);
+      if (o.length === 1) { x.res = o[0]; x.otra = o[0].categoria_id; }
+    }
+    const inc = x.res?.incidencia || x.pts?.incidencia || "";
+    l.push({ p, titulo: titulo(p, e) + (dias[p.prueba_id]?.size > 1 ? `, día ${j}` : ""), corto: fmt(p.inicio || hoy(), { day: "numeric", month: "short" }), inc, otra: x.otra,
+      puesto: x.res && !inc && /^\d+$/.test(x.res.posicion) ? +x.res.posicion : null, puntos: x.pts && x.pts.puntos !== "" && isFinite(x.pts.puntos) ? +x.pts.puntos : null, penal: x.res?.penalizacion || "" });
+  }));
+  return { g, l };
+}
+function grafico(caja, l, m) {
+  const W = 340, H = 190, I = 30, D = 16, A = 20, B = 26, v = l.map(x => x[m]), hay = v.filter(x => x != null), max = Math.max(...hay, m === "puesto" ? 3 : 5);
+  const X = i => I + 8 + (l.length > 1 ? i * (W - I - D - 8) / (l.length - 1) : (W - I - D) / 2), min = m === "puesto" ? 1 : 0;
+  const Y = n => { const t = (n - min) / (max - min); return A + (m === "puesto" ? t : 1 - t) * (H - A - B); };
+  const paso = Math.max(1, [1, 2, 5, 10, 20].find(x => (max - min) / x <= 5) || 50), ticks = [min];
+  for (let n = paso; n <= max; n += paso) if (n - min >= paso * .6) ticks.push(n);
+  let camino = "", sigue = false;
+  v.forEach((n, i) => { if (n == null) { sigue = false; return; } camino += `${sigue ? "L" : "M"}${X(i).toFixed(1)} ${Y(n).toFixed(1)}`; sigue = true; });
+  const ult = v.findLastIndex(x => x != null), cada = Math.ceil(l.length / 5), un = n => m === "puesto" ? `${n}.º` : `${n}`;
+  const dice = x => `${x.puesto != null ? `${x.puesto}.º` : x.inc || "Puesto no disponible"}${x.puntos != null ? `, ${x.puntos} puntos` : ""}`;
+  caja.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" tabindex="0" aria-label="${m === "puesto" ? "Puesto" : "Puntos"} en cada prueba. Los mismos datos están en la tabla de abajo. Con las flechas se recorren las pruebas.">
+${ticks.map(n => `<line class="rej" x1="${I}" x2="${W - D + 6}" y1="${Y(n)}" y2="${Y(n)}"/><text x="${I - 6}" y="${Y(n) + 4}" text-anchor="end">${un(n)}</text>`).join("")}
+${l.map((x, i) => i % cada ? "" : `<text x="${X(i)}" y="${H - 6}" text-anchor="${i === 0 ? "start" : i === l.length - 1 ? "end" : "middle"}">${esc(x.corto)}</text>`).join("")}
+<line class="guia" y1="${A - 6}" y2="${H - B}" hidden/><path class="lin" d="${camino}"/>${v.map((n, i) => n == null ? "" : `<circle cx="${X(i)}" cy="${Y(n)}" r="5" data-i="${i}"/>`).join("")}
+${ult < 0 ? "" : `<text class="val" x="${Math.min(X(ult), W - 14)}" y="${Y(v[ult]) - 10}" text-anchor="middle">${un(v[ult])}</text>`}</svg><p class="globo" aria-live="polite"></p>`;
+  const svg = $("svg", caja), guia = $(".guia", caja), globo = $(".globo", caja);
+  let act = -1;
+  const ver = i => {
+    if (i === act) return;
+    act = i; guia.removeAttribute("hidden"); guia.setAttribute("x1", X(i)); guia.setAttribute("x2", X(i));
+    svg.querySelectorAll("circle").forEach(c => c.setAttribute("r", +c.dataset.i === i ? 7 : 5));
+    globo.innerHTML = `<b>${esc(dice(l[i]))}</b><br><span class="suave">${esc(l[i].titulo)}</span>`;
+  };
+  globo.innerHTML = `<span class="suave">Toca el gráfico para ver cada prueba.</span>`;
+  const cerca = ev => { const r = svg.getBoundingClientRect(), x = (ev.clientX - r.left) * W / r.width; ver(l.reduce((b, _, i) => Math.abs(X(i) - x) < Math.abs(X(b) - x) ? i : b, 0)); };
+  svg.onpointermove = cerca; svg.onpointerdown = cerca;
+  svg.onfocus = () => act < 0 && ver(Math.max(ult, 0));
+  svg.onkeydown = ev => { const d = { ArrowRight: 1, ArrowLeft: -1 }[ev.key]; if (d) { ev.preventDefault(); ver(Math.min(l.length - 1, Math.max(0, act + d))); } };
+}
+async function piloto(q) {
+  const eds = await cargarVarias(conClasificacion()), gente = personas(eds), n = gente.get(q.id);
+  if (!n) {
+    main.innerHTML = `<h1>Pilotos</h1><p class="suave" style="margin:.2rem 0 .8rem">${q.id ? "Ese piloto no aparece en los resultados publicados. Búscalo por su nombre." : "Busca un nombre y verás sus puestos y puntos prueba a prueba."}</p>${BUSCADOR}`;
+    return buscador(gente, id => { location.hash = enlacePiloto(id); });
+  }
+  const bloques = [];
+  for (const e of [...eds].sort((a, b) => b.temporada - a.temporada)) {
+    const cats = new Set(e.clasificaciones.filter(c => c.piloto_id === q.id).map(c => c.categoria_id)), usadas = new Set();
+    [...cats].forEach(c => { const t = trayectoria(e, c, q.id); t.l.forEach(x => x.otra && usadas.add(x.otra)); bloques.push({ e, c, ...t }); });
+    new Set(e.resultados.filter(r => r.piloto_id === q.id && !cats.has(r.categoria_id) && !usadas.has(r.categoria_id)).map(r => r.categoria_id)).forEach(c => bloques.push({ e, c, ...trayectoria(e, c, q.id) }));
+  }
+  const parecidos = (indice.dudosos || []).filter(p => p.includes(q.id)).map(p => p.find(x => x !== q.id)).filter(x => gente.has(x));
+  const yo = memoria.leer("piloto"), mio = yo?.id === q.id;
+  main.innerHTML = `<a class="volver" href="#/piloto">Buscar otro piloto</a><h1>${esc(nombre(n))}</h1>
+<div class="btns" style="margin:.8rem 0 1.2rem"><button class="btn" id="comparte">Compartir</button><button class="btn sec" id="fav" aria-pressed="${mio}"></button></div><p id="copiado" class="suave" role="status"></p>
+${parecidos.length ? `<p class="nota">Hay resultados con un nombre muy parecido: ${parecidos.map(x => `<a href="${enlacePiloto(x)}" style="color:inherit">${esc(nombre(gente.get(x)))}</a>`).join(", ")}. No los juntamos porque no nos consta que sea la misma persona.</p>` : ""}` +
+    bloques.map(({ e, c, g, l }, i) => {
+      const otras = [...new Set(l.map(x => x.otra).filter(Boolean))];
+      return `<section><h2>${esc(nomCat(e, c))}</h2><p class="suave">${esc(e.campeonato)} ${e.temporada}${e.provisional ? " (provisional)" : ""}</p>
+${g ? `<div class="resumen"><span><b>${esc(g.posicion)}.º</b><span class="suave chico">en la general</span></span><span><b>${esc(g.puntos)}</b><span class="suave chico">puntos</span></span></div>` : `<p style="margin:.4rem 0 .8rem">Sin puesto en la general publicada con este nombre.</p>`}
+${l.filter(x => x.puesto != null).length > 1 || l.filter(x => x.puntos != null).length > 1 ? `<div class="metrica" role="group" aria-label="Qué muestra el gráfico"><button data-g="${i}" data-m="puesto">Puesto</button><button data-g="${i}" data-m="puntos">Puntos</button></div><div class="panel graf" id="g${i}"></div>` : ""}
+<div class="tabla"><table class="detalle"><caption class="solo">Resultados en cada prueba</caption><thead><tr><th>Prueba</th><th class="num">Puesto</th><th class="num">Puntos</th></tr></thead><tbody>${l.map(x => `<tr><td><a href="${enlacePrueba(x.p, e)}" style="color:inherit">${esc(x.titulo)}</a><br><span class="suave chico">${esc(x.corto)}${x.penal ? ` · penalización ${esc(x.penal)}` : ""}</span></td><td class="num">${x.puesto != null ? x.puesto + ".º" : `<small>${esc(x.inc || "–")}</small>`}</td><td class="num">${x.puntos ?? "–"}</td></tr>`).join("")}</tbody></table></div>
+${otras.length ? `<p class="fuente">El puesto es el del acta de ${esc(otras.map(o => nomCat(e, o)).join(", "))}, donde salen todos juntos. Los puntos son los de ${esc(nomCat(e, c))}.</p>` : ""}
+${l.some(x => x.puesto == null && !x.inc) ? `<p class="fuente">«–» en el puesto: este nombre no aparece en el acta de esa prueba.</p>` : ""}
+<p class="fuente"><a href="${enlaceCat(e, c)}">Clasificación completa</a></p>${pieFuente(e, "clasificacion")}</section>`;
+    }).join("");
+  const pinta = (i, m) => { main.querySelectorAll(`[data-g="${i}"]`).forEach(b => b.setAttribute("aria-pressed", b.dataset.m === m)); grafico($("#g" + i), bloques[i].l, m); };
+  bloques.forEach(({ l }, i) => {
+    if (!$("#g" + i)) return;
+    const sirve = m => l.filter(x => x[m] != null).length > 1;
+    main.querySelectorAll(`[data-g="${i}"]`).forEach(b => { b.hidden = !sirve(b.dataset.m); b.onclick = () => pinta(i, b.dataset.m); });
+    pinta(i, sirve("puesto") ? "puesto" : "puntos");
+  });
+  const fav = $("#fav"), rotulo = on => { fav.setAttribute("aria-pressed", on); fav.textContent = on ? "Quitar de mi piloto" : "Guardar como mi piloto"; };
+  rotulo(mio);
+  fav.onclick = () => { const on = fav.getAttribute("aria-pressed") !== "true"; memoria.poner("piloto", on ? { id: q.id, nombre: n } : null); rotulo(on); };
+  $("#comparte").onclick = async () => {
+    const u = location.origin + location.pathname + enlacePiloto(q.id);
+    if (navigator.share) { try { await navigator.share({ title: `Resultados de ${nombre(n)}`, url: u }); return; } catch (err) { if (err.name === "AbortError") return; } }
+    try { await navigator.clipboard.writeText(u); $("#copiado").textContent = "Enlace copiado."; } catch { $("#copiado").textContent = "Copia este enlace: " + u; }
+  };
+}
+
+/* ---------- Normas ---------- */
+// Resumen de los reglamentos RFME de 2026. Al salir uno nuevo hay que revisarlo entero y cambiar NORMAS_DE.
+const NORMAS_DE = 2026;
+const COLORES = { Rojas: "#e23240", Azules: "#2f73e6", Verdes: "#2e9e4f", Amarillas: "#e8b900" };
+async function normas(q) {
+  const m = q.m === "clasica" ? "clasica" : "moderna", art = n => `<span class="art">(art. ${n})</span>`, R = indice.reglamentos;
+  const camp = m === "clasica" ? "es-trial-clasicas" : "es-trial", R1 = R.find(x => x.temporada === NORMAS_DE && x.campeonatos?.includes(camp));
+  const puerta = c => `<span style="white-space:nowrap"><i class="color" style="background:${COLORES[c]}"></i>${c}</span>`;
+  const tabla = (cab, filas) => `<div class="tabla"><table><thead><tr>${cab.map(x => `<th>${x}</th>`).join("")}</tr></thead><tbody>${filas.map(f => `<tr>${f.map(x => `<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  const zona = `<section><h2>Cómo se puntúa una zona</h2><p>Gana quien menos puntos de penalización suma. ${art("052.12")}</p>
+<p>Es falta cada vez que el piloto o la moto toca el suelo o un obstáculo. No cuentan los pies en las estriberas, los neumáticos, las estriberas ni el protector del motor. ${art("052.10.2")}</p>
+<div class="puntos" style="margin:.7rem 0"><div><b>0</b>sin faltas</div><div><b>1</b>una falta</div><div><b>2</b>dos faltas</div><div><b>3</b>más de dos</div><div><b>5</b>fiasco</div></div>
+<details><summary>Qué es fiasco</summary><ul><li>Pasar una puerta de otro color, o la propia por el lado equivocado.</li><li>Romper o traspasar la cinta, o tirar una señal.</li><li>Bajarse y poner los dos pies en el suelo por el mismo lado o detrás de la rueda trasera.</li><li>Tocar el suelo con el manillar.</li><li>Recibir ayuda externa.</li><li>Hacer una falta mientras la moto retrocede.</li><li>Cerrar un bucle cortando la propia trazada.</li>${m === "clasica" ? `<li>En clásicas, también mover lateralmente una rueda con la moto parada, o cualquier falta con el motor parado. ${art("10.2")}</li>` : `<li>Pasarse del tiempo de zona.</li>`}</ul><p class="suave chico">No es la lista completa: está en el art. 052.10.2.</p></details>
+<details><summary>Otras penalizaciones</summary><ul><li>Saltarse una zona o hacerlas en otro orden: 10 puntos. ${art("052.10.2")}</li><li>Que otra persona pilote o empuje la moto en el recorrido: 10 puntos. ${art("052.10.2")}</li><li>Tarjeta amarilla: 5 puntos la primera, 10 con la segunda, exclusión con la tercera. ${art("052.10.4")}</li><li>Entrenar en las zonas: exclusión. ${art("052.8")}</li></ul></details></section>`;
+  const general = `<section><h2>Puntos para la general</h2><div class="puntos">${[20, 17, 15, 13, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1].map((n, i) => `<div><b>${n}</b>${i + 1}.º</div>`).join("")}</div>
+<p>Del 15.º en adelante, 1 punto. ${art("052.12")}</p><ul>${m === "clasica" ? `<li>Cada día puntúa por separado, y el último día de la última prueba vale doble. ${art("11.3")}</li>` : ""}<li>Hacen falta al menos 4 pilotos en la salida de la categoría para que haya puntos${m === "clasica" ? `. ${art("11.3")}` : `, salvo en las femeninas. ${art("052.12.1")}`}</li></ul>
+<details><summary>Si hay empate</summary><ul><li>En una prueba: gana quien tiene más ceros; después, más unos, más doses y más treses; por último, quien tardó menos. ${art(m === "clasica" ? "11.2" : "052.14.1")}</li><li>En la general: cuentan los mejores puestos (más primeros, más segundos…) y, si sigue igual, el puesto en la última prueba. ${art(m === "clasica" ? "11.4" : "052.14.2")}</li></ul></details></section>`;
+  const propio = m === "moderna" ? `<section><h2>Categorías, edades y puertas</h2>${tabla(["Categoría", "Edad", "Puertas"], [
+    ["TR1", "Lista cerrada de la RFME", "Rojas"], ["TR2", "Desde 14", "Azules"], ["TR3", "Desde 18", "Verdes"], ["TR4", "Desde 16", "Amarillas"], ["TR5 A", "De 12 a 45*", "Rojas"], ["TR5 B", "De 12 a 45*", "Azules"], ["Junior", "De 12 a 18*", "Verdes"],
+    ["Cadete (125 y superior)", "De 12 a 16*", "Amarillas"], ["Femenino TR1", "Desde 10", "Rojas"], ["Femenino TR2", "Desde 10", "Azules"], ["Juvenil A", "De 10 a 14*", "Rojas"], ["Juvenil B", "De 10 a 14*", "Azules"], ["Veterano A", "Desde 45", "Rojas"], ["Veterano B", "Desde 45", "Azules"]].map(([a, b, c]) => [a, b, puerta(c)]))}
+<p class="suave chico">* La edad máxima es la que se cumple durante el año. ${art("052.3.1 y 052.7.2")}</p></section>
+<section><h2>Recorrido y tiempo</h2><ul><li>Dos vueltas de 20 km como máximo. ${art("052.6.1")}</li><li>12 zonas en TR1; entre 10 y 12 en el resto. ${art("052.7")}</li><li>1 min 20 s por zona. Con hasta 10 s más se suma un punto, sin pasar de 3; después es fiasco. ${art("052.7.3")}</li><li>Como referencia, 2 h 30 min para la primera vuelta y 4 h 30 min en total. El jurado puede cambiarlo. ${art("052.9.2")}</li></ul></section>
+<section><h2>Para participar</h2><ul><li>Licencia homologada anual o de un evento. Con la de un evento se puede correr dos veces por temporada. ${art("052.3.1")}</li><li>Inscripción en rfme.com hasta el lunes de la semana de la prueba; el martes, con recargo. ${art("052.3.3")}</li><li>Casco, guantes y protección dorsal obligatorios. ${art("052.5.2")}</li><li>Corte de motor («hombre al agua») y protector de corona trasera. ${art("052.5.1")}</li><li>Mochilero y mecánico: desde 16 años, inscritos con el piloto y con acreditación o licencia. ${art("052.3.5")}</li></ul></section>`
+    : `<section><h2>Categorías, motos y puertas</h2>${tabla(["Categoría", "Moto", "Puertas"], [["Pre-75 Amarillos", "Anterior a 1975", "Amarillas"], ["Clásicos - Manuel Soler", "Anterior a 1985", "Amarillas"], ["Postclásicas Amarillos", "De 1986 a 1991", "Amarillas"], ["Pre-80 Verdes", "Anterior a 1980", "Verdes"], ["Trialeros", "Anterior a 1985", "Verdes"], ["Postclásicas Verdes", "De 1986 a 1991", "Verdes"], ["Expertos", "Clásica", "Azules"], ["Postclásicas Azules", "De 1986 a 1991", "Azules"]].map(([a, b, c]) => [a, b, puerta(c)]))}
+<p>Amarillo es el nivel más fácil; verde, para poca experiencia; azul, el medio. ${art("4.2 y 7")}</p></section>
+<section><h2>Recorrido y tiempo</h2><ul><li>Una o dos vueltas de 50 km como máximo, normalmente en dos días. ${art("3.1 y 11.1")}</li><li>Mínimo 10 zonas a dos vueltas o 18 a una. ${art("4.1")}</li><li>4 h 30 min en total; 5 h 30 min si es una vuelta de 20 zonas. ${art("5.1")}</li><li>Al llegar tarde, 1 punto por minuto hasta 30; después, 50 puntos. ${art("5.1")}</li></ul></section>
+<section><h2>La moto</h2><ul><li>Clásicas: frenos de tambor y dos amortiguadores traseros, sin componentes hidráulicos. ${art("técnico 1")}</li><li>Postclásicas: refrigeradas por aire, con piezas de su época. ${art("técnico 1")}</li><li>Neumáticos de trial, siempre con cámara. ${art("técnico 3")}</li><li>Ruido máximo: 90 dB. ${art("técnico 3")}</li></ul><p class="suave chico">El reglamento incluye las tablas de modelos admitidos por marca y año.</p></section>
+<section><h2>Para participar</h2><ul><li>Desde 16 años, con licencia homologada anual o de un evento (esta, dos veces por temporada como máximo). ${art("8.1")}</li><li>Inscripción en rfme.com hasta el miércoles anterior; el jueves, fuera de plazo y con posible recargo. ${art("8.3")}</li><li>Casco, botas de trial y guantes. ${art("9.2")}</li></ul></section>`;
+  main.innerHTML = `<div class="norma"><h1>Normas y reglamento</h1><div class="filtros" style="grid-template-columns:1fr">${desplegable("m", "Modalidad", Object.entries(NOM_MOD), m)}</div>
+<p class="nota">Resumen nuestro del reglamento RFME ${NORMAS_DE}, no oficial. En caso de duda vale ${R1 ? ext(R1.url, "el documento original") : "el documento original"}. No hemos encontrado aún el de 2027.</p>
+${m === "clasica" ? `<p style="margin-bottom:1.2rem">Las clásicas siguen el reglamento de trial moderno (artículos que empiezan por 052) con los cambios de su propio reglamento.</p>` : ""}
+${zona}${general}${propio}
+<section><h2>En Aragón</h2><p>No hemos encontrado un reglamento de trial vigente en la web de la FARAM; solo versiones antiguas. No des por hecho que lo de arriba se aplica igual al Campeonato de Aragón: consúltalo con ${ext("https://faram.es/", "la FARAM")}.</p></section>
+<section><h2>Documentos oficiales</h2><ul class="lista" style="padding:0">${R.map(d => `<li style="margin:0;padding:.7rem .9rem">${ext(d.url, d.titulo)}<br><span class="suave chico">${esc(d.detalle)}</span></li>`).join("")}</ul></section></div>`;
+  alFiltrar("normas", q);
 }
 
 /* ---------- Navegación ---------- */
-const VISTAS = { "": inicio, clasificacion, calendario, mapa, prueba: ficha };
+const VISTAS = { "": inicio, clasificacion, calendario, mapa, prueba: ficha, piloto, normas };
 let turno = 0, primera = true, cola = Promise.resolve();
 const pintar = () => { const n = ++turno; return cola = cola.then(() => n === turno && dibujar()); }; // De una en una: una carga lenta no pisa a la siguiente.
 // Temporada por defecto: la primera con pruebas por disputar.
@@ -456,7 +651,7 @@ async function buscarTemporada() {
 }
 async function dibujar() {
   const m = /^#\/([a-z]*)(?:\?(.*))?$/.exec(location.hash) || ["", "", ""], v = VISTAS[m[1]] ? m[1] : "";
-  document.querySelectorAll("nav.pie a").forEach(a => a.dataset.v === (v === "prueba" ? "calendario" : v) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  document.querySelectorAll("nav.pie a").forEach(a => a.dataset.v === ({ prueba: "calendario", piloto: "clasificacion" }[v] ?? v) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   if (mapaL) { mapaL.remove(); mapaL = null; }
   try {
     if (!indice) {

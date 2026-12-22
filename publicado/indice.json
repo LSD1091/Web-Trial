@@ -1,4 +1,90 @@
 {
+ "dudosos": [
+  [
+   "aleix-alcon-tortosa",
+   "alex-alcon-tortosa"
+  ],
+  [
+   "alex-micolau-bel",
+   "alez-micolau-bel"
+  ],
+  [
+   "cash-sanders-harvey",
+   "harvey-cash-sanders"
+  ],
+  [
+   "daniel-fernandez-martinez",
+   "daniel-fernandez-mrtinez"
+  ],
+  [
+   "eduardo-lorente-sorolla-martinez-acitores",
+   "pablo-lorente-sorolla-martinez-acitores"
+  ],
+  [
+   "francisco-jose-sanchez-lloret",
+   "francisco-jose-sanchez-lopez"
+  ],
+  [
+   "francisco-jose-sanchez-lloret",
+   "jose-sanchez-lloret"
+  ],
+  [
+   "gael-hernandez-marimon",
+   "gael-hernandez-miramon"
+  ],
+  [
+   "ignacio-martin-murillo",
+   "jesus-ignacio-martin-murillo"
+  ],
+  [
+   "iosu-echevarria-zubizarreta",
+   "iosu-echevarria-zubizarrta"
+  ],
+  [
+   "iosu-echevarria-zubizarreta",
+   "iosu-echeverria-zubizarreta"
+  ],
+  [
+   "iosu-echeverria-zubizarreta",
+   "iosu-echeverria-zuzarreta"
+  ],
+  [
+   "javier-pitach-troncho",
+   "javier-pitarch-troncho"
+  ],
+  [
+   "jordi-gomez-garcia",
+   "jorge-gomez-garcia"
+  ],
+  [
+   "jorge-peres-quilez",
+   "jorge-perez-quilez"
+  ],
+  [
+   "jorge-peres-quilez",
+   "jorge-perz-quilez"
+  ],
+  [
+   "jorge-perez-quilez",
+   "jorge-perz-quilez"
+  ],
+  [
+   "manuel-garcia-fustel",
+   "manuel-garcia-fuster"
+  ],
+  [
+   "mar-enric-salvatella-galiana",
+   "marc-enric-salvatella-galiana"
+  ],
+  [
+   "raul-monfort-monfort",
+   "raul-monfort-mpnfort"
+  ],
+  [
+   "vicente-labaila-cazabor",
+   "vicente-labaila-cazador"
+  ]
+ ],
  "ediciones": [
   {
    "ambito": "ar",
@@ -163,5 +249,53 @@
    "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/"
   }
  ],
- "generado": "2026-12-21T22:41Z"
+ "generado": "2026-12-22T10:45Z",
+ "reglamentos": [
+  {
+   "campeonatos": [
+    "es-trial"
+   ],
+   "detalle": "RFME, publicado el 15 de enero de 2026. PDF.",
+   "temporada": 2026,
+   "titulo": "Reglamento del Campeonato de España de Trial 2026",
+   "url": "https://rfme.com/wp-content/uploads/2026/01/reglamento-rfme-trial-260115.pdf"
+  },
+  {
+   "campeonatos": [
+    "es-trial-clasicas"
+   ],
+   "detalle": "RFME, publicado el 21 de enero de 2026. PDF.",
+   "temporada": 2026,
+   "titulo": "Reglamento de la Copa de España de Trial Clásicas 2026",
+   "url": "https://rfme.com/wp-content/uploads/2026/01/reglamento-rfme-trialclasicas22ene-26.pdf"
+  },
+  {
+   "campeonatos": [],
+   "detalle": "RFME. PDF.",
+   "temporada": 2026,
+   "titulo": "Normativa de cascos 2026",
+   "url": "https://rfme.com/wp-content/uploads/2026/01/Normativa_Cascos2026_RFME_15ene.pdf"
+  },
+  {
+   "campeonatos": [],
+   "detalle": "RFME. PDF.",
+   "temporada": 2026,
+   "titulo": "Normativa de carburantes 2026",
+   "url": "https://rfme.com/wp-content/uploads/2026/01/Reglamento_Carburantes2026_RFME_15ene.pdf"
+  },
+  {
+   "campeonatos": [],
+   "detalle": "RFME, Campeonato de España de Trial. PDF.",
+   "temporada": 2026,
+   "titulo": "Normativa para organizadores 2026",
+   "url": "https://rfme.com/wp-content/uploads/2026/01/2026_01_15_RFME_CET_Normativa_Organizadores.pdf"
+  },
+  {
+   "campeonatos": [],
+   "detalle": "RFME. Página web.",
+   "temporada": 2026,
+   "titulo": "Normativa de inscripción",
+   "url": "https://rfme.com/rfme/normativa-de-inscripcion/"
+  }
+ ]
 }

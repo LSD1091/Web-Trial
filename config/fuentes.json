@@ -22,5 +22,13 @@
      "niveles": {"Amarillo": ["PRE-75 Amarillos", "CLÁSICOS - Manuel Soler", "POSTCLÁSICAS Amarillos"], "Verde": ["PRE-80 Verdes", "TRIALEROS", "POSTCLÁSICAS Verdes"], "Azul": ["EXPERTOS", "POSTCLÁSICAS Azules"]}},
     {"id": "es-autonomias", "ambito": "es", "fuente": "rfme", "modalidad": "moderna", "nombre": "Trofeo del Trial de las Autonomías",
      "patron": "^Trofeo del Trial de las Autonomías - ", "clasificacion": false, "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/", "categorias": []}
+  ],
+  "reglamentos": [
+    {"temporada": 2026, "campeonatos": ["es-trial"], "titulo": "Reglamento del Campeonato de España de Trial 2026", "detalle": "RFME, publicado el 15 de enero de 2026. PDF.", "url": "https://rfme.com/wp-content/uploads/2026/01/reglamento-rfme-trial-260115.pdf"},
+    {"temporada": 2026, "campeonatos": ["es-trial-clasicas"], "titulo": "Reglamento de la Copa de España de Trial Clásicas 2026", "detalle": "RFME, publicado el 21 de enero de 2026. PDF.", "url": "https://rfme.com/wp-content/uploads/2026/01/reglamento-rfme-trialclasicas22ene-26.pdf"},
+    {"temporada": 2026, "campeonatos": [], "titulo": "Normativa de cascos 2026", "detalle": "RFME. PDF.", "url": "https://rfme.com/wp-content/uploads/2026/01/Normativa_Cascos2026_RFME_15ene.pdf"},
+    {"temporada": 2026, "campeonatos": [], "titulo": "Normativa de carburantes 2026", "detalle": "RFME. PDF.", "url": "https://rfme.com/wp-content/uploads/2026/01/Reglamento_Carburantes2026_RFME_15ene.pdf"},
+    {"temporada": 2026, "campeonatos": [], "titulo": "Normativa para organizadores 2026", "detalle": "RFME, Campeonato de España de Trial. PDF.", "url": "https://rfme.com/wp-content/uploads/2026/01/2026_01_15_RFME_CET_Normativa_Organizadores.pdf"},
+    {"temporada": 2026, "campeonatos": [], "titulo": "Normativa de inscripción", "detalle": "RFME. Página web.", "url": "https://rfme.com/rfme/normativa-de-inscripcion/"}
   ]
 }

@@ -73,6 +73,15 @@ La web lee `publicado/`. Leaflet (`leaflet/`) y las letras Barlow (`fuentes/`) v
 Los favoritos se guardan en el navegador de cada persona. Si las actas de un campeonato llevan fotos, `actas_con_fotos` en `config/fuentes.json` evita enlazarlas.
 Para instalarla en el móvil: botón «Instalar» al pie (Android) o Compartir → Añadir a pantalla de inicio (iPhone).
 
+La previsión del tiempo la pide el navegador de cada visitante a Open-Meteo, con las coordenadas del municipio y solo desde 14 días antes.
+Su uso gratuito exige que la web no tenga publicidad ni suscripciones y que se mantenga la atribución.
+
+## Normas y reglamento
+
+- Los documentos enlazados están en `reglamentos`, dentro de `config/fuentes.json`. `campeonatos` indica en qué fichas de prueba se enlaza cada uno.
+- El resumen está escrito a mano en la función `normas` de `index.html` y corresponde a los reglamentos RFME de 2026.
+- Cuando la RFME publique los de 2027: añade los enlaces nuevos, revisa el resumen artículo por artículo y cambia `NORMAS_DE`. No se actualiza solo.
+
 ## Corregir un dato
 
 Añade una fila a `manual/correcciones.csv` (vale el formato de Excel con punto y coma):
