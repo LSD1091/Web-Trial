@@ -2,6 +2,7 @@
 import collections
 import datetime as dt
 
+from . import mundial
 from .almacen import COLUMNAS, RAIZ, clave, escribir_csv, escribir_json, leer_csv, leer_edicion, leer_json
 from .pilotos import Pilotos, dudosos
 from .texto import slug
@@ -42,6 +43,9 @@ def corregir(edicion, tablas, avisos):
             avisos.append(f"{donde}: coincide con {len(filas)} filas; no se aplica")
             continue
         f = filas[0]
+        if c["campo"] not in f:
+            avisos.append(f"{donde}: ese dato no existe aquí; no se aplica")
+            continue
         if f[c["campo"]] == c["valor"]:
             avisos.append(f"{donde}: la fuente ya publica ese valor; se puede retirar")
         elif f[c["campo"]] != c.get("valor_importado", ""):
@@ -102,7 +106,7 @@ def publicar(config):
                           | {"archivo": f"{ed}.json", "n_pruebas": len(datos["pruebas"]), "n_clasificados": len(datos["clasificaciones"]),
                              "categorias": [c["nombre"] for c in datos["categorias"]]})
     pares = dudosos(nombres)
-    escribir_json(RAIZ / "publicado/indice.json", {"generado": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "ediciones": indice,
+    escribir_json(RAIZ / "publicado/indice.json", {"generado": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "ediciones": indice, "mundial": mundial.publicar(config, est, corregir, avisos) if "mundial" in config else [],
                                                    "reglamentos": config.get("reglamentos", []), "unidos": pil.unidos(), "dudosos": [[slug(p["nombre_a"]), slug(p["nombre_b"])] for p in pares]})
     escribir_csv(RAIZ / "revision/pilotos_dudosos.csv", ["nombre_a", "nombre_b", "motivo", "aparece_a", "aparece_b"], pares)
     return avisos, len(pares)

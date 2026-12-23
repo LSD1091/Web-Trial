@@ -177,7 +177,21 @@
    "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/"
   }
  ],
- "generado": "2026-12-23T19:46Z",
+ "generado": "2026-12-23T20:17Z",
+ "mundial": [
+  {
+   "archivo": "mundial-2026.json",
+   "n_clasificados": 126,
+   "n_pruebas": 8,
+   "temporada": 2026
+  },
+  {
+   "archivo": "mundial-2027.json",
+   "n_clasificados": 0,
+   "n_pruebas": 9,
+   "temporada": 2027
+  }
+ ],
  "reglamentos": [
   {
    "campeonatos": [

@@ -156,5 +156,22 @@
    "70749",
    "70750"
   ]
- }
+ },
+ "mundial-2026": {
+  "clasificacion": {
+   "cambiado": "2026-12-23T20:16Z",
+   "comprobado": "2026-12-23T20:16Z",
+   "huella": "12a005d3afb3f8b9",
+   "url": "https://results.trialgp.com/"
+  }
+ },
+ "mundial-2027": {
+  "calendario": {
+   "cambiado": "2026-12-23T20:05Z",
+   "comprobado": "2026-12-23T20:11Z",
+   "huella": "251f6e7a4fbb8ee8",
+   "url": "https://trialgp.com/calendar-2027/"
+  }
+ },
+ "mundial_web": 2026
 }

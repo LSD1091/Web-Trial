@@ -1,6 +1,7 @@
 # Trial: Aragón y España
 
 Datos de calendario y clasificaciones de trial en moto, moderno y de clásicas, tomados de la FARAM y la RFME.
+La pestaña Mundial usa las webs oficiales de la FIM: trialgp.com (calendario) y results.trialgp.com (resultados).
 La web se publica en https://lsd1091.github.io/Web-Trial/ y se actualiza sola.
 
 > Web no oficial. Pendiente de autorización de la RFME y la FARAM.
@@ -87,6 +88,16 @@ Su uso gratuito exige que la web no tenga publicidad ni suscripciones y que se m
 - Cuando la RFME publique los de 2027: añade los enlaces nuevos, revisa el resumen artículo por artículo y cambia `NORMAS_DE`. No se actualiza solo.
 - «Opciones de ser campeón» usa 20 puntos para el primero, 17 para el segundo y el doble en el último día de clásicas (`PRIMERO`, `SEGUNDO` y `mangas`
   en `index.html`). Compruébalo también con cada reglamento nuevo.
+
+## Mundial
+
+- Va aparte: `importadores/mundial.py` y `trialgp.py`, `datos/mundial-<año>.json` y `publicado/mundial-<año>.json`. No se mezcla con los filtros, el mapa ni los pilotos de Aragón y España.
+- El calendario se lee cada día. Los resultados, desde que empieza una prueba hasta 30 días después; los lunes se relee todo.
+- El calendario oficial solo da el país. Las sedes y su enlace se escriben en `config/mundial_sedes.csv`; si el país deja de coincidir, la sede se quita y se avisa.
+- La web de resultados solo guarda la temporada en curso: cuando pase a 2027, los datos de 2026 se conservan aquí y sus enlaces a las actas dejan de mostrarse.
+- Para corregir un dato, usa `mundial-2026` como `edicion` en `manual/correcciones.csv` (tablas `pruebas`, `clasificaciones` y `resultados`).
+- Lectura a mano: `python -m importadores --solo mundial --completo`.
+- El aviso legal de trialgp.com solo autoriza el uso personal y no comercial de sus contenidos.
 
 ## Corregir un dato
 

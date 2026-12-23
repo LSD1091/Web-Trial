@@ -1,0 +1,109 @@
+{
+ "actas": {},
+ "calendario": [
+  {
+   "fin": "2027-04-18",
+   "inicio": "2027-04-16",
+   "naciones": false,
+   "pais": "España",
+   "provisional": true,
+   "prueba_id": "1",
+   "ronda": "1",
+   "sede": "Benahavís, Málaga",
+   "url": "https://trialgp.com/2027-round-1-spain/"
+  },
+  {
+   "fin": "2027-04-25",
+   "inicio": "2027-04-23",
+   "naciones": false,
+   "pais": "Portugal",
+   "provisional": true,
+   "prueba_id": "2",
+   "ronda": "2",
+   "sede": "Viana do Castelo",
+   "url": "https://trialgp.com/2027-round-2-portugal/"
+  },
+  {
+   "fin": "2027-05-23",
+   "inicio": "2027-05-21",
+   "naciones": false,
+   "pais": "Estados Unidos",
+   "provisional": true,
+   "prueba_id": "3",
+   "ronda": "3",
+   "sede": "Sequatchie, Tennessee",
+   "url": "https://trialgp.com/2027-round-3-usa/"
+  },
+  {
+   "fin": "2027-06-06",
+   "inicio": "2027-06-04",
+   "naciones": false,
+   "pais": "Japón",
+   "provisional": true,
+   "prueba_id": "4",
+   "ronda": "4",
+   "sede": "Motegi",
+   "url": "https://trialgp.com/2027-round-4-japan/"
+  },
+  {
+   "fin": "2027-06-20",
+   "inicio": "2027-06-18",
+   "naciones": false,
+   "pais": "Andorra",
+   "provisional": true,
+   "prueba_id": "5",
+   "ronda": "5",
+   "sede": "Sant Julià de Lòria",
+   "url": "https://trialgp.com/2027-round-5-andorra/"
+  },
+  {
+   "fin": "2027-06-27",
+   "inicio": "2027-06-25",
+   "naciones": false,
+   "pais": "Italia",
+   "provisional": true,
+   "prueba_id": "6",
+   "ronda": "6",
+   "sede": "Fiumalbo",
+   "url": "https://trialgp.com/2027-round-6-italy/"
+  },
+  {
+   "fin": "2027-08-29",
+   "inicio": "2027-08-27",
+   "naciones": false,
+   "pais": "Gran Bretaña",
+   "provisional": true,
+   "prueba_id": "7",
+   "ronda": "7",
+   "sede": "Geddington, Kettering",
+   "url": "https://trialgp.com/2027-round-7-great-britain/"
+  },
+  {
+   "fin": "2027-09-19",
+   "inicio": "2027-09-17",
+   "naciones": false,
+   "pais": "Francia",
+   "provisional": true,
+   "prueba_id": "8",
+   "ronda": "8",
+   "sede": "La Bresse",
+   "url": "https://trialgp.com/2027-round-8-france/"
+  },
+  {
+   "fin": "2027-09-26",
+   "inicio": "2027-09-25",
+   "naciones": true,
+   "pais": "Francia",
+   "provisional": true,
+   "prueba_id": "TDN",
+   "ronda": "",
+   "sede": "",
+   "url": "https://trialgp.com/2027-trial-des-nations/"
+  }
+ ],
+ "clasificaciones": [],
+ "naciones": [],
+ "pruebas": [],
+ "resultados": [],
+ "temporada": 2027
+}

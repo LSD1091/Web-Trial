@@ -23,6 +23,7 @@
     {"id": "es-autonomias", "ambito": "es", "fuente": "rfme", "modalidad": "moderna", "nombre": "Trofeo del Trial de las Autonomías",
      "patron": "^Trofeo del Trial de las Autonomías - ", "clasificacion": false, "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/", "categorias": []}
   ],
+  "mundial": {"portada": "https://trialgp.com/", "resultados": "https://results.trialgp.com/"},
   "reglamentos": [
     {"temporada": 2026, "campeonatos": ["es-trial"], "titulo": "Reglamento del Campeonato de España de Trial 2026", "detalle": "RFME, publicado el 15 de enero de 2026. PDF.", "url": "https://rfme.com/wp-content/uploads/2026/01/reglamento-rfme-trial-260115.pdf"},
     {"temporada": 2026, "campeonatos": ["es-trial-clasicas"], "titulo": "Reglamento de la Copa de España de Trial Clásicas 2026", "detalle": "RFME, publicado el 21 de enero de 2026. PDF.", "url": "https://rfme.com/wp-content/uploads/2026/01/reglamento-rfme-trialclasicas22ene-26.pdf"},

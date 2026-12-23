@@ -12,7 +12,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
 from importadores import __main__ as cli  # noqa: E402
-from importadores import almacen, faram, pilotos, podium, publicar, reglamentos, rfme, validar  # noqa: E402
+from importadores import almacen, faram, mundial, pilotos, podium, publicar, reglamentos, rfme, trialgp, validar  # noqa: E402
 from importadores.red import ErrorFuente  # noqa: E402
 from importadores.texto import huella_piloto, nombre_natural, numero, slug  # noqa: E402
 
@@ -127,6 +127,7 @@ class Ciclo(unittest.TestCase):
         (self.dir / "manual").mkdir()
         self.config = copy.deepcopy(CONFIG)
         self.config["campeonatos"], self.config["temporadas"] = [CAMP["es-trial"]], [2026]
+        self.config.pop("mundial")  # Tiene sus propias pruebas: aquí no debe tocar la red.
         (self.dir / "config/fuentes.json").write_text(json.dumps(self.config), encoding="utf-8")
         for m in (almacen, pilotos, publicar, cli):
             p = mock.patch.object(m, "RAIZ", self.dir)
@@ -247,6 +248,97 @@ class Reglamentos(unittest.TestCase):
     def test_pagina_sin_reglamentos_es_un_fallo(self):
         with self.assertRaises(ErrorFuente):
             reglamentos.nuevos(self.CONFIG, self.leer("<p>En obras</p>"))
+
+
+W, C = "https://results.trialgp.com/", "https://trialgp.com/"
+PORTADA = """<title>Main - 2026 FIM TRIAL WORLD CHAMPIONSHIP</title><a class="x ev-link" data-events="1" data-stages="20" href="#">Day 1</a>"""
+MENU = """<div class="evnc"><p>Round 1 - TRIALGP OF SPAIN (PUEBLO DE LAS UVAS) - DAY 1</p></div>
+<a data-events="ev01" data-stages="day1" data-filename="A01TrialGP.pdf"></a><a data-events="ev01" data-stages="day1" data-filename="X01Entry.pdf"></a>"""
+GENERALES = """<a data-filename="10TrialGP.pdf"></a><a data-filename="16MANUFACTURERS.pdf"></a>"""
+CAL27 = "<h1>CALENDAR 2027</h1><p>PROVISIONAL CALENDAR</p><p>#1 30 April - 2 May 2027 Spain RFME FIM Trial World Championships</p><p>25-26 September 2027 France FFM FIM Trial des Nations</p>"
+
+
+class Mundial(unittest.TestCase):
+    """Con las páginas y los documentos simulados."""
+
+    def setUp(self):
+        self.dir = pathlib.Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.dir)
+        for x in ("config", "manual", "datos"):
+            (self.dir / x).mkdir()
+        (self.dir / "config/mundial_sedes.csv").write_text("temporada,ronda,pais_publicado,pais,sede,url\n2027,1,Spain,España,Villa Falsa,https://trialgp.com/x/\n2027,TDN,Italy,Italia,,https://trialgp.com/y/\n")
+        for m in (almacen, pilotos, mundial):
+            p = mock.patch.object(m, "RAIZ", self.dir)
+            p.start()
+            self.addCleanup(p.stop)
+        self.webs = {W: PORTADA, W + "pages/getLeftmenu.aspx": MENU, W + "pages/getLeftmenuStandings.aspx": GENERALES,
+                     W + "images/results/std/10TrialGP.pdf": "general", W + "images/results/ev01/day1/pdf/A01TrialGP.pdf": "dia",
+                     C: '<a href="https://trialgp.com/calendar-2027/">', C + "calendar-2027/": CAL27}
+        self.est = {}
+
+    def importar(self, puntos="37", fecha="2026-05-16", completo=True):
+        def leer(url, datos=None):
+            if self.webs[url] is None:
+                raise ErrorFuente("caída")
+            return self.webs[url].encode()
+
+        def general(b, c, paises):
+            carr = [dict(prueba_id="ev01", jornada="1", carrera=str(i), puntos=x) for i, x in ((1, "20"), (2, "17"))]
+            return [dict(categoria_id="trialgp", posicion="1", piloto="FICTICIA GIL Eva", dorsal="1", pais="ESP", moto="X", puntos=puntos, carreras=carr)]
+
+        def resultado(b, c, m):
+            return fecha, [dict(prueba_id="ev01", jornada="1", categoria_id="trialgp", posicion="1", piloto="FICTICIA GIL Eva", dorsal="1", puntos="37")]
+        with mock.patch.object(trialgp, "general", general), mock.patch.object(trialgp, "resultado", resultado):
+            return mundial.importar(CONFIG, self.est, completo, lambda e, k, u, x: e.update({k: {"url": u}}), leer)
+
+    def datos(self, t):
+        return json.loads((self.dir / f"datos/mundial-{t}.json").read_text())
+
+    def test_importa_y_repite_igual(self):
+        errores, avisos = self.importar()
+        self.assertEqual(errores, [])
+        self.assertEqual(len(avisos), 1)  # La sede anotada del Trial de las Naciones no coincide con el país.
+        d, c = self.datos(2026), self.datos(2027)["calendario"]
+        self.assertEqual((d["pruebas"][0]["sede"], d["pruebas"][0]["pais"], d["pruebas"][0]["dias"]), ("Pueblo de las Uvas", "España", {"1": "2026-05-16"}))
+        self.assertEqual(d["clasificaciones"][0]["piloto"], "Eva FICTICIA GIL")
+        self.assertEqual([(p["inicio"], p["fin"], p["pais"], p["sede"]) for p in c], [("2027-04-30", "2027-05-02", "España", "Villa Falsa"), ("2027-09-25", "2027-09-26", "Francia", "")])
+        self.importar()
+        self.assertEqual(d, self.datos(2026))
+
+    def test_fallos_conservan_lo_anterior(self):
+        self.importar()
+        d, c, bien = self.datos(2026), self.datos(2027), dict(self.webs)
+        for k, v in ((W, "<html></html>"), (W + "pages/getLeftmenu.aspx", "nada"), (W + "pages/getLeftmenuStandings.aspx", "nada"),
+                     (W + "images/results/std/10TrialGP.pdf", None), (C + "calendar-2027/", "<p>otra cosa</p>"), (C, None)):
+            with self.subTest(k):
+                self.webs = bien | {k: v}
+                self.assertEqual(len(self.importar()[0]), 1)
+                self.assertEqual((d, c), (self.datos(2026), self.datos(2027)))
+        self.webs = bien
+        self.assertEqual(len(self.importar(fecha="2025-05-16")[0]), 1)
+        self.assertEqual(d, self.datos(2026))
+
+    def test_descuadre_avisa_y_oculto_no_se_guarda(self):
+        self.assertTrue(any("no cuadran" in a for a in self.importar(puntos="36")[1]))
+        self.assertEqual(self.datos(2026)["clasificaciones"][0]["puntos"], "36")
+        (self.dir / "manual/ocultos.csv").write_text(f"huella,fecha\n{huella_piloto('eva-ficticia-gil')},2026-12-21\n")
+        self.importar()
+        self.assertNotIn("FICTICIA", (self.dir / "datos/mundial-2026.json").read_text())
+
+    def test_temporada_nueva_no_pisa_la_anterior(self):
+        self.importar()
+        d = self.datos(2026)
+        self.webs[W] = PORTADA.replace("2026", "2027")
+        self.assertEqual(self.importar(fecha="2027-05-01")[0], [])
+        self.assertEqual(d, self.datos(2026))
+        self.assertEqual(self.est["mundial_web"], 2027)
+        self.assertEqual(len(self.datos(2027)["resultados"]), 1)
+        self.assertEqual(len(self.datos(2027)["calendario"]), 2)
+
+    def test_fuera_de_competicion_no_relee(self):
+        self.importar()
+        self.webs[W + "pages/getLeftmenu.aspx"] = None
+        self.assertEqual(self.importar(completo=False)[0], [])
 
 
 if __name__ == "__main__":

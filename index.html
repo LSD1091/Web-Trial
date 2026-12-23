@@ -39,7 +39,8 @@ header.cab a{color:inherit;text-decoration:none;font:700 1.25rem/1 "Barlow Conde
 main.ancho{padding-top:1.1rem;padding-bottom:1.6rem}
 main:focus{outline:none}
 nav.pie{position:fixed;z-index:1000;left:0;right:0;bottom:0;background:var(--papel);border-top:1px solid var(--linea);padding-bottom:env(safe-area-inset-bottom)}
-nav.pie .ancho{display:grid;grid-template-columns:repeat(5,1fr);padding:0}
+nav.pie .ancho{display:grid;grid-template-columns:repeat(6,auto);padding:0}
+@media (max-width:420px){nav.pie a{font-size:.85rem!important}}
 nav.pie a{display:flex;flex-direction:column;align-items:center;gap:.15rem;padding:.55rem 0 .5rem;color:var(--suave);text-decoration:none;font:600 .95rem/1.2 "Barlow Condensed",sans-serif;border-top:3px solid transparent;margin-top:-1px}
 nav.pie a[aria-current]{color:var(--tinta);border-color:var(--rojo)}
 nav.pie svg{width:1.45rem;height:1.45rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -120,6 +121,7 @@ dt{color:var(--suave)}dd{margin:0;overflow-wrap:anywhere}
 .metrica{display:inline-flex;border:1.5px solid var(--linea);border-radius:5px;overflow:hidden;margin-bottom:.4rem}
 .metrica button{background:none;border:0;min-height:2.75rem;padding:.3rem 1rem}
 .metrica button[aria-pressed=true]{background:var(--tinta);color:var(--papel);font-weight:600}
+.secc{display:flex}.secc a{flex:1;text-align:center;min-height:2.75rem;padding:.55rem .4rem;color:inherit;text-decoration:none}.secc a[aria-current]{background:var(--tinta);color:var(--papel);font-weight:600}.secc{margin:.6rem 0 1rem}
 .graf{position:relative;padding:.7rem .6rem .4rem;margin-bottom:.7rem}
 .graf svg{display:block;width:100%;height:auto;touch-action:pan-y}
 .graf text{font:400 12px Barlow,sans-serif;fill:var(--suave)}.graf text.val{font-weight:600;font-size:13px;fill:var(--tinta)}
@@ -160,6 +162,7 @@ Trial Aragón y España</a></div></header>
 <a href="#/clasificacion" data-v="clasificacion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 20V5h6v15M3 20v-9h6M15 9h6v11M2 20h20"/></svg>Clasificación</a>
 <a href="#/calendario" data-v="calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Calendario</a>
 <a href="#/mapa" data-v="mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Mapa</a>
+<a href="#/mundial" data-v="mundial"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 2.5 4 5.5 4 9s-1 6.5-4 9c-3-2.5-4-5.5-4-9s1-6.5 4-9z"/></svg>Mundial</a>
 <a href="#/normas" data-v="normas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></svg>Normas</a>
 </div></nav>
 <script src="leaflet/leaflet.js" defer></script>
@@ -707,6 +710,65 @@ ${lid.op === "campeon" ? `<p>${esc(nombre(lid.c.piloto))} ya no puede ser alcanz
   alElegir("campeon", F, { ed: ["c", "n"] });
 }
 
+/* ---------- Mundial ---------- */
+// Datos aparte (indice.mundial): no se mezclan con los de Aragón y España.
+const SECCIONES_M = { pruebas: "Pruebas", resultados: "Resultados", clasificacion: "Clasificación" };
+const SIGLAS = { DNS: "no salió", DNF: "abandonó", DSQ: "descalificado", DQ: "descalificado", NC: "no clasificado", EXC: "excluido" };
+const incid = (o = {}) => o[1] && o[1] === o[2] ? [SIGLAS[o[1]] || o[1]] : Object.entries(o).map(([k, s]) => `carrera ${k}: ${SIGLAS[s] || s}`);
+const nomM = p => p.naciones ? "Trial de las Naciones" : p.sede || p.pais, dondeM = p => [p.naciones && p.sede, p.pais].filter(Boolean).join(", ");
+async function mundial(q) {
+  const T = indice.mundial || [], v = SECCIONES_M[q.v] ? q.v : "pruebas";
+  if (!T.length) { main.innerHTML = `<h1>Mundial de Trial</h1><p class="panel vacio">No hay datos del Mundial.</p>`; return; }
+  const con = T.filter(x => x.n_clasificados), i = T.find(x => x.temporada === +q.t) || (v === "pruebas" ? T : con.length ? con : T).at(-1), t = i.temporada;
+  const d = ediciones["mundial-" + t] ??= json(i.archivo).catch(e => { delete ediciones["mundial-" + t]; throw e; }), D = await d;
+  const enl = x => `#/mundial?${new URLSearchParams(x)}`, F = { ...(q.t ? { t } : {}), v }, sel = (l, x) => l.find(y => y.categoria_id === x) || l[0];
+  const cab = `<h1>Mundial de Trial</h1><div class="metrica secc" role="group" aria-label="Sección">${Object.entries(SECCIONES_M).map(([k, n]) => `<a href="${enl({ v: k, ...(q.t ? { t } : {}) })}"${k === v ? ' aria-current="true"' : ""}>${n}</a>`).join("")}</div>`;
+  const tempo = desplegable("t", "Temporada", T.map(x => [x.temporada, x.temporada]), t), acta = u => url(u) ? `<p class="fuente">${ext(u, "Documento oficial (PDF)")}</p>` : "";
+  const pie = k => { const f = D.fuentes[k]; return f?.url ? `<p class="fuente">${k === "calendario" ? "Calendario" : "Resultados y clasificación"}: ${ext(f.url, "fuente oficial (FIM TrialGP)")}. Comprobado el ${esc(momento(f.comprobado))}.</p>` : ""; };
+  const quien = r => `${esc(nombre(r.piloto))}${r.corregido ? ` <span class="et ojo">Corregido a mano</span>` : ""}`, nadie = k => `<p class="panel vacio">Aún no hay ${k} de ${t}.${con.length ? ` <a href="${enl({ v, t: con.at(-1).temporada })}">Ver ${con.at(-1).temporada}</a>` : ""}</p>`;
+  const jor = D.pruebas.filter(p => p.acta_id).flatMap(p => { const j = Object.keys(D.dias[p.acta_id] || {}).sort(); return j.map(x => ({ k: `${p.acta_id}.${x}`, id: p.acta_id, j: x, p, n: nomM(p) + (p.naciones ? "" : ` (${p.pais})`) + (j.length > 1 ? `, día ${x}` : "") })); });
+  if (v === "pruebas") {
+    const prox = D.pruebas.find(p => p.fin >= hoy()), evs = D.pruebas.map(p => ({ e: { campeonato: "Mundial de Trial", campeonato_id: `mundial-${t}`, ambito: "mundo" }, p: { ...p, nombre: nomM(p), localidad: p.naciones ? "Trial de las Naciones" : p.sede || p.pais, provincia: p.naciones ? dondeM(p) : p.pais, estado: "prevista", tentativa: D.provisional, fuente_url: p.url } }));
+    const fila = p => {
+      const doble = p.fin !== p.inicio, n = p === prox ? faltan(p.inicio) : null, uno = p.acta_id && jor.find(x => x.id === p.acta_id);
+      const f = `<b>${+p.inicio.slice(8)}${doble ? "–" + +p.fin.slice(8) : ""}</b>${fmt(p.inicio, { month: "short" })}`;
+      return `<li><a class="prueba" href="${uno ? enl({ v: "resultados", t, p: uno.k }) : esc(p.url)}"${uno ? "" : ' target="_blank" rel="noopener"'}><span class="fecha${doble ? " doble" : ""}">${f}</span><span><h3>${esc(nomM(p))}</h3><span class="suave chico">${esc(dondeM(p))}${p.ronda ? ` · prueba ${esc(p.ronda)}` : ""}</span>${n != null ? `<br><span class="et">${n > 1 ? `Próxima: faltan ${n} días` : n === 1 ? "Es mañana" : n === 0 ? "Es hoy" : "En curso"}</span>` : uno ? `<br><span class="et">Ver resultados</span>` : p.fin < hoy() ? `<br><span class="et">Finalizada</span>` : `<span class="solo"> (web oficial, se abre en otra pestaña)</span>`}</span></a></li>`;
+    };
+    main.innerHTML = `${cab}<div class="filtros">${tempo}</div>${D.provisional ? `<p class="nota">La FIM publica este calendario como provisional.</p>` : ""}${evs.some(x => x.p.fin >= hoy()) ? `<button class="btn sec" id="icsM" style="margin-bottom:.8rem">Exportar el calendario (.ics)</button>` : ""}<ul class="lista">${D.pruebas.map(fila).join("")}</ul>
+${D.fuentes.calendario ? "" : `<p class="fuente">Fechas de cada día de competición, según las actas oficiales.</p>`}${D.fuentes.calendario ? pie("calendario") : pie("clasificacion")}`;
+    if ($("#icsM")) $("#icsM").onclick = () => descargar(evs, `mundial-trial-${t}`);
+  } else if (v === "resultados") {
+    const x = jor.find(y => y.k === q.p) || jor.at(-1);
+    if (!x) main.innerHTML = `${cab}<div class="filtros">${tempo}</div>${nadie("resultados")}`;
+    else {
+      const nac = x.p.naciones, filas = (nac ? D.naciones : D.resultados).filter(r => r.prueba_id === x.id && r.jornada === x.j), cats = (nac ? D.categorias_naciones : D.categorias).filter(c => filas.some(r => r.categoria_id === c.categoria_id)), c = sel(cats, q.c);
+      const gen = new Map(D.clasificaciones.filter(r => r.categoria_id === c.categoria_id).map(r => [r.dorsal, r])), carr = r => (gen.get(r.dorsal)?.carreras || []).filter(y => y.prueba_id === x.id && y.jornada === x.j).map(y => y.puntos);
+      main.innerHTML = `${cab}<div class="filtros">${tempo}${desplegable("p", "Prueba", jor.map(y => [y.k, y.n]), x.k, "todo")}${desplegable("c", "Categoría", cats.map(y => [y.categoria_id, y.nombre]), c.categoria_id, "todo")}</div>
+<h2>${esc(c.nombre)}<br><span class="suave" style="font-size:1.05rem">${esc(x.n)}, ${esc(fmt(D.dias[x.id][x.j], { day: "numeric", month: "long" }))}</span></h2>
+<div class="tabla"><table><caption class="solo">Resultado de ${esc(c.nombre)}</caption><thead><tr><th class="pos">Pos.</th><th>${nac ? "Selección" : "Piloto"}</th>${nac ? `<th class="num">Penaliz.</th>` : `<th class="num">C1</th><th class="num">C2</th><th class="num">Puntos</th>`}</tr></thead><tbody>${filas.filter(r => r.categoria_id === c.categoria_id).map(r => { const k = carr(r); return `<tr class="p${esc(r.posicion)}"><td class="pos">${SIGLAS[r.posicion] ? "–" : esc(r.posicion || "–")}</td><td><span style="display:block;padding:.45rem 0;line-height:1.25">${nac ? esc(r.nacion) + (SIGLAS[r.posicion] ? `<br><span class="suave chico">Selección descalificada o sin clasificar (${esc(r.posicion)})</span>` : "") : quien(r)}${nac ? "" : `<br><span class="suave chico">${esc([gen.get(r.dorsal)?.pais, `n.º ${r.dorsal}`, ...incid(r.incidencias)].filter(Boolean).join(" · "))}</span>`}</span></td>${nac ? `<td class="num">${esc(r.penalizacion)}</td>` : `<td class="num">${esc(k[0] ?? "–")}</td><td class="num">${esc(k[1] ?? "–")}</td><td class="num">${esc(r.puntos || "0")}</td>`}</tr>`; }).join("")}</tbody></table></div>
+<p class="fuente">${nac ? "Gana la selección con menos penalización." : "C1 y C2: puntos de cada una de las dos carreras del día." + (filas.some(r => r.categoria_id === c.categoria_id && !r.posicion) ? " «–» en el puesto: sin clasificar." : "")}</p>${acta(D.actas[x.k]?.[c.categoria_id])}${pie("clasificacion")}`;
+    }
+  } else {
+    const c = sel(D.categorias, q.c), filas = c && D.clasificaciones.filter(r => r.categoria_id === c.categoria_id);
+    if (!c) main.innerHTML = `${cab}<div class="filtros">${tempo}</div>${nadie("clasificación")}`;
+    else {
+      main.innerHTML = `${cab}<div class="filtros">${tempo}${desplegable("c", "Categoría", D.categorias.map(y => [y.categoria_id, y.nombre]), c.categoria_id, "todo")}</div><h2>${esc(c.nombre)}<br><span class="suave" style="font-size:1.05rem">General ${t}</span></h2>
+<div class="tabla"><table><caption class="solo">General de ${esc(c.nombre)}</caption><thead><tr><th class="pos">Pos.</th><th>Piloto</th><th class="num">Puntos</th></tr></thead><tbody>${filas.map((r, n) => `<tr class="p${esc(r.posicion)}"><td class="pos">${esc(r.posicion)}</td><td><button class="abrir" aria-expanded="false" aria-controls="d${n}" data-d="${n}"><span>${quien(r)}</span><span class="suave chico">${esc([r.pais, r.moto.length > 1 && r.moto].filter(Boolean).join(" · "))}</span></button></td><td class="num">${esc(r.puntos || "0")}</td></tr><tr class="det" id="d${n}" hidden><td colspan="3"></td></tr>`).join("")}</tbody></table></div>
+<p class="fuente">Toca un nombre para ver sus puntos en cada carrera.</p>${acta(D.actas.general?.[c.categoria_id])}${pie("clasificacion")}`;
+      main.querySelectorAll(".abrir").forEach(b => b.onclick = () => {
+        const z = $("#d" + b.dataset.d), r = filas[b.dataset.d], abre = z.hidden;
+        z.hidden = !abre; b.setAttribute("aria-expanded", abre);
+        z.firstElementChild.innerHTML = `<ul>${jor.map(x => [x, r.carreras.filter(y => y.prueba_id === x.id && y.jornada === x.j)]).filter(([, l]) => l.length).map(([x, l]) => `<li><span>${esc(x.n)}</span><span>${l.every(y => y.puntos === "-") ? "Sin puntuar" : l.map(y => y.puntos === "-" ? "–" : esc(y.puntos)).join(" + ")}</span></li>`).join("")}</ul>`;
+      });
+    }
+  }
+  main.querySelectorAll("[data-f]").forEach(s => s.onchange = () => {
+    const n = { ...q, ...F, [s.dataset.f]: s.value };
+    if (s.dataset.f === "t") { delete n.p; delete n.c; }
+    foco = s.dataset.f; ir("mundial", n);
+  });
+}
+
 /* ---------- Normas ---------- */
 // Resumen de los reglamentos RFME de 2026. Al salir uno nuevo hay que revisarlo entero y cambiar NORMAS_DE.
 const NORMAS_DE = 2026;
@@ -745,7 +807,7 @@ ${zona}${general}${propio}
 }
 
 /* ---------- Navegación ---------- */
-const VISTAS = { "": inicio, clasificacion, calendario, mapa, prueba: ficha, piloto, comparar, campeon, normas };
+const VISTAS = { "": inicio, clasificacion, calendario, mapa, prueba: ficha, piloto, comparar, campeon, mundial, normas };
 let turno = 0, primera = true, cola = Promise.resolve();
 const pintar = () => { const n = ++turno; return cola = cola.then(() => n === turno && dibujar()); }; // De una en una: una carga lenta no pisa a la siguiente.
 // Temporada por defecto: la primera con pruebas por disputar.
@@ -762,7 +824,7 @@ async function dibujar() {
     if (!indice) {
       const nuevo = await json("indice.json"); indice = nuevo;
       try { indice.proxima = await buscarTemporada(); } catch (e) { indice = null; throw e; }
-      $("#pie").innerHTML = `<p>Web no oficial. Los datos son de ${ext("https://faram.es/campeonatos", "FARAM")} y ${ext("https://rfme.com/campeonatos/clasificaciones/", "RFME")}, tal como los publican.</p><p>Datos generados el ${esc(momento(indice.generado))}.</p><p><button class="btn sec" id="instala" hidden>Instalar en este dispositivo</button></p>`;
+      $("#pie").innerHTML = `<p>Web no oficial. Los datos son de ${ext("https://faram.es/campeonatos", "FARAM")}, ${ext("https://rfme.com/campeonatos/clasificaciones/", "RFME")} y ${ext("https://trialgp.com/", "FIM TrialGP")} (Mundial), tal como los publican.</p><p>Datos generados el ${esc(momento(indice.generado))}.</p><p><button class="btn sec" id="instala" hidden>Instalar en este dispositivo</button></p>`;
       botonInstalar();
     }
     avisoRed();
@@ -782,7 +844,7 @@ addEventListener("DOMContentLoaded", async () => {
   await pintar();
   if (!("serviceWorker" in navigator) || !location.protocol.startsWith("http")) return;
   navigator.serviceWorker.register("sw.js").catch(e => console.warn("Sin modo sin conexión:", e));
-  if (navigator.serviceWorker.controller && indice) cargarVarias(indice.ediciones).catch(() => {}); // Renueva la copia de todo.
+  if (navigator.serviceWorker.controller && indice) { cargarVarias(indice.ediciones).catch(() => {}); (indice.mundial || []).forEach(x => json(x.archivo).catch(() => {})); } // Renueva la copia de todo.
 });
 
 /* ---------- Conexión e instalación ---------- */

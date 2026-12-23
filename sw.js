@@ -9,8 +9,8 @@ const ARCHIVOS = ["index.html", "manifest.webmanifest", "leaflet/leaflet.js", "l
 async function guardarDatos() {
   const c = await caches.open(DATOS), r = await fetch("publicado/indice.json", { cache: "no-cache" });
   if (!r.ok) return;
-  const { ediciones } = await r.clone().json();
-  await Promise.all(ediciones.map(async e => {
+  const { ediciones, mundial = [] } = await r.clone().json();
+  await Promise.all([...ediciones, ...mundial].map(async e => {
     const x = await fetch("publicado/" + e.archivo, { cache: "no-cache" });
     if (x.ok) await c.put("publicado/" + e.archivo, x);
   }));

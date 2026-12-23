@@ -5,7 +5,7 @@ import hashlib
 import json
 import sys
 
-from . import faram, podium, rfme, validar
+from . import faram, mundial, podium, rfme, validar
 from .almacen import RAIZ, escribir_json, guardar_edicion, leer_csv, leer_edicion, leer_json
 from .pilotos import Pilotos
 from .publicar import publicar
@@ -170,6 +170,13 @@ def main(argv=None):
                 e, v = [f"{camp['id']}-{temporada}: error inesperado {type(ex).__name__}: {ex}"], []
             errores += e
             avisos += v
+    if not o.sin_red and o.solo in (None, "mundial") and "mundial" in config:
+        try:
+            e, v = mundial.importar(config, est, o.completo, marcar)
+        except Exception as ex:
+            e, v = [f"Mundial: error inesperado {type(ex).__name__}: {ex}"], []
+        errores += e
+        avisos += v
     escribir_json(RAIZ / "datos/estado.json", est)
     av, dudas = publicar(config)
     avisos += av

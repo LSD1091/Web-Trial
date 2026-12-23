@@ -1,9 +1,12 @@
 """Descargas educadas: pausa entre peticiones, reintentos y cliente genérico."""
+import gzip
 import json
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+
+import brotli
 
 AGENTE = "Mozilla/5.0 (compatible; calendario-trial/1.0)"
 PAUSA = 1.0
@@ -16,15 +19,23 @@ class ErrorFuente(Exception):
     """La fuente no responde o ha cambiado de formato."""
 
 
-def pedir(url, datos=None, intentos=3, espera=40, pausa=None):
-    cuerpo = urllib.parse.urlencode(datos).encode() if datos else None
+def descomprimir(b, modo):
+    """Algunos servidores comprimen aunque no se les pida."""
+    try:
+        return brotli.decompress(b) if modo == "br" else gzip.decompress(b) if modo == "gzip" else b
+    except (brotli.error, OSError, EOFError) as e:
+        raise ErrorFuente(f"respuesta comprimida ilegible: {e}") from e
+
+
+def pedir(url, datos=None, intentos=3, espera=40, pausa=None, cabeceras=None):
+    cuerpo = urllib.parse.urlencode(datos).encode() if datos is not None else None
     error = None
     for i in range(intentos):
         time.sleep(max(0, _ultima[0] + (pausa or PAUSA) - time.monotonic()))
         try:
-            req = urllib.request.Request(url, data=cuerpo, headers={"User-Agent": AGENTE})
+            req = urllib.request.Request(url, data=cuerpo, headers={"User-Agent": AGENTE} | (cabeceras or {}))
             with urllib.request.urlopen(req, timeout=espera) as r:
-                return r.read()
+                return descomprimir(r.read(), r.headers.get("Content-Encoding"))
         except urllib.error.HTTPError as e:
             error = e
             if e.code in (401, 403, 404, 410):
