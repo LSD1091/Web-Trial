@@ -15,6 +15,7 @@ Después, **Actions → Actualizar y publicar → Run workflow**.
 | Cuándo | Qué hace |
 |---|---|
 | Cada día, 04:17 UTC | Lee la FARAM y la RFME, guarda los cambios y publica la web |
+| Cada día, 13:43 UTC | Lo mismo otra vez, por si la primera se retrasa o se salta |
 | Lunes, 18:37 UTC | Lo mismo, releyendo también las pruebas antiguas |
 | Al cambiar un archivo en GitHub | Aplica lo manual y publica, sin consultar las fuentes |
 | Cuando quieras | **Actions → Actualizar y publicar → Run workflow** |

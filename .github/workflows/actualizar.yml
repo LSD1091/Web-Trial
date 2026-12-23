@@ -3,6 +3,7 @@ name: Actualizar y publicar
 on:
   schedule:            # Horas en UTC. GitHub puede retrasarlas.
     - cron: "17 4 * * *"    # Cada día.
+    - cron: "43 13 * * *"   # Cada día, segunda lectura por si la primera se retrasa o se salta.
     - cron: "37 18 * * 1"   # Lunes por la tarde: relee también las pruebas antiguas.
   workflow_dispatch:   # Botón «Run workflow».
     inputs:
