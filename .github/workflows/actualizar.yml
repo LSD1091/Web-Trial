@@ -76,7 +76,7 @@ jobs:
       - name: Resumen
         if: always()
         run: |
-          { echo '```'; cat salida.txt 2>/dev/null || echo "No llegó a leer las fuentes."; cat reglamentos.txt 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          { echo '```'; cat salida.txt 2>/dev/null || echo "No llegó a leer las fuentes."; cat reglamentos.txt 2>/dev/null || true; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Guardar los datos nuevos   # También si falló una fuente: lo demás es válido.
         run: |
           git config user.name "github-actions[bot]"
