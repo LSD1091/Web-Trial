@@ -770,8 +770,9 @@
   {
    "categoria_id": "tr-2",
    "club": "",
-   "piloto": "CASH SANDERS HARVEY",
-   "piloto_id": "cash-sanders-harvey",
+   "nombre_publicado": "CASH SANDERS HARVEY",
+   "piloto": "Harvey Cash Sanders",
+   "piloto_id": "harvey-cash-sanders",
    "posicion": "14",
    "pruebas": [
     {
@@ -2381,8 +2382,9 @@
   {
    "categoria_id": "tr-4-mas-50",
    "club": "M.C. Trial Muel",
-   "piloto": "IGNACIO MARTIN MURILLO",
-   "piloto_id": "ignacio-martin-murillo",
+   "nombre_publicado": "IGNACIO MARTIN MURILLO",
+   "piloto": "Jesús Ignacio Martín Murillo",
+   "piloto_id": "jesus-ignacio-martin-murillo",
    "posicion": "8",
    "pruebas": [
     {
@@ -3199,9 +3201,10 @@
    "club": "M.C. Trial Muel",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "IGNACIO MARTIN MURILLO",
    "penalizacion": "26",
-   "piloto": "IGNACIO MARTIN MURILLO",
-   "piloto_id": "ignacio-martin-murillo",
+   "piloto": "Jesús Ignacio Martín Murillo",
+   "piloto_id": "jesus-ignacio-martin-murillo",
    "posicion": "6",
    "prueba_id": "66833"
   },
@@ -3662,9 +3665,10 @@
    "club": "M.C. Trial Muel",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "IGNACIO MARTIN MURILLO",
    "penalizacion": "30",
-   "piloto": "IGNACIO MARTIN MURILLO",
-   "piloto_id": "ignacio-martin-murillo",
+   "piloto": "Jesús Ignacio Martín Murillo",
+   "piloto_id": "jesus-ignacio-martin-murillo",
    "posicion": "6",
    "prueba_id": "66834"
   },
@@ -5194,9 +5198,10 @@
    "club": "",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "CASH SANDERS HARVEY",
    "penalizacion": "42",
-   "piloto": "CASH SANDERS HARVEY",
-   "piloto_id": "cash-sanders-harvey",
+   "piloto": "Harvey Cash Sanders",
+   "piloto_id": "harvey-cash-sanders",
    "posicion": "4",
    "prueba_id": "66846"
   },

@@ -1,20 +1,12 @@
 {
  "dudosos": [
   [
-   "cash-sanders-harvey",
-   "harvey-cash-sanders"
-  ],
-  [
    "eduardo-lorente-sorolla-martinez-acitores",
    "pablo-lorente-sorolla-martinez-acitores"
   ],
   [
    "francisco-jose-sanchez-lloret",
    "francisco-jose-sanchez-lopez"
-  ],
-  [
-   "ignacio-martin-murillo",
-   "jesus-ignacio-martin-murillo"
   ],
   [
    "jordi-gomez-garcia",
@@ -237,8 +229,10 @@
  "unidos": {
   "alex-alcon-tortosa": "aleix-alcon-tortosa",
   "alez-micolau-bel": "alex-micolau-bel",
+  "cash-sanders-harvey": "harvey-cash-sanders",
   "daniel-fernandez-mrtinez": "daniel-fernandez-martinez",
   "gael-hernandez-miramon": "gael-hernandez-marimon",
+  "ignacio-martin-murillo": "jesus-ignacio-martin-murillo",
   "iosu-echevarria-zubizarreta": "iosu-echeverria-zubizarreta",
   "iosu-echevarria-zubizarrta": "iosu-echeverria-zubizarreta",
   "iosu-echeverria-zuzarreta": "iosu-echeverria-zubizarreta",
