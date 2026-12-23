@@ -10,7 +10,7 @@ from .texto import slug
 
 PAUSA, PAUSA_TRIALGP = 3.0, 10.0  # trialgp.com pide 10 segundos en su robots.txt.
 DIAS_REVISION = 30  # Tras una prueba se sigue leyendo a diario este tiempo; después, solo en la lectura completa.
-DIAS_SIN_CALENDARIO = 30  # trialgp.com no contesta a los servidores de GitHub: solo es un fallo si pasa este tiempo sin comprobarse.
+DIAS_SIN_CALENDARIO = 30  # trialgp.com a veces no contesta a los servidores de GitHub: solo es un fallo si pasa este tiempo sin comprobarse.
 CAIDA_MAXIMA = 0.2
 CATEGORIAS = ["TrialGP", "Trial2", "Trial3", "TrialGP Women", "Trial2 Women"]
 NACIONES = {"World Championship": "Mundial por selecciones", "Womens Championship": "Mundial femenino por selecciones",
