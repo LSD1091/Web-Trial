@@ -92,7 +92,8 @@ Su uso gratuito exige que la web no tenga publicidad ni suscripciones y que se m
 ## Mundial
 
 - Va aparte: `importadores/mundial.py` y `trialgp.py`, `datos/mundial-<año>.json` y `publicado/mundial-<año>.json`. No se mezcla con los filtros, el mapa ni los pilotos de Aragón y España.
-- El calendario se lee cada día. Los resultados, desde que empieza una prueba hasta 30 días después; los lunes se relee todo.
+- El calendario se intenta leer cada día, pero trialgp.com no contesta a los servidores de GitHub. Se conserva el último y, si pasan 30 días sin comprobarse,
+  se abre una incidencia. Para comprobarlo, ejecuta en un ordenador `python -m importadores --solo mundial` y sube los cambios. Los resultados, desde que empieza una prueba hasta 30 días después; los lunes se relee todo.
 - El calendario oficial solo da el país. Las sedes y su enlace se escriben en `config/mundial_sedes.csv`; si el país deja de coincidir, la sede se quita y se avisa.
 - La web de resultados solo guarda la temporada en curso: cuando pase a 2027, los datos de 2026 se conservan aquí y sus enlaces a las actas dejan de mostrarse.
 - Para corregir un dato, usa `mundial-2026` como `edicion` en `manual/correcciones.csv` (tablas `pruebas`, `clasificaciones` y `resultados`).

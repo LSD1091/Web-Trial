@@ -84,6 +84,7 @@
    "world-championship": "https://results.trialgp.com/images/results/ev08/day1/pdf/A05World_Championship.pdf"
   },
   "general": {
+   "marcas": "https://results.trialgp.com/images/results/std/16MANUFACTURERS.pdf",
    "trial2": "https://results.trialgp.com/images/results/std/11Trial2.pdf",
    "trial2-women": "https://results.trialgp.com/images/results/std/14Trial2_Women.pdf",
    "trial3": "https://results.trialgp.com/images/results/std/12Trial3.pdf",
@@ -17644,6 +17645,447 @@
    "url": "https://results.trialgp.com/"
   }
  },
+ "marcas": [
+  {
+   "dias": [
+    {
+     "jornada": "1",
+     "prueba_id": "ev01",
+     "puntos": "74"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev01",
+     "puntos": "68"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev02",
+     "puntos": "68"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev02",
+     "puntos": "67"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev03",
+     "puntos": "70"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev03",
+     "puntos": "62"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev04",
+     "puntos": "66"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev04",
+     "puntos": "77"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev05",
+     "puntos": "66"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev06",
+     "puntos": "70"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev06",
+     "puntos": "65"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev07",
+     "puntos": "72"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev07",
+     "puntos": "61"
+    }
+   ],
+   "marca": "Montesa",
+   "posicion": "1",
+   "puntos": "886"
+  },
+  {
+   "dias": [
+    {
+     "jornada": "1",
+     "prueba_id": "ev01",
+     "puntos": "57"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev01",
+     "puntos": "53"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev02",
+     "puntos": "52"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev02",
+     "puntos": "52"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev03",
+     "puntos": "63"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev03",
+     "puntos": "56"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev04",
+     "puntos": "65"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev04",
+     "puntos": "53"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev05",
+     "puntos": "48"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev06",
+     "puntos": "69"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev06",
+     "puntos": "77"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev07",
+     "puntos": "57"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev07",
+     "puntos": "52"
+    }
+   ],
+   "marca": "Beta",
+   "posicion": "2",
+   "puntos": "754"
+  },
+  {
+   "dias": [
+    {
+     "jornada": "1",
+     "prueba_id": "ev01",
+     "puntos": "48"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev01",
+     "puntos": "39"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev02",
+     "puntos": "47"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev02",
+     "puntos": "54"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev03",
+     "puntos": "44"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev03",
+     "puntos": "64"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev04",
+     "puntos": "56"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev04",
+     "puntos": "46"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev05",
+     "puntos": "54"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev06",
+     "puntos": "55"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev06",
+     "puntos": "47"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev07",
+     "puntos": "43"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev07",
+     "puntos": "24"
+    }
+   ],
+   "marca": "Sherco",
+   "posicion": "3",
+   "puntos": "621"
+  },
+  {
+   "dias": [
+    {
+     "jornada": "1",
+     "prueba_id": "ev01",
+     "puntos": "23"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev01",
+     "puntos": "27"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev02",
+     "puntos": "22"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev02",
+     "puntos": "26"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev03",
+     "puntos": "26"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev03",
+     "puntos": "25"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev04",
+     "puntos": "22"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev04",
+     "puntos": "21"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev05",
+     "puntos": "25"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev06",
+     "puntos": "25"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev06",
+     "puntos": "24"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev07",
+     "puntos": "26"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev07",
+     "puntos": "20"
+    }
+   ],
+   "marca": "Honda",
+   "posicion": "4",
+   "puntos": "312"
+  },
+  {
+   "dias": [
+    {
+     "jornada": "1",
+     "prueba_id": "ev02",
+     "puntos": "29"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev02",
+     "puntos": "29"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev03",
+     "puntos": "31"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev03",
+     "puntos": "30"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev04",
+     "puntos": "23"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev04",
+     "puntos": "21"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev05",
+     "puntos": "34"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev06",
+     "puntos": "20"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev06",
+     "puntos": "24"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev07",
+     "puntos": "21"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev07",
+     "puntos": "25"
+    }
+   ],
+   "marca": "Electric Motion",
+   "posicion": "5",
+   "puntos": "287"
+  },
+  {
+   "dias": [
+    {
+     "jornada": "1",
+     "prueba_id": "ev01",
+     "puntos": "14"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev01",
+     "puntos": "30"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev02",
+     "puntos": "30"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev02",
+     "puntos": "22"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev03",
+     "puntos": "21"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev03",
+     "puntos": "17"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev04",
+     "puntos": "16"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev04",
+     "puntos": "14"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev05",
+     "puntos": "17"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev06",
+     "puntos": "11"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev06",
+     "puntos": "13"
+    },
+    {
+     "jornada": "1",
+     "prueba_id": "ev07",
+     "puntos": "25"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev07",
+     "puntos": "32"
+    }
+   ],
+   "marca": "Scorpa",
+   "posicion": "6",
+   "puntos": "262"
+  },
+  {
+   "dias": [
+    {
+     "jornada": "1",
+     "prueba_id": "ev01",
+     "puntos": "4"
+    },
+    {
+     "jornada": "2",
+     "prueba_id": "ev01",
+     "puntos": "11"
+    }
+   ],
+   "marca": "Yamaha",
+   "posicion": "7",
+   "puntos": "15"
+  }
+ ],
  "naciones": [
   {
    "categoria_id": "world-championship",

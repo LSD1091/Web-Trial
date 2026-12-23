@@ -19,6 +19,10 @@ class ErrorFuente(Exception):
     """La fuente no responde o ha cambiado de formato."""
 
 
+class SinRespuesta(ErrorFuente):
+    """La fuente no contesta o no deja entrar; no dice nada de su formato."""
+
+
 def descomprimir(b, modo):
     """Algunos servidores comprimen aunque no se les pida."""
     try:
@@ -45,7 +49,8 @@ def pedir(url, datos=None, intentos=3, espera=40, pausa=None, cabeceras=None):
         finally:
             _ultima[0] = time.monotonic()
         time.sleep(2 * (i + 1))
-    raise ErrorFuente(f"{url}: {error}")
+    caida = getattr(error, "code", 0) not in (404, 410)
+    raise (SinRespuesta if caida else ErrorFuente)(f"{url}: {error}")
 
 
 def pedir_json(url, datos):

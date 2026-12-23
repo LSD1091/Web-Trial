@@ -141,6 +141,47 @@ def general(contenido, categoria, pruebas):
     return filas
 
 
+
+def marcas(contenido, pruebas):
+    """General de marcas. `pruebas`: {prueba_id: (país en inglés, [jornadas])}. Puntos por día, tal como se publican."""
+    filas = []
+    with pdfplumber.open(io.BytesIO(contenido)) as pdf:
+        for pag in pdf.pages:
+            ws = pag.extract_words(x_tolerance=1)
+            cab = {w["text"]: w for w in ws if w["text"] in ("POS", "MANUFACTURER", "TOTAL")}
+            if len(cab) < 3:
+                raise ErrorFuente("Marcas: cabecera desconocida")
+            y = cab["POS"]["top"]
+            franja = sorted((w for w in ws if abs(w["top"] - y) < 8 and cab["MANUFACTURER"]["x1"] < w["x0"] and w["x1"] < cab["TOTAL"]["x0"]), key=lambda w: w["x0"])
+            # Los países van casi pegados: se toma cada palabra y, si no es un país, se une a la siguiente.
+            cols, grupo = [], []
+            for w in franja:
+                grupo.append(w)
+                ids = [k for k, v in pruebas.items() if _corto(v[0]) == _corto(" ".join(g["text"] for g in grupo))]
+                if len(ids) == 1:
+                    cols.append(((grupo[0]["x0"] + w["x1"]) / 2, ids[0]))
+                    grupo = []
+            if grupo:
+                raise ErrorFuente(f"Marcas: no se reconoce la prueba «{' '.join(g['text'] for g in grupo)}»")
+            if not cols or len({c[1] for c in cols}) != len(cols):
+                raise ErrorFuente("Marcas: columnas de pruebas inesperadas")
+            for p in (w for w in ws if w["text"].isdigit() and w["top"] > y + 8 and w["x1"] < cab["MANUFACTURER"]["x0"]):
+                f = sorted((w for w in ws if abs(w["top"] - p["top"]) < 5 and w["x0"] > p["x1"]), key=lambda w: w["x0"])
+                marca = " ".join(w["text"] for w in f if w["x0"] < cols[0][0] - 25)
+                total = [w["text"] for w in f if w["x0"] >= cab["TOTAL"]["x0"] - 2]
+                dias = []
+                for w in (w for w in f if cols[0][0] - 25 <= w["x0"] < cab["TOTAL"]["x0"] - 2):
+                    x, k = min(cols, key=lambda c: abs(c[0] - _centro(w)))
+                    j = pruebas[k][1]
+                    dias.append(dict(prueba_id=k, jornada=j[0] if len(j) == 1 or _centro(w) < x else j[-1], puntos=w["text"]))
+                if not marca or len(total) != 1 or not all(t.isdigit() for t in total + [d["puntos"] for d in dias]) or len({(d["prueba_id"], d["jornada"]) for d in dias}) != len(dias):
+                    raise ErrorFuente(f"Marcas, puesto {p['text']}: renglón ilegible")
+                filas.append(dict(posicion=p["text"], marca=marca, puntos=total[0], dias=dias))
+    if not filas:
+        raise ErrorFuente("Marcas: el PDF no contiene marcas reconocibles")
+    return filas
+
+
 def _fecha(texto):
     m = re.search(r"CLASSIFICATION\s+(\d\d)/(\d\d)/(\d{4})", texto)
     return f"{m[3]}-{m[2]}-{m[1]}" if m else ""

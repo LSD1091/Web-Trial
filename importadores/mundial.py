@@ -5,11 +5,12 @@ import re
 from . import trialgp
 from .almacen import RAIZ, escribir_json, leer_csv, leer_json
 from .pilotos import Pilotos
-from .red import ErrorFuente, pedir
+from .red import ErrorFuente, SinRespuesta, pedir
 from .texto import slug
 
 PAUSA, PAUSA_TRIALGP = 3.0, 10.0  # trialgp.com pide 10 segundos en su robots.txt.
 DIAS_REVISION = 30  # Tras una prueba se sigue leyendo a diario este tiempo; después, solo en la lectura completa.
+DIAS_SIN_CALENDARIO = 30  # trialgp.com no contesta a los servidores de GitHub: solo es un fallo si pasa este tiempo sin comprobarse.
 CAIDA_MAXIMA = 0.2
 CATEGORIAS = ["TrialGP", "Trial2", "Trial3", "TrialGP Women", "Trial2 Women"]
 NACIONES = {"World Championship": "Mundial por selecciones", "Womens Championship": "Mundial femenino por selecciones",
@@ -32,7 +33,7 @@ def ruta(temporada):
 
 
 def vacia(temporada):
-    return {"temporada": temporada, "calendario": [], "pruebas": [], "clasificaciones": [], "resultados": [], "naciones": [], "actas": {}}
+    return {"temporada": temporada, "calendario": [], "pruebas": [], "clasificaciones": [], "resultados": [], "naciones": [], "marcas": [], "actas": {}}
 
 
 def guardadas():
@@ -110,6 +111,10 @@ def importar_resultados(fuente, temporada, portada, antes, completo, leer, aviso
         if c in CATEGORIAS:
             d["actas"].setdefault("general", {})[slug(c)] = f"images/results/std/{f}"
             d["clasificaciones"] += trialgp.general(leer(web + d["actas"]["general"][slug(c)]), c, paises)
+        elif c == "MANUFACTURERS":
+            d["actas"].setdefault("general", {})["marcas"] = f"images/results/std/{f}"
+            jor = {p["prueba_id"]: (paises[p["prueba_id"]], sorted(p["dias"])) for p in d["pruebas"] if not p["naciones"]}
+            d["marcas"] = trialgp.marcas(leer(web + d["actas"]["general"]["marcas"]), jor)
     comprobar(d, antes, avisos)
     return d
 
@@ -136,11 +141,14 @@ def comprobar(d, antes, avisos):
             er.append("han desaparecido categorías: " + ", ".join(sorted(perdidas)))
     if {p["prueba_id"] for p in antes["pruebas"]} - {p["prueba_id"] for p in d["pruebas"]}:
         er.append("han desaparecido pruebas ya leídas")
+    if len(d["marcas"]) < len(antes.get("marcas", [])) * (1 - CAIDA_MAXIMA):
+        er.append("han desaparecido marcas")
     if er:
         raise ErrorFuente("; ".join(er))
     num = lambda s: int(s) if s.isdigit() else 0
     gen = {(c["categoria_id"], c["dorsal"]): c for c in d["clasificaciones"]}
     mal = sum(num(c["puntos"]) != sum(num(x["puntos"]) for x in c["carreras"]) for c in d["clasificaciones"])
+    mal += sum(num(m["puntos"]) != sum(num(x["puntos"]) for x in m["dias"]) for m in d["marcas"])
     for r in d["resultados"]:
         c = gen.get((r["categoria_id"], r["dorsal"]))
         mal += num(r["puntos"]) != sum(num(x["puntos"]) for x in c["carreras"] if (x["prueba_id"], x["jornada"]) == (r["prueba_id"], r["jornada"])) if c else num(r["puntos"]) > 0
@@ -171,6 +179,12 @@ def importar(config, est, completo, marcar, leer=None):
                     avisos.append(f"Mundial {t}, prueba {p['prueba_id']}: cambio de fecha, {v['inicio']} -> {p['inicio']}")
             escribir_json(ruta(t), d | {"calendario": pruebas})
             marcar(est.setdefault(f"mundial-{t}", {}), "calendario", url, pruebas)
+    except SinRespuesta as e:
+        visto = max((v.get("calendario", {}).get("comprobado", "") for k, v in est.items() if k.startswith("mundial-")), default="")
+        if visto[:10] >= (dt.date.today() - dt.timedelta(days=DIAS_SIN_CALENDARIO)).isoformat():
+            avisos.append(f"Mundial, calendario sin comprobar desde el {visto[:10]}: {e}")
+        else:
+            errores.append(f"Mundial, calendario: sin comprobar desde hace más de {DIAS_SIN_CALENDARIO} días ({e}). Léelo a mano desde un ordenador: python -m importadores --solo mundial")
     except ErrorFuente as e:
         errores.append(f"Mundial, calendario: {e}. Se conservan los últimos datos válidos")
     try:
@@ -211,7 +225,7 @@ def publicar(config, est, corregir, avisos):
         web = config["mundial"]["resultados"]
         datos = {"temporada": t, "pruebas": sorted(pruebas, key=lambda p: p["inicio"]), "categorias": [{"categoria_id": slug(c), "nombre": c} for c in CATEGORIAS if slug(c) in con],
                  "categorias_naciones": [{"categoria_id": slug(c), "nombre": n} for c, n in NACIONES.items() if any(r["categoria_id"] == slug(c) for r in d["naciones"])],
-                 "clasificaciones": d["clasificaciones"], "resultados": d["resultados"], "naciones": d["naciones"],
+                 "clasificaciones": d["clasificaciones"], "resultados": d["resultados"], "naciones": d["naciones"], "marcas": d.get("marcas", []),
                  "provisional": any(p.get("provisional") for p in d["calendario"]), "dias": {p["prueba_id"]: p["dias"] for p in d["pruebas"]},
                  "actas": {k: {c: web + u for c, u in v.items()} for k, v in d["actas"].items()} if est.get("mundial_web") == t else {},
                  "fuentes": {k: {x: v.get(x, "") for x in ("url", "comprobado", "cambiado")} for k, v in info.items() if isinstance(v, dict)}}

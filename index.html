@@ -749,16 +749,16 @@ ${D.fuentes.calendario ? "" : `<p class="fuente">Fechas de cada día de competic
 <p class="fuente">${nac ? "Gana la selección con menos penalización." : "C1 y C2: puntos de cada una de las dos carreras del día." + (filas.some(r => r.categoria_id === c.categoria_id && !r.posicion) ? " «–» en el puesto: sin clasificar." : "")}</p>${acta(D.actas[x.k]?.[c.categoria_id])}${pie("clasificacion")}`;
     }
   } else {
-    const c = sel(D.categorias, q.c), filas = c && D.clasificaciones.filter(r => r.categoria_id === c.categoria_id);
+    const cats = [...D.categorias, ...(D.marcas?.length ? [{ categoria_id: "marcas", nombre: "Marcas" }] : [])], c = sel(cats, q.c), M = c?.categoria_id === "marcas", filas = c && (M ? D.marcas : D.clasificaciones.filter(r => r.categoria_id === c.categoria_id));
     if (!c) main.innerHTML = `${cab}<div class="filtros">${tempo}</div>${nadie("clasificación")}`;
     else {
-      main.innerHTML = `${cab}<div class="filtros">${tempo}${desplegable("c", "Categoría", D.categorias.map(y => [y.categoria_id, y.nombre]), c.categoria_id, "todo")}</div><h2>${esc(c.nombre)}<br><span class="suave" style="font-size:1.05rem">General ${t}</span></h2>
-<div class="tabla"><table><caption class="solo">General de ${esc(c.nombre)}</caption><thead><tr><th class="pos">Pos.</th><th>Piloto</th><th class="num">Puntos</th></tr></thead><tbody>${filas.map((r, n) => `<tr class="p${esc(r.posicion)}"><td class="pos">${esc(r.posicion)}</td><td><button class="abrir" aria-expanded="false" aria-controls="d${n}" data-d="${n}"><span>${quien(r)}</span><span class="suave chico">${esc([r.pais, r.moto.length > 1 && r.moto].filter(Boolean).join(" · "))}</span></button></td><td class="num">${esc(r.puntos || "0")}</td></tr><tr class="det" id="d${n}" hidden><td colspan="3"></td></tr>`).join("")}</tbody></table></div>
-<p class="fuente">Toca un nombre para ver sus puntos en cada carrera.</p>${acta(D.actas.general?.[c.categoria_id])}${pie("clasificacion")}`;
+      main.innerHTML = `${cab}<div class="filtros">${tempo}${desplegable("c", "Categoría", cats.map(y => [y.categoria_id, y.nombre]), c.categoria_id, "todo")}</div><h2>${esc(c.nombre)}<br><span class="suave" style="font-size:1.05rem">General ${t}</span></h2>
+<div class="tabla"><table><caption class="solo">General de ${esc(c.nombre)}</caption><thead><tr><th class="pos">Pos.</th><th>${M ? "Marca" : "Piloto"}</th><th class="num">Puntos</th></tr></thead><tbody>${filas.map((r, n) => `<tr class="p${esc(r.posicion)}"><td class="pos">${esc(r.posicion)}</td><td><button class="abrir" aria-expanded="false" aria-controls="d${n}" data-d="${n}"><span>${M ? esc(r.marca) : quien(r)}</span>${M ? "" : `<span class="suave chico">${esc([r.pais, r.moto.length > 1 && r.moto].filter(Boolean).join(" · "))}</span>`}</button></td><td class="num">${esc(r.puntos || "0")}</td></tr><tr class="det" id="d${n}" hidden><td colspan="3"></td></tr>`).join("")}</tbody></table></div>
+<p class="fuente">${M ? "Toca una marca para ver sus puntos en cada día." : "Toca un nombre para ver sus puntos en cada carrera."}</p>${acta(D.actas.general?.[c.categoria_id])}${pie("clasificacion")}`;
       main.querySelectorAll(".abrir").forEach(b => b.onclick = () => {
         const z = $("#d" + b.dataset.d), r = filas[b.dataset.d], abre = z.hidden;
         z.hidden = !abre; b.setAttribute("aria-expanded", abre);
-        z.firstElementChild.innerHTML = `<ul>${jor.map(x => [x, r.carreras.filter(y => y.prueba_id === x.id && y.jornada === x.j)]).filter(([, l]) => l.length).map(([x, l]) => `<li><span>${esc(x.n)}</span><span>${l.every(y => y.puntos === "-") ? "Sin puntuar" : l.map(y => y.puntos === "-" ? "–" : esc(y.puntos)).join(" + ")}</span></li>`).join("")}</ul>`;
+        z.firstElementChild.innerHTML = `<ul>${jor.map(x => [x, (M ? r.dias : r.carreras).filter(y => y.prueba_id === x.id && y.jornada === x.j)]).filter(([, l]) => l.length).map(([x, l]) => `<li><span>${esc(x.n)}</span><span>${l.every(y => y.puntos === "-") ? "Sin puntuar" : l.map(y => y.puntos === "-" ? "–" : esc(y.puntos)).join(" + ")}</span></li>`).join("")}</ul>`;
       });
     }
   }

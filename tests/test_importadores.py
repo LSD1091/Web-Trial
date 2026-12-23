@@ -1,5 +1,6 @@
 """Pruebas con datos inventados: no se guardan aquí documentos oficiales ni nombres reales."""
 import copy
+import datetime as dt
 import json
 import pathlib
 import shutil
@@ -13,7 +14,7 @@ sys.path.insert(0, str(RAIZ))
 
 from importadores import __main__ as cli  # noqa: E402
 from importadores import almacen, faram, mundial, pilotos, podium, publicar, reglamentos, rfme, trialgp, validar  # noqa: E402
-from importadores.red import ErrorFuente  # noqa: E402
+from importadores.red import ErrorFuente, SinRespuesta  # noqa: E402
 from importadores.texto import huella_piloto, nombre_natural, numero, slug  # noqa: E402
 
 CONFIG = json.loads((RAIZ / "config/fuentes.json").read_text(encoding="utf-8"))
@@ -272,7 +273,7 @@ class Mundial(unittest.TestCase):
             p.start()
             self.addCleanup(p.stop)
         self.webs = {W: PORTADA, W + "pages/getLeftmenu.aspx": MENU, W + "pages/getLeftmenuStandings.aspx": GENERALES,
-                     W + "images/results/std/10TrialGP.pdf": "general", W + "images/results/ev01/day1/pdf/A01TrialGP.pdf": "dia",
+                     W + "images/results/std/10TrialGP.pdf": "general", W + "images/results/std/16MANUFACTURERS.pdf": "marcas", W + "images/results/ev01/day1/pdf/A01TrialGP.pdf": "dia",
                      C: '<a href="https://trialgp.com/calendar-2027/">', C + "calendar-2027/": CAL27}
         self.est = {}
 
@@ -288,7 +289,8 @@ class Mundial(unittest.TestCase):
 
         def resultado(b, c, m):
             return fecha, [dict(prueba_id="ev01", jornada="1", categoria_id="trialgp", posicion="1", piloto="FICTICIA GIL Eva", dorsal="1", puntos="37")]
-        with mock.patch.object(trialgp, "general", general), mock.patch.object(trialgp, "resultado", resultado):
+        with mock.patch.object(trialgp, "general", general), mock.patch.object(trialgp, "resultado", resultado), \
+                mock.patch.object(trialgp, "marcas", lambda b, p: [dict(posicion="1", marca="X", puntos="37", dias=[dict(prueba_id=k, jornada=v[1][0], puntos="37") for k, v in p.items()])]):
             return mundial.importar(CONFIG, self.est, completo, lambda e, k, u, x: e.update({k: {"url": u}}), leer)
 
     def datos(self, t):
@@ -302,6 +304,7 @@ class Mundial(unittest.TestCase):
         self.assertEqual((d["pruebas"][0]["sede"], d["pruebas"][0]["pais"], d["pruebas"][0]["dias"]), ("Pueblo de las Uvas", "España", {"1": "2026-05-16"}))
         self.assertEqual(d["clasificaciones"][0]["piloto"], "Eva FICTICIA GIL")
         self.assertEqual([(p["inicio"], p["fin"], p["pais"], p["sede"]) for p in c], [("2027-04-30", "2027-05-02", "España", "Villa Falsa"), ("2027-09-25", "2027-09-26", "Francia", "")])
+        self.assertEqual(d["marcas"][0]["dias"], [{"prueba_id": "ev01", "jornada": "1", "puntos": "37"}])
         self.importar()
         self.assertEqual(d, self.datos(2026))
 
@@ -334,6 +337,15 @@ class Mundial(unittest.TestCase):
         self.assertEqual(self.est["mundial_web"], 2027)
         self.assertEqual(len(self.datos(2027)["resultados"]), 1)
         self.assertEqual(len(self.datos(2027)["calendario"]), 2)
+
+    def test_calendario_sin_respuesta_avisa_solo_al_mes(self):
+        self.importar()
+        c = self.datos(2027)
+        for dias, errores in ((29, 0), (31, 1)):
+            self.est["mundial-2027"]["calendario"]["comprobado"] = (dt.date.today() - dt.timedelta(days=dias)).isoformat() + "T10:00:00Z"
+            with mock.patch.object(mundial, "importar_calendario", side_effect=SinRespuesta("no contesta")):
+                self.assertEqual(len(self.importar()[0]), errores)
+        self.assertEqual(c, self.datos(2027))
 
     def test_fuera_de_competicion_no_relee(self):
         self.importar()
