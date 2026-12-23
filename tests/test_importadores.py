@@ -12,7 +12,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
 from importadores import __main__ as cli  # noqa: E402
-from importadores import almacen, faram, pilotos, podium, publicar, rfme, validar  # noqa: E402
+from importadores import almacen, faram, pilotos, podium, publicar, reglamentos, rfme, validar  # noqa: E402
 from importadores.red import ErrorFuente  # noqa: E402
 from importadores.texto import huella_piloto, nombre_natural, numero, slug  # noqa: E402
 
@@ -229,6 +229,24 @@ class Ciclo(unittest.TestCase):
         self.assertEqual(self.importar(), 0)
         d = json.loads((self.dir / "publicado/es-trial-2027.json").read_text())
         self.assertEqual((d["pruebas"], d["clasificaciones"]), ([], []))
+
+
+class Reglamentos(unittest.TestCase):
+    CONFIG = {"campeonatos": [{"fuente": "rfme", "web": "https://x.es/a/"}, {"fuente": "faram", "web": "https://y.es/"}],
+              "reglamentos": [{"url": "https://x.es/viejo-reglamento.pdf"}]}
+
+    def leer(self, pagina):
+        return lambda url: pagina.encode()
+
+    def test_solo_avisa_de_los_nuevos(self):
+        web = ('<a href="https://x.es/viejo-reglamento.pdf">Reglas 2026</a><a class="b" href="/2027/r.pdf" target="_blank"><b>Reglas de la  Competición</b> 2027</a>'
+               '<a href="/2027/Normativa_2.pdf"></a><a href="/calendario.pdf">Calendario</a><a href="/reglas/">Reglas</a>')
+        self.assertEqual(reglamentos.nuevos(self.CONFIG, self.leer(web)),
+                         {"https://x.es/2027/r.pdf": "Reglas de la Competición 2027", "https://x.es/2027/Normativa_2.pdf": "Normativa_2.pdf"})
+
+    def test_pagina_sin_reglamentos_es_un_fallo(self):
+        with self.assertRaises(ErrorFuente):
+            reglamentos.nuevos(self.CONFIG, self.leer("<p>En obras</p>"))
 
 
 if __name__ == "__main__":

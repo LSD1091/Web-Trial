@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trial Aragon y Espana//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:es-trial-70681@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Trial Los Villares
+DESCRIPTION:Campeonato de España de Trial\nOrganiza: A determinar organiz
+ ador\nHorario: Sabado: TR4\, TR5\, Cadete\, Femenino\, Juvenil\, Veterano
+  // Domingo: TR1\, TR2\, TR3\, Junior\nFuente: https://rfme.com/calendari
+ o-campeonatos/
+LOCATION:Los Villares\, Jaén
+GEO:37.69146;-3.81868
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trial-70682@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Trial Aitona
+DESCRIPTION:Campeonato de España de Trial\nOrganiza: Moto Club Aitona\nHo
+ rario: no disponible\nFuente: https://rfme.com/calendario-campeonatos/
+LOCATION:Aitona\, Lleida
+GEO:41.48333;0.46667
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trial-clasicas-70746@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Trial Sigüenza
+DESCRIPTION:Copa de España de Trial Clásicas\nOrganiza: Moto Club Alcarr
+ eño\nHorario: no disponible\nFuente: https://rfme.com/calendario-campeon
+ atos/
+LOCATION:Sigüenza\, Guadalajara
+GEO:41.06892;-2.64308
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trial-70683@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Trial Valdemanco
+DESCRIPTION:Campeonato de España de Trial\nOrganiza: Federación Madrile
+ ña de Motociclismo\nHorario: no disponible\nFuente: https://rfme.com/cal
+ endario-campeonatos/
+LOCATION:Valdemanco\, Madrid
+GEO:40.87039;-3.65873
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trial-clasicas-70748@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:Trial Arteixo
+DESCRIPTION:Copa de España de Trial Clásicas\nOrganiza: Club Motomontañ
+ ismo Arteixo\nHorario: no disponible\nFuente: https://rfme.com/calendario
+ -campeonatos/
+LOCATION:Arteixo\, A Coruña
+GEO:43.30482;-8.50749
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trial-clasicas-70749@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:Trial La Foz de Morcín
+DESCRIPTION:Copa de España de Trial Clásicas\nOrganiza: Asociación Moto
+ ciclista de Asturias\nHorario: no disponible\nFuente: https://rfme.com/ca
+ lendario-campeonatos/
+LOCATION:La Foz de Morcín\, Asturias
+GEO:43.27962;-5.89201
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trial-70684@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Trial Pobladura de las Regueras (sábado)
+DESCRIPTION:Campeonato de España de Trial\nOrganiza: CD Pobladura R\nHora
+ rio: no disponible\nFuente: https://rfme.com/calendario-campeonatos/
+LOCATION:Pobladura de las Regueras\, León
+GEO:42.69747;-6.22992
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trial-70685@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Trial Pobladura de las Regueras (domingo)
+DESCRIPTION:Campeonato de España de Trial\nOrganiza: CD Pobladura R\nHora
+ rio: no disponible\nFuente: https://rfme.com/calendario-campeonatos/
+LOCATION:Pobladura de las Regueras\, León
+GEO:42.69747;-6.22992
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trial-70690@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:Trial Gouveia
+DESCRIPTION:Campeonato de España de Trial\nOrganiza: A determinar organiz
+ ador\nHorario: Sabado: TR4\, TR5\, Cadete\, Femenino\, Juvenil\, Veterano
+  // Domingo: TR1\, TR2\, TR3\, Junior\nFuente: https://rfme.com/calendari
+ o-campeonatos/
+LOCATION:Gouveia\, Guarda (Portugal)
+GEO:40.50829;-7.5905
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trial-clasicas-70750@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:Trial Robregordo
+DESCRIPTION:Copa de España de Trial Clásicas\nOrganiza: Moto Club Sotobi
+ ke\nHorario: no disponible\nFuente: https://rfme.com/calendario-campeonat
+ os/
+LOCATION:Robregordo\, Madrid
+GEO:41.10657;-3.59369
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trial-70692@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271108
+SUMMARY:POR CONFIRMAR: Trial La Bisbal
+DESCRIPTION:Campeonato de España de Trial\nOrganiza: A determinar organiz
+ ador\nHorario: Sabado: TR4\, TR5\, Cadete\, Femenino\, Juvenil\, Veterano
+  // Domingo: TR1\, TR2\, TR3\, Junior\nFuente: https://rfme.com/calendari
+ o-campeonatos/
+LOCATION:La Bisbal\, Girona
+GEO:41.95;3.05
+URL:https://rfme.com/calendario-campeonatos/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-autonomias-manual-autonomias-2027@trial-aragon-espana
+DTSTAMP:20261223T194149Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:POR CONFIRMAR: Trial Trofeo del Trial de las Autonomías
+DESCRIPTION:Trofeo del Trial de las Autonomías\nHorario: no disponible\nF
+ uente: https://rfme.com/wp-content/uploads/2026/12/3010_Trial_28nov.pdf
+URL:https://rfme.com/wp-content/uploads/2026/12/3010_Trial_28nov.pdf
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

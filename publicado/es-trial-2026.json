@@ -9951,13 +9951,13 @@
  "federacion": "RFME",
  "fuentes": {
   "calendario": {
-   "cambiado": "2026-12-21T22:11Z",
-   "comprobado": "2026-12-23T11:29Z",
+   "cambiado": "2026-12-23T19:40Z",
+   "comprobado": "2026-12-23T19:40Z",
    "url": "https://rfme.com/calendario-campeonatos/"
   },
   "clasificacion": {
    "cambiado": "2026-12-23T11:29Z",
-   "comprobado": "2026-12-23T11:29Z",
+   "comprobado": "2026-12-23T19:40Z",
    "url": "https://rfme.com/campeonatos/clasificaciones/"
   }
  },
@@ -10044,12 +10044,12 @@
    "inicio": "2026-07-04",
    "inscripcion_desde": "2026-01-01",
    "inscripcion_hasta": "2026-06-30",
-   "latitud": "",
+   "latitud": "42.69747",
    "localidad": "Pobladura de las Regueras",
-   "longitud": "",
+   "longitud": "-6.22992",
    "nombre": "Campeonato de España de Trial - POBLADURA DE LAS REGUERAS - León (SÁBADO)",
    "organizador": "CD Pobladura R",
-   "precision": "",
+   "precision": "municipio",
    "provincia": "León",
    "prueba_id": "66613",
    "reglamento_url": "",
@@ -10067,12 +10067,12 @@
    "inicio": "2026-07-05",
    "inscripcion_desde": "2026-01-01",
    "inscripcion_hasta": "2026-06-30",
-   "latitud": "",
+   "latitud": "42.69747",
    "localidad": "Pobladura de las Regueras",
-   "longitud": "",
+   "longitud": "-6.22992",
    "nombre": "Campeonato de España de Trial - POBLADURA DE LAS REGUERAS - León (DOMINGO)",
    "organizador": "CD Pobladura R",
-   "precision": "",
+   "precision": "municipio",
    "provincia": "León",
    "prueba_id": "66614",
    "reglamento_url": "",

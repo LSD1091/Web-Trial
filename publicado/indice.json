@@ -177,7 +177,7 @@
    "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/"
   }
  ],
- "generado": "2026-12-23T11:50Z",
+ "generado": "2026-12-23T19:41Z",
  "reglamentos": [
   {
    "campeonatos": [
@@ -196,6 +196,13 @@
    "temporada": 2026,
    "titulo": "Reglamento de la Copa de España de Trial Clásicas 2026",
    "url": "https://rfme.com/wp-content/uploads/2026/01/reglamento-rfme-trialclasicas22ene-26.pdf"
+  },
+  {
+   "campeonatos": [],
+   "detalle": "RFME, con fecha 1 de enero de 2027. PDF.",
+   "temporada": 2027,
+   "titulo": "Normativa de cascos 2027",
+   "url": "https://rfme.com/wp-content/uploads/2026/12/Normativa_Cascos_RFME_2027_1enero.pdf"
   },
   {
    "campeonatos": [],

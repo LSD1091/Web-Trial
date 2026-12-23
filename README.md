@@ -20,6 +20,9 @@ Después, **Actions → Actualizar y publicar → Run workflow**.
 | Al cambiar un archivo en GitHub | Aplica lo manual y publica, sin consultar las fuentes |
 | Cuando quieras | **Actions → Actualizar y publicar → Run workflow** |
 
+En cada lectura programada también se buscan reglamentos nuevos en las páginas de la RFME. Si aparece uno que no está en
+`config/fuentes.json`, se abre una incidencia «Reglamento nuevo», una sola vez por documento.
+
 GitHub puede retrasar las horas. No hay claves ni contraseñas que guardar.
 
 ## Si algo falla
@@ -77,11 +80,13 @@ Para instalarla en el móvil: botón «Instalar» al pie (Android) o Compartir �
 La previsión del tiempo la pide el navegador de cada visitante a Open-Meteo, con las coordenadas del municipio y solo desde 14 días antes.
 Su uso gratuito exige que la web no tenga publicidad ni suscripciones y que se mantenga la atribución.
 
-## Normas y reglamento
+## Revisar las normas
 
 - Los documentos enlazados están en `reglamentos`, dentro de `config/fuentes.json`. `campeonatos` indica en qué fichas de prueba se enlaza cada uno.
 - El resumen está escrito a mano en la función `normas` de `index.html` y corresponde a los reglamentos RFME de 2026.
 - Cuando la RFME publique los de 2027: añade los enlaces nuevos, revisa el resumen artículo por artículo y cambia `NORMAS_DE`. No se actualiza solo.
+- «Opciones de ser campeón» usa 20 puntos para el primero, 17 para el segundo y el doble en el último día de clásicas (`PRIMERO`, `SEGUNDO` y `mangas`
+  en `index.html`). Compruébalo también con cada reglamento nuevo.
 
 ## Corregir un dato
 

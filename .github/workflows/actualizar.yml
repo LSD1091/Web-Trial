@@ -52,10 +52,31 @@ jobs:
           echo "Ha fallado algo. Se reintenta una vez dentro de 10 minutos."
           sleep 600
           python -m importadores $opciones | tee salida.txt
+      - name: Buscar reglamentos nuevos de la RFME
+        id: reglamentos
+        if: github.event_name != 'push'
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m importadores.reglamentos | tee reglamentos.txt
+      - name: Avisar de los reglamentos nuevos   # Una sola incidencia por documento, aunque ya esté cerrada.
+        if: steps.reglamentos.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh issue list --state all --limit 1000 --json body --jq '.[].body' > avisados.txt
+          while IFS=$'\t' read -r marca titulo enlace; do
+            [ "$marca" = "NUEVO" ] || continue
+            grep -qF "$enlace" avisados.txt && continue
+            printf 'La RFME ha publicado un documento que no está en la web:\n\n%s\n%s\n\nQué hacer: apartado «Revisar las normas» del README.\n' "$titulo" "$enlace" > nuevo.md
+            gh issue create --title "Reglamento nuevo: ${titulo:0:150}" --body-file nuevo.md
+          done < reglamentos.txt
       - name: Resumen
         if: always()
         run: |
-          { echo '```'; cat salida.txt 2>/dev/null || echo "No llegó a leer las fuentes."; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          { echo '```'; cat salida.txt 2>/dev/null || echo "No llegó a leer las fuentes."; cat reglamentos.txt 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Guardar los datos nuevos   # También si falló una fuente: lo demás es válido.
         run: |
           git config user.name "github-actions[bot]"
@@ -80,18 +101,19 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           LECTURA: ${{ steps.leer.outcome }}
+          REGLAMENTOS: ${{ steps.reglamentos.outcome }}
           TRABAJO: ${{ job.status }}
           ENLACE: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           titulo="La actualización de datos ha fallado"
           abierta=$(gh issue list --state open --search "in:title \"$titulo\"" --json number,title --jq "map(select(.title == \"$titulo\")) | .[0].number // empty")
-          if [ "$LECTURA" = "success" ] && [ "$TRABAJO" = "success" ]; then
+          if [ "$LECTURA" = "success" ] && [ "$TRABAJO" = "success" ] && [ "$REGLAMENTOS" != "failure" ]; then
             # Un cambio manual no consulta las fuentes: no demuestra que ya funcionen.
             if [ -n "$abierta" ] && [ "$GITHUB_EVENT_NAME" != "push" ]; then gh issue close "$abierta" --comment "Vuelve a funcionar: $ENLACE"; fi
             exit 0
           fi
           { echo "La web sigue mostrando los últimos datos válidos."; echo; echo '```'
-            grep '^ERROR' salida.txt 2>/dev/null || echo "El proceso se detuvo antes de leer las fuentes."
+            cat salida.txt reglamentos.txt 2>/dev/null | grep '^ERROR' || echo "El proceso se detuvo antes de leer las fuentes."
             echo '```'; echo; echo "Registro completo: $ENLACE"; echo "Qué hacer: apartado «Si algo falla» del README."; } > aviso.md
           if [ -n "$abierta" ]; then gh issue comment "$abierta" --body-file aviso.md; else gh issue create --title "$titulo" --body-file aviso.md; fi
   publicar:
