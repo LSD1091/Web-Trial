@@ -101,7 +101,7 @@ Añade una fila a `manual/correcciones.csv` (vale el formato de Excel con punto 
 ## Pilotos
 
 - Solo se unen nombres idénticos, sin contar tildes ni mayúsculas. `revision/pilotos_dudosos.csv` lista los parecidos.
-- Si confirmas que dos nombres son la misma persona, añádelos a `manual/alias_pilotos.csv`.
+- Si confirmas que dos nombres son la misma persona, añádelos a `manual/alias_pilotos.csv`. Se unen al publicar: `datos/` conserva el nombre de la fuente.
 - Para retirar a alguien, añade su huella a `manual/ocultos.csv` y ejecuta el importador con `--completo`:
 
       python -c "from importadores.texto import *; print(huella_piloto(slug('NOMBRE APELLIDOS')))"

@@ -1,20 +1,8 @@
 {
  "dudosos": [
   [
-   "aleix-alcon-tortosa",
-   "alex-alcon-tortosa"
-  ],
-  [
-   "alex-micolau-bel",
-   "alez-micolau-bel"
-  ],
-  [
    "cash-sanders-harvey",
    "harvey-cash-sanders"
-  ],
-  [
-   "daniel-fernandez-martinez",
-   "daniel-fernandez-mrtinez"
   ],
   [
    "eduardo-lorente-sorolla-martinez-acitores",
@@ -25,64 +13,12 @@
    "francisco-jose-sanchez-lopez"
   ],
   [
-   "francisco-jose-sanchez-lloret",
-   "jose-sanchez-lloret"
-  ],
-  [
-   "gael-hernandez-marimon",
-   "gael-hernandez-miramon"
-  ],
-  [
    "ignacio-martin-murillo",
    "jesus-ignacio-martin-murillo"
   ],
   [
-   "iosu-echevarria-zubizarreta",
-   "iosu-echevarria-zubizarrta"
-  ],
-  [
-   "iosu-echevarria-zubizarreta",
-   "iosu-echeverria-zubizarreta"
-  ],
-  [
-   "iosu-echeverria-zubizarreta",
-   "iosu-echeverria-zuzarreta"
-  ],
-  [
-   "javier-pitach-troncho",
-   "javier-pitarch-troncho"
-  ],
-  [
    "jordi-gomez-garcia",
    "jorge-gomez-garcia"
-  ],
-  [
-   "jorge-peres-quilez",
-   "jorge-perez-quilez"
-  ],
-  [
-   "jorge-peres-quilez",
-   "jorge-perz-quilez"
-  ],
-  [
-   "jorge-perez-quilez",
-   "jorge-perz-quilez"
-  ],
-  [
-   "manuel-garcia-fustel",
-   "manuel-garcia-fuster"
-  ],
-  [
-   "mar-enric-salvatella-galiana",
-   "marc-enric-salvatella-galiana"
-  ],
-  [
-   "raul-monfort-monfort",
-   "raul-monfort-mpnfort"
-  ],
-  [
-   "vicente-labaila-cazabor",
-   "vicente-labaila-cazador"
   ]
  ],
  "ediciones": [
@@ -249,7 +185,7 @@
    "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/"
   }
  ],
- "generado": "2026-12-23T11:43Z",
+ "generado": "2026-12-23T11:47Z",
  "reglamentos": [
   {
    "campeonatos": [
@@ -297,5 +233,22 @@
    "titulo": "Normativa de inscripción",
    "url": "https://rfme.com/rfme/normativa-de-inscripcion/"
   }
- ]
+ ],
+ "unidos": {
+  "alex-alcon-tortosa": "aleix-alcon-tortosa",
+  "alez-micolau-bel": "alex-micolau-bel",
+  "daniel-fernandez-mrtinez": "daniel-fernandez-martinez",
+  "gael-hernandez-miramon": "gael-hernandez-marimon",
+  "iosu-echevarria-zubizarreta": "iosu-echeverria-zubizarreta",
+  "iosu-echevarria-zubizarrta": "iosu-echeverria-zubizarreta",
+  "iosu-echeverria-zuzarreta": "iosu-echeverria-zubizarreta",
+  "javier-pitach-troncho": "javier-pitarch-troncho",
+  "jorge-peres-quilez": "jorge-perez-quilez",
+  "jorge-perz-quilez": "jorge-perez-quilez",
+  "jose-sanchez-lloret": "francisco-jose-sanchez-lloret",
+  "manuel-garcia-fustel": "manuel-garcia-fuster",
+  "mar-enric-salvatella-galiana": "marc-enric-salvatella-galiana",
+  "raul-monfort-mpnfort": "raul-monfort-monfort",
+  "vicente-labaila-cazabor": "vicente-labaila-cazador"
+ }
 }

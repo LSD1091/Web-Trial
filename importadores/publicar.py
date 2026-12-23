@@ -56,7 +56,7 @@ def _orden(f):
 
 
 def publicar(config):
-    avisos, indice, nombres = [], [], {}
+    avisos, indice, nombres, pil = [], [], {}, Pilotos()
     est = leer_json(RAIZ / "datos/estado.json", {})
     amb = {a["id"]: a for a in config["ambitos"]}
     for camp in config["campeonatos"]:
@@ -65,6 +65,8 @@ def publicar(config):
             t = leer_edicion(ed)
             anadir_manual(ed, t, avisos)
             corregir(ed, t, avisos)
+            for x in ("clasificaciones", "puntos", "resultados"):
+                pil.unir(t[x])
             info = est.get(ed, {})
             for f in t["clasificaciones"] + t["resultados"]:
                 nombres.setdefault(f["piloto_id"], (f["piloto"], set()))[1].add(f"{ed}:{f['categoria_id']}")
@@ -75,11 +77,12 @@ def publicar(config):
                     t["categorias"].append(dict(categoria_id=f["categoria_id"], nombre=f["categoria_id"], titulo="", nivel="", orden="99"))
             puntos = collections.defaultdict(list)
             for p in t["puntos"]:
-                puntos[p["categoria_id"], p["piloto_id"]].append({k: p[k] for k in ("prueba_id", "jornada", "puntos", "incidencia")})
+                puntos[p["categoria_id"], p["publicado_id"]].append({k: p[k] for k in ("prueba_id", "jornada", "puntos", "incidencia")})
             for c in t["clasificaciones"]:
-                c["pruebas"] = puntos[c["categoria_id"], c["piloto_id"]]
+                c["pruebas"] = puntos[c["categoria_id"], c.pop("publicado_id")]
             for r in t["resultados"]:
                 r.pop("vigente", None)
+                r.pop("publicado_id")
             if camp.get("actas_con_fotos"):  # Hay menores: la web no enlaza actas con fotos de pilotos.
                 for p in t["pruebas"]:
                     if p["resultados_url"]:
@@ -100,6 +103,6 @@ def publicar(config):
                              "categorias": [c["nombre"] for c in datos["categorias"]]})
     pares = dudosos(nombres)
     escribir_json(RAIZ / "publicado/indice.json", {"generado": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "ediciones": indice,
-                                                   "reglamentos": config.get("reglamentos", []), "dudosos": [[slug(p["nombre_a"]), slug(p["nombre_b"])] for p in pares]})
+                                                   "reglamentos": config.get("reglamentos", []), "unidos": pil.unidos(), "dudosos": [[slug(p["nombre_a"]), slug(p["nombre_b"])] for p in pares]})
     escribir_csv(RAIZ / "revision/pilotos_dudosos.csv", ["nombre_a", "nombre_b", "motivo", "aparece_a", "aparece_b"], pares)
     return avisos, len(pares)

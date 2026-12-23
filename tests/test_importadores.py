@@ -196,6 +196,17 @@ class Ciclo(unittest.TestCase):
         self.importar()
         self.assertIn("eva-ficticia-gil", json.dumps(self.web()))
 
+    def test_alias_no_mezcla_dos_filas_oficiales(self):
+        self.importar([GENTE[0], ("Luis", "Inventado", "Dos", "TR1", [17, 13]), GENTE[2]])
+        antes = {c["piloto_id"]: (c["puntos"], c["pruebas"]) for c in self.web()["clasificaciones"]}
+        a, b = list(antes)[:2]
+        (self.dir / "manual/alias_pilotos.csv").write_text(f"nombre_publicado,nombre_correcto,motivo\n{b.replace('-', ' ')},{a.replace('-', ' ')},confirmado\n")
+        self.assertEqual(cli.main(["--sin-red"]), 0)
+        filas = [c for c in self.web()["clasificaciones"] if c["piloto_id"] == a]
+        self.assertEqual([(c["puntos"], c["pruebas"]) for c in filas], [antes[a], antes[b]])
+        self.importar([GENTE[0], ("Luis", "Inventado", "Dos", "TR1", [17, 13]), GENTE[2]])
+        self.assertEqual(sum(c["piloto_id"] == a for c in self.web()["clasificaciones"]), 2)
+
     def test_prueba_retirada_y_manual(self):
         self.importar()
         (self.dir / "manual/pruebas.csv").write_text("edicion,prueba_id,nombre,inicio,fin,estado\nes-trial-2026,m1,Manual,,,por_confirmar\n")

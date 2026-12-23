@@ -235,8 +235,9 @@
   {
    "categoria_id": "tr-1",
    "club": "",
-   "piloto": "GAEL HERNANDEZ MIRAMON",
-   "piloto_id": "gael-hernandez-miramon",
+   "nombre_publicado": "GAEL HERNANDEZ MIRAMON",
+   "piloto": "Gael Hernández Marimón",
+   "piloto_id": "gael-hernandez-marimon",
    "posicion": "5",
    "pruebas": [
     {
@@ -625,7 +626,7 @@
   {
    "categoria_id": "tr-2",
    "club": "",
-   "piloto": "IOSU ECHEVERRIA ZUBIZARRETA",
+   "piloto": "Iosu Echeverría Zubizarreta",
    "piloto_id": "iosu-echeverria-zubizarreta",
    "posicion": "8",
    "pruebas": [
@@ -683,7 +684,7 @@
   {
    "categoria_id": "tr-2",
    "club": "",
-   "piloto": "RAUL MONFORT MONFORT",
+   "piloto": "Raúl Monfort Monfort",
    "piloto_id": "raul-monfort-monfort",
    "posicion": "10",
    "pruebas": [
@@ -901,7 +902,7 @@
   {
    "categoria_id": "tr-3",
    "club": "",
-   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto": "Daniel Fernández Martínez",
    "piloto_id": "daniel-fernandez-martinez",
    "posicion": "2",
    "pruebas": [
@@ -1036,7 +1037,7 @@
   {
    "categoria_id": "tr-3",
    "club": "",
-   "piloto": "MARC ENRIC SALVATELLA GALIANA",
+   "piloto": "Marc Enric Salvatella Galiana",
    "piloto_id": "marc-enric-salvatella-galiana",
    "posicion": "5",
    "pruebas": [
@@ -1157,8 +1158,9 @@
   {
    "categoria_id": "tr-3",
    "club": "M.C. Mequinenza",
-   "piloto": "ALEZ MICOLAU BEL",
-   "piloto_id": "alez-micolau-bel",
+   "nombre_publicado": "ALEZ MICOLAU BEL",
+   "piloto": "Alex Micolau Bel",
+   "piloto_id": "alex-micolau-bel",
    "posicion": "10",
    "pruebas": [
     {
@@ -1203,7 +1205,7 @@
   {
    "categoria_id": "tr-3",
    "club": "",
-   "piloto": "IOSU ECHEVERRIA ZUBIZARRETA",
+   "piloto": "Iosu Echeverría Zubizarreta",
    "piloto_id": "iosu-echeverria-zubizarreta",
    "posicion": "12",
    "pruebas": [
@@ -1458,7 +1460,7 @@
   {
    "categoria_id": "tr-3-mas-50",
    "club": "M.C. Bajo Aragón",
-   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto": "Manuel García Fuster",
    "piloto_id": "manuel-garcia-fuster",
    "posicion": "4",
    "pruebas": [
@@ -1552,7 +1554,7 @@
   {
    "categoria_id": "tr-3-mas-50",
    "club": "M.C. Mequinenza",
-   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto": "Vicente Labaila Cazador",
    "piloto_id": "vicente-labaila-cazador",
    "posicion": "6",
    "pruebas": [
@@ -2024,7 +2026,7 @@
   {
    "categoria_id": "tr-4",
    "club": "",
-   "piloto": "FRANCISCO JOSE SANCHEZ LLORET",
+   "piloto": "Francisco José Sánchez Lloret",
    "piloto_id": "francisco-jose-sanchez-lloret",
    "posicion": "10",
    "pruebas": [
@@ -2041,8 +2043,9 @@
   {
    "categoria_id": "tr-4",
    "club": "",
-   "piloto": "JOSE SANCHEZ LLORET",
-   "piloto_id": "jose-sanchez-lloret",
+   "nombre_publicado": "JOSE SANCHEZ LLORET",
+   "piloto": "Francisco José Sánchez Lloret",
+   "piloto_id": "francisco-jose-sanchez-lloret",
    "posicion": "11",
    "pruebas": [
     {
@@ -2291,7 +2294,7 @@
   {
    "categoria_id": "tr-4-mas-50",
    "club": "",
-   "piloto": "JAVIER PITARCH TRONCHO",
+   "piloto": "Javier Pitarch Troncho",
    "piloto_id": "javier-pitarch-troncho",
    "posicion": "5",
    "pruebas": [
@@ -2355,7 +2358,7 @@
   {
    "categoria_id": "tr-4-mas-50",
    "club": "M.C. Mequinenza",
-   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto": "Vicente Labaila Cazador",
    "piloto_id": "vicente-labaila-cazador",
    "posicion": "7",
    "pruebas": [
@@ -2509,7 +2512,7 @@
   {
    "categoria_id": "tr-cadete",
    "club": "M.C. Andorra",
-   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto": "Jorge Pérez Quílez",
    "piloto_id": "jorge-perez-quilez",
    "posicion": "1",
    "pruebas": [
@@ -2609,7 +2612,7 @@
   {
    "categoria_id": "tr-cadete",
    "club": "",
-   "piloto": "ALEIX ALCON TORTOSA",
+   "piloto": "Aleix Alcón Tortosa",
    "piloto_id": "aleix-alcon-tortosa",
    "posicion": "3",
    "pruebas": [
@@ -2899,7 +2902,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "31",
-   "piloto": "GAEL HERNANDEZ MARIMON",
+   "piloto": "Gael Hernández Marimón",
    "piloto_id": "gael-hernandez-marimon",
    "posicion": "4",
    "prueba_id": "66833"
@@ -2987,7 +2990,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "3",
-   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto": "Daniel Fernández Martínez",
    "piloto_id": "daniel-fernandez-martinez",
    "posicion": "2",
    "prueba_id": "66833"
@@ -3008,9 +3011,10 @@
    "club": "",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "IOSU ECHEVERRIA ZUZARRETA",
    "penalizacion": "6",
-   "piloto": "IOSU ECHEVERRIA ZUZARRETA",
-   "piloto_id": "iosu-echeverria-zuzarreta",
+   "piloto": "Iosu Echeverría Zubizarreta",
+   "piloto_id": "iosu-echeverria-zubizarreta",
    "posicion": "4",
    "prueba_id": "66833"
   },
@@ -3064,7 +3068,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "10",
-   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto": "Manuel García Fuster",
    "piloto_id": "manuel-garcia-fuster",
    "posicion": "9",
    "prueba_id": "66833"
@@ -3284,7 +3288,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "61",
-   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto": "Jorge Pérez Quílez",
    "piloto_id": "jorge-perez-quilez",
    "posicion": "2",
    "prueba_id": "66833"
@@ -3404,9 +3408,10 @@
    "club": "",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "IOSU ECHEVARRIA ZUBIZARRTA",
    "penalizacion": "40",
-   "piloto": "IOSU ECHEVARRIA ZUBIZARRTA",
-   "piloto_id": "iosu-echevarria-zubizarrta",
+   "piloto": "Iosu Echeverría Zubizarreta",
+   "piloto_id": "iosu-echeverria-zubizarreta",
    "posicion": "6",
    "prueba_id": "66834"
   },
@@ -3449,7 +3454,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "59",
-   "piloto": "RAUL MONFORT MONFORT",
+   "piloto": "Raúl Monfort Monfort",
    "piloto_id": "raul-monfort-monfort",
    "posicion": "10",
    "prueba_id": "66834"
@@ -3515,7 +3520,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "18",
-   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto": "Daniel Fernández Martínez",
    "piloto_id": "daniel-fernandez-martinez",
    "posicion": "5",
    "prueba_id": "66834"
@@ -3537,7 +3542,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "26",
-   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto": "Manuel García Fuster",
    "piloto_id": "manuel-garcia-fuster",
    "posicion": "7",
    "prueba_id": "66834"
@@ -3559,7 +3564,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "29",
-   "piloto": "ALEX MICOLAU BEL",
+   "piloto": "Alex Micolau Bel",
    "piloto_id": "alex-micolau-bel",
    "posicion": "9",
    "prueba_id": "66834"
@@ -3779,7 +3784,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "79",
-   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto": "Jorge Pérez Quílez",
    "piloto_id": "jorge-perez-quilez",
    "posicion": "2",
    "prueba_id": "66834"
@@ -3833,9 +3838,10 @@
    "club": "Piera Trial Team Club Sportiu",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "GAEL HERNANDEZ MIRAMON",
    "penalizacion": "52",
-   "piloto": "GAEL HERNANDEZ MIRAMON",
-   "piloto_id": "gael-hernandez-miramon",
+   "piloto": "Gael Hernández Marimón",
+   "piloto_id": "gael-hernandez-marimon",
    "posicion": "5",
    "prueba_id": "66836"
   },
@@ -3889,7 +3895,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "50",
-   "piloto": "RAUL MONFORT MONFORT",
+   "piloto": "Raúl Monfort Monfort",
    "piloto_id": "raul-monfort-monfort",
    "posicion": "5",
    "prueba_id": "66836"
@@ -3932,9 +3938,10 @@
    "club": "M.C. Calahorra",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "IOSU ECHEVARRIA ZUBIZARRTA",
    "penalizacion": "59",
-   "piloto": "IOSU ECHEVARRIA ZUBIZARRTA",
-   "piloto_id": "iosu-echevarria-zubizarrta",
+   "piloto": "Iosu Echeverría Zubizarreta",
+   "piloto_id": "iosu-echeverria-zubizarreta",
    "posicion": "9",
    "prueba_id": "66836"
   },
@@ -3999,7 +4006,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "20",
-   "piloto": "MARC ENRIC SALVATELLA GALIANA",
+   "piloto": "Marc Enric Salvatella Galiana",
    "piloto_id": "marc-enric-salvatella-galiana",
    "posicion": "6",
    "prueba_id": "66836"
@@ -4010,7 +4017,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "21",
-   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto": "Manuel García Fuster",
    "piloto_id": "manuel-garcia-fuster",
    "posicion": "7",
    "prueba_id": "66836"
@@ -4032,7 +4039,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "25",
-   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto": "Daniel Fernández Martínez",
    "piloto_id": "daniel-fernandez-martinez",
    "posicion": "9",
    "prueba_id": "66836"
@@ -4043,7 +4050,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "36",
-   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto": "Vicente Labaila Cazador",
    "piloto_id": "vicente-labaila-cazador",
    "posicion": "10",
    "prueba_id": "66836"
@@ -4197,7 +4204,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "44",
-   "piloto": "JAVIER PITARCH TRONCHO",
+   "piloto": "Javier Pitarch Troncho",
    "piloto_id": "javier-pitarch-troncho",
    "posicion": "13",
    "prueba_id": "66836"
@@ -4274,7 +4281,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "31",
-   "piloto": "ALEIX ALCON TORTOSA",
+   "piloto": "Aleix Alcón Tortosa",
    "piloto_id": "aleix-alcon-tortosa",
    "posicion": "1",
    "prueba_id": "66836"
@@ -4285,7 +4292,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "63",
-   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto": "Jorge Pérez Quílez",
    "piloto_id": "jorge-perez-quilez",
    "posicion": "2",
    "prueba_id": "66836"
@@ -4417,7 +4424,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "7",
-   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto": "Manuel García Fuster",
    "piloto_id": "manuel-garcia-fuster",
    "posicion": "5",
    "prueba_id": "66840"
@@ -4450,7 +4457,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "12",
-   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto": "Daniel Fernández Martínez",
    "piloto_id": "daniel-fernandez-martinez",
    "posicion": "8",
    "prueba_id": "66840"
@@ -4472,7 +4479,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "26",
-   "piloto": "ALEX MICOLAU BEL",
+   "piloto": "Alex Micolau Bel",
    "piloto_id": "alex-micolau-bel",
    "posicion": "10",
    "prueba_id": "66840"
@@ -4516,7 +4523,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "2",
-   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto": "Vicente Labaila Cazador",
    "piloto_id": "vicente-labaila-cazador",
    "posicion": "3",
    "prueba_id": "66840"
@@ -4626,7 +4633,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "69",
-   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto": "Jorge Pérez Quílez",
    "piloto_id": "jorge-perez-quilez",
    "posicion": "2",
    "prueba_id": "66840"
@@ -4736,7 +4743,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "35",
-   "piloto": "IOSU ECHEVERRIA ZUBIZARRETA",
+   "piloto": "Iosu Echeverría Zubizarreta",
    "piloto_id": "iosu-echeverria-zubizarreta",
    "posicion": "6",
    "prueba_id": "66841"
@@ -4791,7 +4798,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "3",
-   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto": "Manuel García Fuster",
    "piloto_id": "manuel-garcia-fuster",
    "posicion": "2",
    "prueba_id": "66841"
@@ -4835,7 +4842,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "9",
-   "piloto": "DANIEL FERNANDEZ MARTINEZ",
+   "piloto": "Daniel Fernández Martínez",
    "piloto_id": "daniel-fernandez-martinez",
    "posicion": "6",
    "prueba_id": "66841"
@@ -4857,7 +4864,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "11",
-   "piloto": "MARC ENRIC SALVATELLA GALIANA",
+   "piloto": "Marc Enric Salvatella Galiana",
    "piloto_id": "marc-enric-salvatella-galiana",
    "posicion": "8",
    "prueba_id": "66841"
@@ -4923,7 +4930,7 @@
    "incidencia": "No participó",
    "jornada": "1",
    "penalizacion": "",
-   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto": "Vicente Labaila Cazador",
    "piloto_id": "vicente-labaila-cazador",
    "posicion": "14",
    "prueba_id": "66841"
@@ -4934,7 +4941,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "12",
-   "piloto": "FRANCISCO JOSE SANCHEZ LLORET",
+   "piloto": "Francisco José Sánchez Lloret",
    "piloto_id": "francisco-jose-sanchez-lloret",
    "posicion": "1",
    "prueba_id": "66841"
@@ -5043,9 +5050,10 @@
    "club": "M.C. Traiguera",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "JAVIER PITACH TRONCHO",
    "penalizacion": "45",
-   "piloto": "JAVIER PITACH TRONCHO",
-   "piloto_id": "javier-pitach-troncho",
+   "piloto": "Javier Pitarch Troncho",
+   "piloto_id": "javier-pitarch-troncho",
    "posicion": "11",
    "prueba_id": "66841"
   },
@@ -5066,7 +5074,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "22",
-   "piloto": "ALEIX ALCON TORTOSA",
+   "piloto": "Aleix Alcón Tortosa",
    "piloto_id": "aleix-alcon-tortosa",
    "posicion": "1",
    "prueba_id": "66841"
@@ -5088,7 +5096,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "48",
-   "piloto": "JORGE PEREZ QUILEZ",
+   "piloto": "Jorge Pérez Quílez",
    "piloto_id": "jorge-perez-quilez",
    "posicion": "3",
    "prueba_id": "66841"
@@ -5252,9 +5260,10 @@
    "club": "",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "RAUL MONFORT MPNFORT",
    "penalizacion": "88",
-   "piloto": "RAUL MONFORT MPNFORT",
-   "piloto_id": "raul-monfort-mpnfort",
+   "piloto": "Raúl Monfort Monfort",
+   "piloto_id": "raul-monfort-monfort",
    "posicion": "10",
    "prueba_id": "66846"
   },
@@ -5329,9 +5338,10 @@
    "club": "",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "MAR ENRIC SALVATELLA GALIANA",
    "penalizacion": "46",
-   "piloto": "MAR ENRIC SALVATELLA GALIANA",
-   "piloto_id": "mar-enric-salvatella-galiana",
+   "piloto": "Marc Enric Salvatella Galiana",
+   "piloto_id": "marc-enric-salvatella-galiana",
    "posicion": "7",
    "prueba_id": "66846"
   },
@@ -5341,7 +5351,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "46",
-   "piloto": "MANUEL GARCIA FUSTER",
+   "piloto": "Manuel García Fuster",
    "piloto_id": "manuel-garcia-fuster",
    "posicion": "8",
    "prueba_id": "66846"
@@ -5374,7 +5384,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "14",
-   "piloto": "FRANCISCO JOSE SANCHEZ LLORET",
+   "piloto": "Francisco José Sánchez Lloret",
    "piloto_id": "francisco-jose-sanchez-lloret",
    "posicion": "1",
    "prueba_id": "66846"
@@ -5395,9 +5405,10 @@
    "club": "M.C. Mequinenza",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "VICENTE LABAILA CAZABOR",
    "penalizacion": "23",
-   "piloto": "VICENTE LABAILA CAZABOR",
-   "piloto_id": "vicente-labaila-cazabor",
+   "piloto": "Vicente Labaila Cazador",
+   "piloto_id": "vicente-labaila-cazador",
    "posicion": "3",
    "prueba_id": "66846"
   },
@@ -5506,7 +5517,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "68",
-   "piloto": "JAVIER PITARCH TRONCHO",
+   "piloto": "Javier Pitarch Troncho",
    "piloto_id": "javier-pitarch-troncho",
    "posicion": "13",
    "prueba_id": "66846"
@@ -5539,7 +5550,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "58",
-   "piloto": "ALEIX ALCON TORTOSA",
+   "piloto": "Aleix Alcón Tortosa",
    "piloto_id": "aleix-alcon-tortosa",
    "posicion": "2",
    "prueba_id": "66846"
@@ -5560,9 +5571,10 @@
    "club": "M.C. Andorra",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "JORGE PERES QUILEZ",
    "penalizacion": "73",
-   "piloto": "JORGE PERES QUILEZ",
-   "piloto_id": "jorge-peres-quilez",
+   "piloto": "Jorge Pérez Quílez",
+   "piloto_id": "jorge-perez-quilez",
    "posicion": "4",
    "prueba_id": "66846"
   },
@@ -5637,9 +5649,10 @@
    "club": "M.C. Calahorra",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "IOSU ECHEVARRIA ZUBIZARRETA",
    "penalizacion": "43",
-   "piloto": "IOSU ECHEVARRIA ZUBIZARRETA",
-   "piloto_id": "iosu-echevarria-zubizarreta",
+   "piloto": "Iosu Echeverría Zubizarreta",
+   "piloto_id": "iosu-echeverria-zubizarreta",
    "posicion": "4",
    "prueba_id": "66847"
   },
@@ -5725,9 +5738,10 @@
    "club": "M.C. Bajo Aragon",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "MANUEL GARCIA FUSTEL",
    "penalizacion": "6",
-   "piloto": "MANUEL GARCIA FUSTEL",
-   "piloto_id": "manuel-garcia-fustel",
+   "piloto": "Manuel García Fuster",
+   "piloto_id": "manuel-garcia-fuster",
    "posicion": "5",
    "prueba_id": "66847"
   },
@@ -5747,9 +5761,10 @@
    "club": "M.C. Calahorra",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "DANIEL FERNANDEZ MRTINEZ",
    "penalizacion": "8",
-   "piloto": "DANIEL FERNANDEZ MRTINEZ",
-   "piloto_id": "daniel-fernandez-mrtinez",
+   "piloto": "Daniel Fernández Martínez",
+   "piloto_id": "daniel-fernandez-martinez",
    "posicion": "7",
    "prueba_id": "66847"
   },
@@ -5781,7 +5796,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "13",
-   "piloto": "VICENTE LABAILA CAZADOR",
+   "piloto": "Vicente Labaila Cazador",
    "piloto_id": "vicente-labaila-cazador",
    "posicion": "10",
    "prueba_id": "66847"
@@ -5792,7 +5807,7 @@
    "incidencia": "",
    "jornada": "1",
    "penalizacion": "14",
-   "piloto": "MARC ENRIC SALVATELLA GALIANA",
+   "piloto": "Marc Enric Salvatella Galiana",
    "piloto_id": "marc-enric-salvatella-galiana",
    "posicion": "11",
    "prueba_id": "66847"
@@ -5912,9 +5927,10 @@
    "club": "M.C. Traiguera",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "JAVIER PITACH TRONCHO",
    "penalizacion": "42",
-   "piloto": "JAVIER PITACH TRONCHO",
-   "piloto_id": "javier-pitach-troncho",
+   "piloto": "Javier Pitarch Troncho",
+   "piloto_id": "javier-pitarch-troncho",
    "posicion": "8",
    "prueba_id": "66847"
   },
@@ -5956,9 +5972,10 @@
    "club": "Argilers Trial Clyub",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "ALEX ALCON TORTOSA",
    "penalizacion": "13",
-   "piloto": "ALEX ALCON TORTOSA",
-   "piloto_id": "alex-alcon-tortosa",
+   "piloto": "Aleix Alcón Tortosa",
+   "piloto_id": "aleix-alcon-tortosa",
    "posicion": "1",
    "prueba_id": "66847"
   },
@@ -5967,9 +5984,10 @@
    "club": "M.C. Andorra",
    "incidencia": "",
    "jornada": "1",
+   "nombre_publicado": "JORGE PERZ QUILEZ",
    "penalizacion": "55",
-   "piloto": "JORGE PERZ QUILEZ",
-   "piloto_id": "jorge-perz-quilez",
+   "piloto": "Jorge Pérez Quílez",
+   "piloto_id": "jorge-perez-quilez",
    "posicion": "2",
    "prueba_id": "66847"
   },

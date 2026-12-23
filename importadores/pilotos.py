@@ -3,23 +3,38 @@ import collections
 import difflib
 
 from .almacen import RAIZ, leer_csv
-from .texto import huella_piloto, normalizar, slug
+from .texto import huella_piloto, slug
 
 
 class Pilotos:
     def __init__(self):
-        self.alias = {normalizar(a["nombre_publicado"]): slug(a["nombre_correcto"]) for a in leer_csv(RAIZ / "manual/alias_pilotos.csv")}
+        filas = leer_csv(RAIZ / "manual/alias_pilotos.csv")
+        self.alias = {slug(a["nombre_publicado"]): slug(a["nombre_correcto"]) for a in filas}
+        self.nombres = {slug(a["nombre_correcto"]): a["nombre_correcto"] for a in filas}
         self.ocultos = {o["huella"].lower() for o in leer_csv(RAIZ / "manual/ocultos.csv")}
 
     def aplicar(self, filas):
-        """Asigna piloto_id y retira el nombre de quien haya pedido no aparecer."""
+        """Asigna piloto_id según el nombre publicado y retira el de quien haya pedido no aparecer."""
         for f in filas:
-            pid = self.alias.get(normalizar(f["piloto"])) or slug(f["piloto"])
-            h = huella_piloto(pid)
+            pid = slug(f["piloto"])
+            h = huella_piloto(self.alias.get(pid, pid))
             if h in self.ocultos:
                 pid, f["piloto"], f["club"] = f"oculto-{h[:10]}", "Piloto oculto", ""
             f["piloto_id"] = pid
         return filas
+
+    def unir(self, filas):
+        """Aplica los alias al publicar. publicado_id conserva la identidad de la fuente: una general puede traer a alguien en dos filas."""
+        for f in filas:
+            f["publicado_id"] = f["piloto_id"]
+            f["piloto_id"] = pid = self.alias.get(f["piloto_id"], f["piloto_id"])
+            if pid in self.nombres and "piloto" in f:
+                if slug(f["piloto"]) != pid:
+                    f["nombre_publicado"] = f["piloto"]
+                f["piloto"] = self.nombres[pid]
+
+    def unidos(self):
+        return {a: b for a, b in self.alias.items() if a != b and huella_piloto(b) not in self.ocultos}
 
 
 def dudosos(nombres):

@@ -176,6 +176,8 @@ const memoria = {
   poner(k, v) { try { v == null ? localStorage.removeItem("trial-" + k) : localStorage.setItem("trial-" + k, JSON.stringify(v)); } catch { alert("El navegador no permite guardar favoritos."); } }
 };
 
+const miPil = () => { const y = memoria.leer("piloto"); return y && { ...y, id: unido(y.id) }; };
+
 /* ---------- Datos ---------- */
 let indice = null, copia = false;
 let ediciones = {};
@@ -322,7 +324,7 @@ function buscador(gente, elegir) {
   };
 }
 async function miPiloto() {
-  const yo = memoria.leer("piloto"), caja = $("#mio"), eds = await cargarVarias(conClasificacion());
+  const yo = miPil(), caja = $("#mio"), eds = await cargarVarias(conClasificacion());
   if (!caja) return;
   if (!yo) {
     caja.innerHTML = `<h2>Mi piloto</h2><p class="suave" style="margin:.2rem 0 .6rem">Elige un nombre y verás aquí sus posiciones. Solo se guarda en este navegador.</p>${BUSCADOR}<p><a class="volver" href="#/piloto">Ver los resultados de cualquier piloto</a></p>`;
@@ -334,6 +336,7 @@ async function miPiloto() {
     (filas.length ? `<ul class="lista">${filas.map(({ c, e }) => filaMia(e, c.categoria_id, `${esc(c.puntos)} puntos`, `${esc(c.posicion)}.º`)).join("")}</ul>` : `<p class="panel vacio">No aparece en las clasificaciones publicadas.</p>`) + `<p><a class="volver" href="${enlacePiloto(yo.id)}">Ver sus resultados prueba a prueba</a></p>`;
   $("#quita").onclick = () => { memoria.poner("piloto", null); miPiloto(); };
 }
+const unido = id => indice.unidos?.[id] || id;
 const enlacePiloto = id => `#/piloto?id=${encodeURIComponent(id)}`;
 const nomCat = (e, id) => e.categorias.find(c => c.categoria_id === id)?.nombre || id;
 const enlaceCat = (e, c) => `#/clasificacion?t=${e.temporada}&a=${e.ambito}&m=${e.modalidad}&c=${encodeURIComponent(c)}`;
@@ -360,7 +363,7 @@ async function clasificacion(q) {
     main.innerHTML = html + `</div><p class="panel vacio">${ed ? `La ${esc(ed.federacion)} aún no ha publicado la clasificación de ${t}.` : "No hay un campeonato oficial con estos filtros."}</p>`;
     return alFiltrar("clasificacion", F);
   }
-  const e = await cargar(ed.edicion), fav = memoria.leer("categoria"), yo = memoria.leer("piloto");
+  const e = await cargar(ed.edicion), fav = memoria.leer("categoria"), yo = miPil();
   const c = e.categorias.find(x => x.categoria_id === q.c) || e.categorias.find(x => fav && fav.camp === e.campeonato_id && fav.cat === x.categoria_id) || e.categorias[0];
   const res = e.resultados.filter(r => r.categoria_id === c.categoria_id);
   const vistas = [];
@@ -390,7 +393,7 @@ ${desplegable("p", "Ver", [["", "General"], ...vistas], v ? v[0] : "", "todo")}<
     });
   } else {
     const [pid, j] = v[0].split("."), p = e.pruebas.find(x => x.prueba_id === pid);
-    const pts = new Map(e.clasificaciones.filter(x => x.categoria_id === c.categoria_id).map(x => [x.piloto_id, x.pruebas.find(y => y.prueba_id === pid && y.jornada === j)?.puntos]));
+    const pts = new Map(e.clasificaciones.filter(x => x.categoria_id === c.categoria_id).flatMap(x => x.pruebas.filter(y => y.prueba_id === pid && y.jornada === j).map(y => [x.piloto_id, y.puntos])));
     const filas = res.filter(r => r.prueba_id === pid && r.jornada === j);
     html += `<div class="tabla"><table><caption class="solo">${esc(v[1])}</caption><thead><tr><th class="pos">Pos.</th><th>Piloto</th><th class="num">Penaliz.</th><th class="num">Puntos</th></tr></thead><tbody>` +
       filas.map(r => `<tr class="${mia(r)}"><td class="pos">${esc(r.penalizacion ? r.posicion : "–")}</td><td><span style="display:block;padding:.45rem 0;line-height:1.25">${r.piloto_id.startsWith("oculto-") ? esc(nombre(r.piloto)) : `<a href="${enlacePiloto(r.piloto_id)}" style="color:inherit">${esc(nombre(r.piloto))}</a>`}${mano(r)}</span></td><td class="num">${r.penalizacion ? esc(r.penalizacion) : `<small>${esc(r.incidencia)}</small>`}</td><td class="num">${esc(pts.get(r.piloto_id) || "–")}</td></tr>`).join("") +
@@ -403,7 +406,7 @@ ${desplegable("p", "Ver", [["", "General"], ...vistas], v ? v[0] : "", "todo")}<
   main.querySelectorAll("[data-fav]").forEach(b => b.onclick = () => {
     const on = b.getAttribute("aria-pressed") === "true";
     memoria.poner("piloto", on ? null : { id: b.dataset.fav, nombre: b.dataset.n });
-    main.querySelectorAll("[data-fav]").forEach(x => { const s = !on && x === b; x.setAttribute("aria-pressed", s); x.closest("tr").classList.toggle("mio", s); });
+    main.querySelectorAll("[data-fav]").forEach(x => { const s = !on && x.dataset.fav === b.dataset.fav; x.setAttribute("aria-pressed", s); x.closest("tr").classList.toggle("mio", s); });
   });
 }
 
@@ -510,9 +513,9 @@ async function tiempo(p, caja) {
 /* ---------- Piloto ---------- */
 // Una entrada por prueba y día: puntos de la general y puesto del acta, tal como se publican.
 function trayectoria(e, cat, id) {
-  const g = e.clasificaciones.find(c => c.piloto_id === id && c.categoria_id === cat);
+  const g = e.clasificaciones.filter(c => c.piloto_id === id && c.categoria_id === cat); // Dos filas si la fuente lo publica con dos nombres.
   const mios = e.resultados.filter(r => r.piloto_id === id), claves = new Map();
-  (g?.pruebas || []).forEach(x => claves.set(`${x.prueba_id}.${x.jornada}`, { pts: x }));
+  g.flatMap(c => c.pruebas).forEach(x => claves.set(`${x.prueba_id}.${x.jornada}`, { pts: x }));
   mios.filter(r => r.categoria_id === cat).forEach(r => { const k = `${r.prueba_id}.${r.jornada}`; claves.set(k, { ...claves.get(k), res: r }); });
   const dias = {};
   e.resultados.forEach(r => (dias[r.prueba_id] ??= new Set()).add(r.jornada));
@@ -559,6 +562,7 @@ ${ult < 0 ? "" : `<text class="val" x="${Math.min(X(ult), W - 14)}" y="${Y(v[ult
   svg.onkeydown = ev => { const d = { ArrowRight: 1, ArrowLeft: -1 }[ev.key]; if (d) { ev.preventDefault(); ver(Math.min(l.length - 1, Math.max(0, act + d))); } };
 }
 async function piloto(q) {
+  q = { ...q, id: unido(q.id) };
   const eds = await cargarVarias(conClasificacion()), gente = personas(eds), n = gente.get(q.id);
   if (!n) {
     main.innerHTML = `<h1>Pilotos</h1><p class="suave" style="margin:.2rem 0 .8rem">${q.id ? "Ese piloto no aparece en los resultados publicados. Búscalo por su nombre." : "Busca un nombre y verás sus puestos y puntos prueba a prueba."}</p>${BUSCADOR}`;
@@ -571,14 +575,16 @@ async function piloto(q) {
     new Set(e.resultados.filter(r => r.piloto_id === q.id && !cats.has(r.categoria_id) && !usadas.has(r.categoria_id)).map(r => r.categoria_id)).forEach(c => bloques.push({ e, c, ...trayectoria(e, c, q.id) }));
   }
   const parecidos = (indice.dudosos || []).filter(p => p.includes(q.id)).map(p => p.find(x => x !== q.id)).filter(x => gente.has(x));
-  const yo = memoria.leer("piloto"), mio = yo?.id === q.id;
+  const otros = [...new Set(eds.flatMap(e => [...e.clasificaciones, ...e.resultados]).filter(r => r.piloto_id === q.id && r.nombre_publicado).map(r => r.nombre_publicado))];
+  const yo = miPil(), mio = yo?.id === q.id;
   main.innerHTML = `<a class="volver" href="#/piloto">Buscar otro piloto</a><h1>${esc(nombre(n))}</h1>
 <div class="btns" style="margin:.8rem 0 1.2rem"><button class="btn" id="comparte">Compartir</button><button class="btn sec" id="fav" aria-pressed="${mio}"></button></div><p id="copiado" class="suave" role="status"></p>
 ${parecidos.length ? `<p class="nota">Hay resultados con un nombre muy parecido: ${parecidos.map(x => `<a href="${enlacePiloto(x)}" style="color:inherit">${esc(nombre(gente.get(x)))}</a>`).join(", ")}. No los juntamos porque no nos consta que sea la misma persona.</p>` : ""}` +
+    (otros.length ? `<p class="fuente" style="margin:0 0 1rem">Los documentos oficiales también lo escriben así: ${esc(otros.map(nombre).join(", "))}.</p>` : "") +
     bloques.map(({ e, c, g, l }, i) => {
       const otras = [...new Set(l.map(x => x.otra).filter(Boolean))];
       return `<section><h2>${esc(nomCat(e, c))}</h2><p class="suave">${esc(e.campeonato)} ${e.temporada}${e.provisional ? " (provisional)" : ""}</p>
-${g ? `<div class="resumen"><span><b>${esc(g.posicion)}.º</b><span class="suave chico">en la general</span></span><span><b>${esc(g.puntos)}</b><span class="suave chico">puntos</span></span></div>` : `<p style="margin:.4rem 0 .8rem">Sin puesto en la general publicada con este nombre.</p>`}
+${g.length ? g.map(c => `<div class="resumen"><span><b>${esc(c.posicion)}.º</b><span class="suave chico">en la general</span></span><span><b>${esc(c.puntos)}</b><span class="suave chico">puntos</span></span></div>`).join("") + (g.length > 1 ? `<p class="nota">La ${esc(e.federacion)} lo publica en ${g.length} filas de la general, con nombres distintos. No sumamos los puntos.</p>` : "") : `<p style="margin:.4rem 0 .8rem">Sin puesto en la general publicada con este nombre.</p>`}
 ${l.filter(x => x.puesto != null).length > 1 || l.filter(x => x.puntos != null).length > 1 ? `<div class="metrica" role="group" aria-label="Qué muestra el gráfico"><button data-g="${i}" data-m="puesto">Puesto</button><button data-g="${i}" data-m="puntos">Puntos</button></div><div class="panel graf" id="g${i}"></div>` : ""}
 <div class="tabla"><table class="detalle"><caption class="solo">Resultados en cada prueba</caption><thead><tr><th>Prueba</th><th class="num">Puesto</th><th class="num">Puntos</th></tr></thead><tbody>${l.map(x => `<tr><td><a href="${enlacePrueba(x.p, e)}" style="color:inherit">${esc(x.titulo)}</a><br><span class="suave chico">${esc(x.corto)}${x.penal ? ` · penalización ${esc(x.penal)}` : ""}</span></td><td class="num">${x.puesto != null ? x.puesto + ".º" : `<small>${esc(x.inc || "–")}</small>`}</td><td class="num">${x.puntos ?? "–"}</td></tr>`).join("")}</tbody></table></div>
 ${otras.length ? `<p class="fuente">El puesto es el del acta de ${esc(otras.map(o => nomCat(e, o)).join(", "))}, donde salen todos juntos. Los puntos son los de ${esc(nomCat(e, c))}.</p>` : ""}
