@@ -145,6 +145,12 @@
     {
      "incidencia": "",
      "jornada": "1",
+     "prueba_id": "66614",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
      "prueba_id": "66610",
      "puntos": "17"
     },
@@ -159,12 +165,6 @@
      "jornada": "1",
      "prueba_id": "66612",
      "puntos": "17"
-    },
-    {
-     "incidencia": "",
-     "jornada": "1",
-     "prueba_id": "66614",
-     "puntos": "20"
     }
    ],
    "puntos": "146",
@@ -204,6 +204,12 @@
     {
      "incidencia": "",
      "jornada": "1",
+     "prueba_id": "66614",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
      "prueba_id": "66610",
      "puntos": "15"
     },
@@ -218,12 +224,6 @@
      "jornada": "1",
      "prueba_id": "66612",
      "puntos": "20"
-    },
-    {
-     "incidencia": "",
-     "jornada": "1",
-     "prueba_id": "66614",
-     "puntos": "17"
     }
    ],
    "puntos": "137",
@@ -263,6 +263,12 @@
     {
      "incidencia": "",
      "jornada": "1",
+     "prueba_id": "66614",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
      "prueba_id": "66610",
      "puntos": "20"
     },
@@ -277,12 +283,6 @@
      "jornada": "1",
      "prueba_id": "66612",
      "puntos": "15"
-    },
-    {
-     "incidencia": "",
-     "jornada": "1",
-     "prueba_id": "66614",
-     "puntos": "13"
     }
    ],
    "puntos": "115",
@@ -322,6 +322,12 @@
     {
      "incidencia": "",
      "jornada": "1",
+     "prueba_id": "66614",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
      "prueba_id": "66610",
      "puntos": "13"
     },
@@ -336,12 +342,6 @@
      "jornada": "1",
      "prueba_id": "66612",
      "puntos": "13"
-    },
-    {
-     "incidencia": "",
-     "jornada": "1",
-     "prueba_id": "66614",
-     "puntos": "10"
     }
    ],
    "puntos": "105",
@@ -381,6 +381,12 @@
     {
      "incidencia": "",
      "jornada": "1",
+     "prueba_id": "66614",
+     "puntos": "11"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
      "prueba_id": "66610",
      "puntos": "11"
     },
@@ -395,12 +401,6 @@
      "jornada": "1",
      "prueba_id": "66612",
      "puntos": "8"
-    },
-    {
-     "incidencia": "",
-     "jornada": "1",
-     "prueba_id": "66614",
-     "puntos": "11"
     }
    ],
    "puntos": "73",
@@ -481,6 +481,12 @@
     {
      "incidencia": "",
      "jornada": "1",
+     "prueba_id": "66614",
+     "puntos": "9"
+    },
+    {
+     "incidencia": "",
+     "jornada": "1",
      "prueba_id": "66610",
      "puntos": "9"
     },
@@ -495,12 +501,6 @@
      "jornada": "1",
      "prueba_id": "66612",
      "puntos": "5"
-    },
-    {
-     "incidencia": "",
-     "jornada": "1",
-     "prueba_id": "66614",
-     "puntos": "9"
     }
    ],
    "puntos": "62",
@@ -9952,12 +9952,12 @@
  "fuentes": {
   "calendario": {
    "cambiado": "2026-12-23T19:40Z",
-   "comprobado": "2026-12-25T11:32Z",
+   "comprobado": "2026-12-25T19:28Z",
    "url": "https://rfme.com/calendario-campeonatos/"
   },
   "clasificacion": {
-   "cambiado": "2026-12-25T11:32Z",
-   "comprobado": "2026-12-25T11:32Z",
+   "cambiado": "2026-12-25T19:28Z",
+   "comprobado": "2026-12-25T19:28Z",
    "url": "https://rfme.com/campeonatos/clasificaciones/"
   }
  },
