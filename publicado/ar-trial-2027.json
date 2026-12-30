@@ -9,13 +9,13 @@
  "federacion": "FARAM",
  "fuentes": {
   "calendario": {
-   "cambiado": "2026-12-30T11:53Z",
-   "comprobado": "2026-12-30T11:53Z",
+   "cambiado": "2026-12-30T20:27Z",
+   "comprobado": "2026-12-30T20:27Z",
    "url": "https://faram.es/calendario"
   },
   "clasificacion": {
    "cambiado": "2026-12-30T11:53Z",
-   "comprobado": "2026-12-30T11:53Z",
+   "comprobado": "2026-12-30T20:27Z",
    "url": "https://faram.es/campeonatos"
   }
  },
@@ -106,6 +106,28 @@
    "precision": "municipio",
    "provincia": "Teruel",
    "prueba_id": "70957",
+   "reglamento_url": "",
+   "resultados_url": "",
+   "vigente": "1"
+  },
+  {
+   "cartel_url": "",
+   "estado": "finalizada",
+   "fin": "2026-12-29",
+   "fuente_url": "https://faram.es/calendario",
+   "horario_texto": "",
+   "horarios_url": "",
+   "inicio": "2027-12-31",
+   "inscripcion_desde": "",
+   "inscripcion_hasta": "",
+   "latitud": "40.97655",
+   "localidad": "Andorra",
+   "longitud": "-0.44721",
+   "nombre": "Trial de Andorra - PENDIENTE DE FECHA",
+   "organizador": "Moto Club Andorra",
+   "precision": "municipio",
+   "provincia": "Teruel",
+   "prueba_id": "71049",
    "reglamento_url": "",
    "resultados_url": "",
    "vigente": "1"
