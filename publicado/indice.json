@@ -50,7 +50,7 @@
    "federacion": "FARAM",
    "modalidad": "moderna",
    "n_clasificados": 0,
-   "n_pruebas": 0,
+   "n_pruebas": 4,
    "provisional": false,
    "temporada": 2027,
    "web": "https://faram.es/campeonatos"
@@ -177,7 +177,7 @@
    "web": "https://rfme.com/campeonatos/campeonato-de-espana-de-trial/"
   }
  ],
- "generado": "2026-12-29T21:00Z",
+ "generado": "2026-12-30T11:56Z",
  "mundial": [
   {
    "archivo": "mundial-2026.json",
