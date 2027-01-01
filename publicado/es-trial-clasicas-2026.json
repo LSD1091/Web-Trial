@@ -7620,6 +7620,12 @@
     },
     {
      "incidencia": "",
+     "jornada": "2",
+     "prueba_id": "66677",
+     "puntos": "20"
+    },
+    {
+     "incidencia": "",
      "jornada": "1",
      "prueba_id": "66679",
      "puntos": "17"
@@ -7653,12 +7659,6 @@
      "jornada": "2",
      "prueba_id": "66682",
      "puntos": "40"
-    },
-    {
-     "incidencia": "",
-     "jornada": "2",
-     "prueba_id": "66677",
-     "puntos": "20"
     }
    ],
    "puntos": "244",
@@ -7703,6 +7703,12 @@
     },
     {
      "incidencia": "",
+     "jornada": "2",
+     "prueba_id": "66677",
+     "puntos": "15"
+    },
+    {
+     "incidencia": "",
      "jornada": "1",
      "prueba_id": "66679",
      "puntos": "20"
@@ -7736,12 +7742,6 @@
      "jornada": "2",
      "prueba_id": "66682",
      "puntos": "26"
-    },
-    {
-     "incidencia": "",
-     "jornada": "2",
-     "prueba_id": "66677",
-     "puntos": "15"
     }
    ],
    "puntos": "216",
@@ -7786,6 +7786,12 @@
     },
     {
      "incidencia": "",
+     "jornada": "2",
+     "prueba_id": "66677",
+     "puntos": "7"
+    },
+    {
+     "incidencia": "",
      "jornada": "1",
      "prueba_id": "66679",
      "puntos": "10"
@@ -7819,12 +7825,6 @@
      "jornada": "2",
      "prueba_id": "66682",
      "puntos": "34"
-    },
-    {
-     "incidencia": "",
-     "jornada": "2",
-     "prueba_id": "66677",
-     "puntos": "7"
     }
    ],
    "puntos": "137",
@@ -7952,6 +7952,12 @@
     },
     {
      "incidencia": "",
+     "jornada": "2",
+     "prueba_id": "66677",
+     "puntos": "17"
+    },
+    {
+     "incidencia": "",
      "jornada": "1",
      "prueba_id": "66679",
      "puntos": "13"
@@ -7961,12 +7967,6 @@
      "jornada": "2",
      "prueba_id": "66679",
      "puntos": "13"
-    },
-    {
-     "incidencia": "",
-     "jornada": "2",
-     "prueba_id": "66677",
-     "puntos": "17"
     }
    ],
    "puntos": "92",
@@ -8011,6 +8011,12 @@
     },
     {
      "incidencia": "",
+     "jornada": "2",
+     "prueba_id": "66677",
+     "puntos": "9"
+    },
+    {
+     "incidencia": "",
      "jornada": "1",
      "prueba_id": "66679",
      "puntos": "8"
@@ -8044,12 +8050,6 @@
      "jornada": "2",
      "prueba_id": "66682",
      "puntos": "16"
-    },
-    {
-     "incidencia": "",
-     "jornada": "2",
-     "prueba_id": "66677",
-     "puntos": "9"
     }
    ],
    "puntos": "92",
@@ -8079,6 +8079,12 @@
      "jornada": "1",
      "prueba_id": "66677",
      "puntos": "10"
+    },
+    {
+     "incidencia": "",
+     "jornada": "2",
+     "prueba_id": "66677",
+     "puntos": "11"
     },
     {
      "incidencia": "",
@@ -8115,12 +8121,6 @@
      "jornada": "2",
      "prueba_id": "66682",
      "puntos": "20"
-    },
-    {
-     "incidencia": "",
-     "jornada": "2",
-     "prueba_id": "66677",
-     "puntos": "11"
     }
    ],
    "puntos": "87",
@@ -8301,6 +8301,12 @@
     },
     {
      "incidencia": "",
+     "jornada": "2",
+     "prueba_id": "66677",
+     "puntos": "10"
+    },
+    {
+     "incidencia": "",
      "jornada": "1",
      "prueba_id": "66681",
      "puntos": "15"
@@ -8310,12 +8316,6 @@
      "jornada": "2",
      "prueba_id": "66681",
      "puntos": "11"
-    },
-    {
-     "incidencia": "",
-     "jornada": "2",
-     "prueba_id": "66677",
-     "puntos": "10"
     }
    ],
    "puntos": "63",
@@ -8401,6 +8401,12 @@
     },
     {
      "incidencia": "",
+     "jornada": "2",
+     "prueba_id": "66677",
+     "puntos": "13"
+    },
+    {
+     "incidencia": "",
      "jornada": "1",
      "prueba_id": "66682",
      "puntos": "9"
@@ -8410,12 +8416,6 @@
      "jornada": "2",
      "prueba_id": "66682",
      "puntos": "22"
-    },
-    {
-     "incidencia": "",
-     "jornada": "2",
-     "prueba_id": "66677",
-     "puntos": "13"
     }
    ],
    "puntos": "52",
@@ -9057,12 +9057,12 @@
  "fuentes": {
   "calendario": {
    "cambiado": "2026-12-21T21:46Z",
-   "comprobado": "2026-12-31T20:43Z",
+   "comprobado": "2027-01-01T13:03Z",
    "url": "https://rfme.com/calendario-campeonatos/"
   },
   "clasificacion": {
-   "cambiado": "2026-12-31T20:43Z",
-   "comprobado": "2026-12-31T20:43Z",
+   "cambiado": "2027-01-01T12:51Z",
+   "comprobado": "2027-01-01T13:03Z",
    "url": "https://rfme.com/campeonatos/clasificaciones/"
   }
  },

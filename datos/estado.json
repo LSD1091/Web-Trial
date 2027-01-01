@@ -3,6 +3,7 @@
   "calendario": {
    "cambiado": "2026-12-21T21:39Z",
    "comprobado": "2026-12-31T20:42Z",
+   "error": "2027-01-01T13:02Z el calendario se ha quedado sin pruebas",
    "huella": "c3e3ee96aa94464f",
    "url": "https://faram.es/calendario"
   },
@@ -37,6 +38,7 @@
   "calendario": {
    "cambiado": "2026-12-30T20:27Z",
    "comprobado": "2026-12-31T20:42Z",
+   "error": "2027-01-01T13:02Z el calendario se ha quedado sin pruebas",
    "huella": "e41b5f33f43e8c9b",
    "url": "https://faram.es/calendario"
   },
@@ -58,7 +60,7 @@
  "es-autonomias-2026": {
   "calendario": {
    "cambiado": "2026-12-21T21:48Z",
-   "comprobado": "2026-12-31T20:43Z",
+   "comprobado": "2027-01-01T13:03Z",
    "huella": "e0c7bda2ec39ebc0",
    "url": "https://rfme.com/calendario-campeonatos/"
   },
@@ -69,7 +71,7 @@
  "es-autonomias-2027": {
   "calendario": {
    "cambiado": "2026-12-21T21:40Z",
-   "comprobado": "2026-12-31T20:43Z",
+   "comprobado": "2027-01-01T13:03Z",
    "huella": "4f53cda18c2baa0c",
    "url": "https://rfme.com/calendario-campeonatos/"
   },
@@ -78,13 +80,13 @@
  "es-trial-2026": {
   "calendario": {
    "cambiado": "2026-12-23T19:40Z",
-   "comprobado": "2026-12-31T20:42Z",
+   "comprobado": "2027-01-01T13:02Z",
    "huella": "40e5564dfe6ab66f",
    "url": "https://rfme.com/calendario-campeonatos/"
   },
   "clasificacion": {
    "cambiado": "2026-12-27T18:36Z",
-   "comprobado": "2026-12-31T20:42Z",
+   "comprobado": "2027-01-01T13:02Z",
    "huella": "e97cdc011d65854a",
    "provisional": false,
    "publicada": true,
@@ -104,13 +106,13 @@
  "es-trial-2027": {
   "calendario": {
    "cambiado": "2026-12-23T19:41Z",
-   "comprobado": "2026-12-31T20:43Z",
+   "comprobado": "2027-01-01T13:03Z",
    "huella": "382ae6c74a4bd418",
    "url": "https://rfme.com/calendario-campeonatos/"
   },
   "clasificacion": {
    "cambiado": "2026-12-21T21:45Z",
-   "comprobado": "2026-12-31T20:43Z",
+   "comprobado": "2027-01-01T13:03Z",
    "huella": "74234e98afe7498f",
    "publicada": false,
    "url": "https://rfme.com/campeonatos/clasificaciones/"
@@ -128,14 +130,14 @@
  "es-trial-clasicas-2026": {
   "calendario": {
    "cambiado": "2026-12-21T21:46Z",
-   "comprobado": "2026-12-31T20:43Z",
+   "comprobado": "2027-01-01T13:03Z",
    "huella": "b0895cf0da2c56c9",
    "url": "https://rfme.com/calendario-campeonatos/"
   },
   "clasificacion": {
-   "cambiado": "2026-12-31T20:43Z",
-   "comprobado": "2026-12-31T20:43Z",
-   "huella": "246ed586be9da7da",
+   "cambiado": "2027-01-01T12:51Z",
+   "comprobado": "2027-01-01T13:03Z",
+   "huella": "d454128709659be2",
    "provisional": false,
    "publicada": true,
    "url": "https://rfme.com/campeonatos/clasificaciones/"
@@ -152,13 +154,13 @@
  "es-trial-clasicas-2027": {
   "calendario": {
    "cambiado": "2026-12-21T21:47Z",
-   "comprobado": "2026-12-31T20:43Z",
+   "comprobado": "2027-01-01T13:03Z",
    "huella": "e7f7773271da90a2",
    "url": "https://rfme.com/calendario-campeonatos/"
   },
   "clasificacion": {
    "cambiado": "2026-12-21T21:47Z",
-   "comprobado": "2026-12-31T20:43Z",
+   "comprobado": "2027-01-01T13:03Z",
    "huella": "74234e98afe7498f",
    "publicada": false,
    "url": "https://rfme.com/campeonatos/clasificaciones/"
@@ -181,7 +183,7 @@
  "mundial-2027": {
   "calendario": {
    "cambiado": "2026-12-23T20:05Z",
-   "comprobado": "2026-12-31T20:44Z",
+   "comprobado": "2027-01-01T13:04Z",
    "huella": "251f6e7a4fbb8ee8",
    "url": "https://trialgp.com/calendar-2027/"
   }
